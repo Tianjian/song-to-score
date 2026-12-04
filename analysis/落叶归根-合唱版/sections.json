@@ -1,0 +1,327 @@
+{
+  "duration": 294.78,
+  "bar_dur": 4.104,
+  "grid_offset": 1.21,
+  "bpm": 58.483,
+  "key": "F",
+  "stems": [
+    "vocals",
+    "drums",
+    "bass",
+    "other"
+  ],
+  "ref_rms_db": {
+    "vocals": -27.4,
+    "drums": -55.3,
+    "bass": -83.6,
+    "other": -33.1
+  },
+  "sections": [
+    {
+      "name": "Verse 1",
+      "index": 0,
+      "start": 21.64,
+      "end": 54.06,
+      "vocal_end": 54.06,
+      "bars": 7.9,
+      "bars_vocal": 7.9,
+      "grid_start": 21.73,
+      "lyrics": [
+        "举头望无尽灰云",
+        "那季节叫做寂寞",
+        "背包塞满了家用",
+        "路就这样开始走",
+        "日不见太阳的暖",
+        "夜不见月光的蓝",
+        "不得不选择寒冷的开始",
+        "留下只拥有遗憾"
+      ],
+      "levels": {
+        "vocals": -4.4,
+        "drums": -99.0,
+        "bass": -99.0,
+        "other": -2.0
+      },
+      "chords": [
+        "Am7",
+        "Dm7",
+        "Dm7",
+        "C7",
+        "Am7",
+        "Dm7",
+        "Gm7",
+        "Cm"
+      ],
+      "chord_top": [
+        "Dm7",
+        "Am7",
+        "C7",
+        "Gm7"
+      ]
+    },
+    {
+      "name": "Pre-Chorus",
+      "index": 1,
+      "start": 54.06,
+      "end": 68.73,
+      "vocal_end": 68.73,
+      "bars": 3.57,
+      "bars_vocal": 3.57,
+      "grid_start": 54.56,
+      "lyrics": [
+        "命运的安排",
+        "遵守自然的逻辑",
+        "谁都无法揭谜底"
+      ],
+      "levels": {
+        "vocals": 0.1,
+        "drums": -99.0,
+        "bass": -99.0,
+        "other": -0.4
+      },
+      "chords": [
+        "Gm7",
+        "A7",
+        "G7"
+      ],
+      "chord_top": [
+        "Gm7",
+        "A7",
+        "G7"
+      ]
+    },
+    {
+      "name": "Chorus",
+      "index": 2,
+      "start": 68.73,
+      "end": 128.17,
+      "vocal_end": 128.17,
+      "bars": 14.48,
+      "bars_vocal": 14.48,
+      "grid_start": 66.87,
+      "lyrics": [
+        "远离家乡不胜唏嘘",
+        "幻化成秋叶",
+        "而我却像落叶归根",
+        "坠在你心间",
+        "几分忧郁几分孤单",
+        "都心甘情愿",
+        "我的爱像落叶归根",
+        "家唯独在你身边"
+      ],
+      "levels": {
+        "vocals": -0.4,
+        "drums": -99.0,
+        "bass": -99.0,
+        "other": -0.1
+      },
+      "chords": [
+        "Am7",
+        "Am7",
+        "Dm7",
+        "Dm7",
+        "Am7",
+        "Dm7",
+        "Dm7",
+        "Gm7"
+      ],
+      "chord_top": [
+        "Am7",
+        "Dm7",
+        "Gm7",
+        "A#m"
+      ]
+    },
+    {
+      "name": "Verse 2",
+      "index": 3,
+      "start": 128.17,
+      "end": 156.04,
+      "vocal_end": 156.04,
+      "bars": 6.79,
+      "bars_vocal": 6.79,
+      "grid_start": 128.43,
+      "lyrics": [
+        "举头望无尽灰云",
+        "那季节叫做寂寞",
+        "背包塞满了家用",
+        "路就这样开始走",
+        "日不见太阳的暖",
+        "夜不见月光的蓝",
+        "不得不选择寒冷的开始",
+        "留下只拥有遗憾"
+      ],
+      "levels": {
+        "vocals": -3.1,
+        "drums": -99.0,
+        "bass": -99.0,
+        "other": -0.9
+      },
+      "chords": [
+        "Dm7",
+        "Dm7",
+        "C7",
+        "Am7",
+        "Dm7",
+        "Gm7",
+        "Cm7"
+      ],
+      "chord_top": [
+        "Dm7",
+        "C7",
+        "Am7",
+        "Gm7"
+      ]
+    },
+    {
+      "name": "Pre-Chorus",
+      "index": 4,
+      "start": 156.04,
+      "end": 173.5,
+      "vocal_end": 173.5,
+      "bars": 4.25,
+      "bars_vocal": 4.25,
+      "grid_start": 157.15,
+      "lyrics": [
+        "命运的安排",
+        "遵守自然的逻辑",
+        "谁都无法揭谜底"
+      ],
+      "levels": {
+        "vocals": -0.7,
+        "drums": -99.0,
+        "bass": -99.0,
+        "other": -0.6
+      },
+      "chords": [
+        "Gm7",
+        "A7",
+        "Gm7",
+        "Am7"
+      ],
+      "chord_top": [
+        "Gm7",
+        "A7",
+        "Am7"
+      ]
+    },
+    {
+      "name": "Chorus",
+      "index": 5,
+      "start": 173.5,
+      "end": 205.17,
+      "vocal_end": 205.17,
+      "bars": 7.72,
+      "bars_vocal": 7.72,
+      "grid_start": 173.57,
+      "lyrics": [
+        "远离家乡不胜唏嘘",
+        "幻化成秋叶",
+        "而我却像落叶归根",
+        "坠在你心间",
+        "几分忧郁几分孤单",
+        "都心甘情愿",
+        "我的爱像落叶归根",
+        "家唯独在你身边"
+      ],
+      "levels": {
+        "vocals": 2.9,
+        "drums": -99.0,
+        "bass": -99.0,
+        "other": 0.6
+      },
+      "chords": [
+        "Am7",
+        "Dm7",
+        "Dm7",
+        "Am7",
+        "Dm7",
+        "Dm7",
+        "Gm7"
+      ],
+      "chord_top": [
+        "Dm7",
+        "Am7",
+        "Gm7"
+      ]
+    },
+    {
+      "name": "Bridge",
+      "index": 6,
+      "start": 205.17,
+      "end": 234.89,
+      "vocal_end": 234.89,
+      "bars": 7.24,
+      "bars_vocal": 7.24,
+      "grid_start": 206.4,
+      "lyrics": [
+        "但愿陪你找回",
+        "所遗失的永恒",
+        "当我开口你却沉默",
+        "只剩一场梦"
+      ],
+      "levels": {
+        "vocals": 2.9,
+        "drums": -99.0,
+        "bass": -99.0,
+        "other": 2.5
+      },
+      "chords": [
+        "Dm",
+        "Dm7",
+        "A#7",
+        "C7",
+        "Am7",
+        "Am7",
+        "Gm7",
+        "Dm7"
+      ],
+      "chord_top": [
+        "Dm7",
+        "Am7",
+        "Dm",
+        "A#7"
+      ]
+    },
+    {
+      "name": "Final Chorus",
+      "index": 7,
+      "start": 234.89,
+      "end": 290.25,
+      "vocal_end": 290.25,
+      "bars": 13.49,
+      "bars_vocal": 13.49,
+      "grid_start": 235.12,
+      "lyrics": [
+        "我却像落叶归根",
+        "坠在你心间",
+        "几分忧郁几分孤单",
+        "都心甘情愿",
+        "我的爱像落叶归根",
+        "家唯独在你身边"
+      ],
+      "levels": {
+        "vocals": 0.8,
+        "drums": -99.0,
+        "bass": -99.0,
+        "other": -0.1
+      },
+      "chords": [
+        "Am7",
+        "Dm",
+        "Dm7",
+        "F",
+        "Gm7",
+        "Am7",
+        "C7",
+        "F"
+      ],
+      "chord_top": [
+        "F",
+        "Am7",
+        "Gm7",
+        "Dm"
+      ]
+    }
+  ]
+}

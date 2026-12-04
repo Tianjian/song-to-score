@@ -1,0 +1,498 @@
+{
+  "reference": "work/roots/song.wav",
+  "target": "work/choir/song.wav",
+  "transpose_semitones": 3,
+  "dtw_cost": 0.0973,
+  "lines": [
+    {
+      "section": "Verse 1",
+      "text": "举头望无尽灰云",
+      "start": 21.64,
+      "end": 24.71,
+      "ref_start": 39.63,
+      "ref_end": 42.39
+    },
+    {
+      "section": "Verse 1",
+      "text": "那季节叫做寂寞",
+      "start": 25.91,
+      "end": 28.42,
+      "ref_start": 43.4,
+      "ref_end": 45.86
+    },
+    {
+      "section": "Verse 1",
+      "text": "背包塞满了家用",
+      "start": 29.35,
+      "end": 33.44,
+      "ref_start": 46.82,
+      "ref_end": 50.04
+    },
+    {
+      "section": "Verse 1",
+      "text": "路就这样开始走",
+      "start": 34.37,
+      "end": 37.15,
+      "ref_start": 51.0,
+      "ref_end": 53.72
+    },
+    {
+      "section": "Verse 1",
+      "text": "日不见太阳的暖",
+      "start": 38.55,
+      "end": 41.33,
+      "ref_start": 54.88,
+      "ref_end": 57.36
+    },
+    {
+      "section": "Verse 1",
+      "text": "夜不见月光的蓝",
+      "start": 42.82,
+      "end": 46.72,
+      "ref_start": 58.74,
+      "ref_end": 61.52
+    },
+    {
+      "section": "Verse 1",
+      "text": "不得不选择寒冷的开始",
+      "start": 47.83,
+      "end": 51.18,
+      "ref_start": 62.58,
+      "ref_end": 65.98
+    },
+    {
+      "section": "Verse 1",
+      "text": "留下只拥有遗憾",
+      "start": 51.64,
+      "end": 54.06,
+      "ref_start": 66.38,
+      "ref_end": 69.1
+    },
+    {
+      "section": "Pre-Chorus",
+      "text": "命运的安排",
+      "start": 54.06,
+      "end": 59.26,
+      "ref_start": 69.1,
+      "ref_end": 73.72
+    },
+    {
+      "section": "Pre-Chorus",
+      "text": "遵守自然的逻辑",
+      "start": 59.72,
+      "end": 63.07,
+      "ref_start": 74.22,
+      "ref_end": 76.82
+    },
+    {
+      "section": "Pre-Chorus",
+      "text": "谁都无法揭谜底",
+      "start": 63.07,
+      "end": 68.73,
+      "ref_start": 76.82,
+      "ref_end": 82.8
+    },
+    {
+      "section": "Chorus",
+      "text": "远离家乡不胜唏嘘",
+      "start": 68.73,
+      "end": 75.79,
+      "ref_start": 82.8,
+      "ref_end": 89.61
+    },
+    {
+      "section": "Chorus",
+      "text": "幻化成秋叶",
+      "start": 76.16,
+      "end": 78.11,
+      "ref_start": 90.03,
+      "ref_end": 91.99
+    },
+    {
+      "section": "Chorus",
+      "text": "而我却像落叶归根",
+      "start": 79.6,
+      "end": 83.5,
+      "ref_start": 93.28,
+      "ref_end": 97.24
+    },
+    {
+      "section": "Chorus",
+      "text": "坠在你心间",
+      "start": 83.5,
+      "end": 86.1,
+      "ref_start": 97.24,
+      "ref_end": 99.94
+    },
+    {
+      "section": "Chorus",
+      "text": "几分忧郁几分孤单",
+      "start": 87.03,
+      "end": 91.21,
+      "ref_start": 100.84,
+      "ref_end": 104.9
+    },
+    {
+      "section": "Chorus",
+      "text": "都心甘情愿",
+      "start": 91.49,
+      "end": 93.81,
+      "ref_start": 105.26,
+      "ref_end": 107.6
+    },
+    {
+      "section": "Chorus",
+      "text": "我的爱像落叶归根",
+      "start": 93.81,
+      "end": 99.1,
+      "ref_start": 107.6,
+      "ref_end": 112.73
+    },
+    {
+      "section": "Chorus",
+      "text": "家唯独在你身边",
+      "start": 99.1,
+      "end": 104.12,
+      "ref_start": 112.73,
+      "ref_end": 116.76
+    },
+    {
+      "section": "Verse 2",
+      "text": "举头望无尽灰云",
+      "start": 128.17,
+      "end": 129.29,
+      "ref_start": 150.52,
+      "ref_end": 153.74
+    },
+    {
+      "section": "Verse 2",
+      "text": "那季节叫做寂寞",
+      "start": 129.29,
+      "end": 131.42,
+      "ref_start": 154.16,
+      "ref_end": 157.18
+    },
+    {
+      "section": "Verse 2",
+      "text": "背包塞满了家用",
+      "start": 131.42,
+      "end": 136.25,
+      "ref_start": 157.18,
+      "ref_end": 161.31
+    },
+    {
+      "section": "Verse 2",
+      "text": "路就这样开始走",
+      "start": 137.0,
+      "end": 140.16,
+      "ref_start": 162.11,
+      "ref_end": 165.09
+    },
+    {
+      "section": "Verse 2",
+      "text": "日不见太阳的暖",
+      "start": 140.16,
+      "end": 143.59,
+      "ref_start": 165.09,
+      "ref_end": 168.6
+    },
+    {
+      "section": "Verse 2",
+      "text": "夜不见月光的蓝",
+      "start": 145.54,
+      "end": 149.07,
+      "ref_start": 170.0,
+      "ref_end": 173.28
+    },
+    {
+      "section": "Verse 2",
+      "text": "不得不选择寒冷的开始",
+      "start": 149.07,
+      "end": 152.97,
+      "ref_start": 173.28,
+      "ref_end": 177.2
+    },
+    {
+      "section": "Verse 2",
+      "text": "留下只拥有遗憾",
+      "start": 153.53,
+      "end": 156.04,
+      "ref_start": 177.8,
+      "ref_end": 180.1
+    },
+    {
+      "section": "Pre-Chorus",
+      "text": "命运的安排",
+      "start": 156.04,
+      "end": 158.73,
+      "ref_start": 180.1,
+      "ref_end": 182.4
+    },
+    {
+      "section": "Pre-Chorus",
+      "text": "遵守自然的逻辑",
+      "start": 161.24,
+      "end": 164.68,
+      "ref_start": 184.96,
+      "ref_end": 187.94
+    },
+    {
+      "section": "Pre-Chorus",
+      "text": "谁都无法揭谜底",
+      "start": 165.42,
+      "end": 171.18,
+      "ref_start": 188.66,
+      "ref_end": 194.32
+    },
+    {
+      "section": "Chorus",
+      "text": "远离家乡不胜唏嘘",
+      "start": 173.5,
+      "end": 177.86,
+      "ref_start": 196.6,
+      "ref_end": 200.68
+    },
+    {
+      "section": "Chorus",
+      "text": "幻化成秋叶",
+      "start": 177.86,
+      "end": 180.09,
+      "ref_start": 200.68,
+      "ref_end": 203.68
+    },
+    {
+      "section": "Chorus",
+      "text": "而我却像落叶归根",
+      "start": 181.02,
+      "end": 185.39,
+      "ref_start": 204.58,
+      "ref_end": 208.3
+    },
+    {
+      "section": "Chorus",
+      "text": "坠在你心间",
+      "start": 185.39,
+      "end": 188.08,
+      "ref_start": 208.3,
+      "ref_end": 211.28
+    },
+    {
+      "section": "Chorus",
+      "text": "几分忧郁几分孤单",
+      "start": 188.82,
+      "end": 192.73,
+      "ref_start": 212.0,
+      "ref_end": 215.92
+    },
+    {
+      "section": "Chorus",
+      "text": "都心甘情愿",
+      "start": 192.91,
+      "end": 195.42,
+      "ref_start": 216.18,
+      "ref_end": 218.72
+    },
+    {
+      "section": "Chorus",
+      "text": "我的爱像落叶归根",
+      "start": 196.35,
+      "end": 200.99,
+      "ref_start": 219.65,
+      "ref_end": 223.81
+    },
+    {
+      "section": "Chorus",
+      "text": "家唯独在你身边",
+      "start": 200.99,
+      "end": 205.17,
+      "ref_start": 223.81,
+      "ref_end": 227.95
+    },
+    {
+      "section": "Bridge",
+      "text": "但愿陪你找回",
+      "start": 205.17,
+      "end": 208.33,
+      "ref_start": 227.95,
+      "ref_end": 230.89
+    },
+    {
+      "section": "Bridge",
+      "text": "所遗失的永恒",
+      "start": 208.33,
+      "end": 211.12,
+      "ref_start": 230.89,
+      "ref_end": 233.49
+    },
+    {
+      "section": "Bridge",
+      "text": "当我开口你却沉默",
+      "start": 211.12,
+      "end": 216.04,
+      "ref_start": 233.49,
+      "ref_end": 238.74
+    },
+    {
+      "section": "Bridge",
+      "text": "只剩一场梦",
+      "start": 216.04,
+      "end": 234.89,
+      "ref_start": 238.74,
+      "ref_end": 256.9
+    },
+    {
+      "section": "Final Chorus",
+      "text": "我却像落叶归根",
+      "start": 234.89,
+      "end": 236.47,
+      "ref_start": 256.9,
+      "ref_end": 258.8
+    },
+    {
+      "section": "Final Chorus",
+      "text": "坠在你心间",
+      "start": 236.75,
+      "end": 239.17,
+      "ref_start": 259.18,
+      "ref_end": 261.84
+    },
+    {
+      "section": "Final Chorus",
+      "text": "几分忧郁几分孤单",
+      "start": 240.09,
+      "end": 243.53,
+      "ref_start": 262.78,
+      "ref_end": 265.88
+    },
+    {
+      "section": "Final Chorus",
+      "text": "都心甘情愿",
+      "start": 243.53,
+      "end": 274.55,
+      "ref_start": 265.88,
+      "ref_end": 272.47
+    },
+    {
+      "section": "Final Chorus",
+      "text": "我的爱像落叶归根",
+      "start": 274.74,
+      "end": 285.98,
+      "ref_start": 272.66,
+      "ref_end": 275.5
+    },
+    {
+      "section": "Final Chorus",
+      "text": "家唯独在你身边",
+      "start": 286.53,
+      "end": 290.25,
+      "ref_start": 276.05,
+      "ref_end": 288.15
+    }
+  ],
+  "sections": [
+    {
+      "name": "Verse 1",
+      "start": 21.64,
+      "end": 54.06,
+      "lines": [
+        "举头望无尽灰云",
+        "那季节叫做寂寞",
+        "背包塞满了家用",
+        "路就这样开始走",
+        "日不见太阳的暖",
+        "夜不见月光的蓝",
+        "不得不选择寒冷的开始",
+        "留下只拥有遗憾"
+      ]
+    },
+    {
+      "name": "Pre-Chorus",
+      "start": 54.06,
+      "end": 68.73,
+      "lines": [
+        "命运的安排",
+        "遵守自然的逻辑",
+        "谁都无法揭谜底"
+      ]
+    },
+    {
+      "name": "Chorus",
+      "start": 68.73,
+      "end": 128.17,
+      "lines": [
+        "远离家乡不胜唏嘘",
+        "幻化成秋叶",
+        "而我却像落叶归根",
+        "坠在你心间",
+        "几分忧郁几分孤单",
+        "都心甘情愿",
+        "我的爱像落叶归根",
+        "家唯独在你身边"
+      ]
+    },
+    {
+      "name": "Verse 2",
+      "start": 128.17,
+      "end": 156.04,
+      "lines": [
+        "举头望无尽灰云",
+        "那季节叫做寂寞",
+        "背包塞满了家用",
+        "路就这样开始走",
+        "日不见太阳的暖",
+        "夜不见月光的蓝",
+        "不得不选择寒冷的开始",
+        "留下只拥有遗憾"
+      ]
+    },
+    {
+      "name": "Pre-Chorus",
+      "start": 156.04,
+      "end": 173.5,
+      "lines": [
+        "命运的安排",
+        "遵守自然的逻辑",
+        "谁都无法揭谜底"
+      ]
+    },
+    {
+      "name": "Chorus",
+      "start": 173.5,
+      "end": 205.17,
+      "lines": [
+        "远离家乡不胜唏嘘",
+        "幻化成秋叶",
+        "而我却像落叶归根",
+        "坠在你心间",
+        "几分忧郁几分孤单",
+        "都心甘情愿",
+        "我的爱像落叶归根",
+        "家唯独在你身边"
+      ]
+    },
+    {
+      "name": "Bridge",
+      "start": 205.17,
+      "end": 234.89,
+      "lines": [
+        "但愿陪你找回",
+        "所遗失的永恒",
+        "当我开口你却沉默",
+        "只剩一场梦"
+      ]
+    },
+    {
+      "name": "Final Chorus",
+      "start": 234.89,
+      "end": 290.25,
+      "lines": [
+        "我却像落叶归根",
+        "坠在你心间",
+        "几分忧郁几分孤单",
+        "都心甘情愿",
+        "我的爱像落叶归根",
+        "家唯独在你身边"
+      ]
+    }
+  ]
+}

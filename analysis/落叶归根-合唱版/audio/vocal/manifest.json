@@ -1,0 +1,12 @@
+{
+  "vocal": "work/score_synth/vocal_v3/vocal.wav",
+  "piano": "work/score_synth/piano_new.wav",
+  "piano_gain_db": 2.07,
+  "output": {
+    "wav": "work/score_synth/mix_v3/final.wav",
+    "mp3": "work/score_synth/mix_v3/final.mp3",
+    "duration_sec": 293.88,
+    "lufs": -13.07,
+    "true_peak": -1.49
+  }
+}

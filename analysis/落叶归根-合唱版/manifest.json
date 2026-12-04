@@ -1,0 +1,144 @@
+{
+  "root": "analysis/落叶归根-合唱版",
+  "count": 23,
+  "files": [
+    {
+      "path": "arrangement.png",
+      "bytes": 49390,
+      "duration_sec": null,
+      "sha256_12": "3b6e5cc7b0f2"
+    },
+    {
+      "path": "lyrics.json",
+      "bytes": 10882,
+      "duration_sec": null,
+      "sha256_12": "d0762e91e9d5"
+    },
+    {
+      "path": "lyrics.lrc",
+      "bytes": 1688,
+      "duration_sec": null,
+      "sha256_12": "10cc3ba00597"
+    },
+    {
+      "path": "part_sections.json",
+      "bytes": 2526,
+      "duration_sec": null,
+      "sha256_12": "501f0e0ecd13"
+    },
+    {
+      "path": "report.md",
+      "bytes": 6820,
+      "duration_sec": null,
+      "sha256_12": "056278ccf62f"
+    },
+    {
+      "path": "sections.json",
+      "bytes": 6257,
+      "duration_sec": null,
+      "sha256_12": "d4fc9e24d99c"
+    },
+    {
+      "path": "parts/choir_parts_mix.mp3",
+      "bytes": 5979885,
+      "duration_sec": 298.97,
+      "sha256_12": "30d7cdab0f1a"
+    },
+    {
+      "path": "parts/part_A.mid",
+      "bytes": 3495,
+      "duration_sec": null,
+      "sha256_12": "2a6b34861ce9"
+    },
+    {
+      "path": "parts/part_A.mp3",
+      "bytes": 4753911,
+      "duration_sec": 297.09,
+      "sha256_12": "dc787a13ad66"
+    },
+    {
+      "path": "parts/part_B.mid",
+      "bytes": 3886,
+      "duration_sec": null,
+      "sha256_12": "89f0450a2a12"
+    },
+    {
+      "path": "parts/part_B.mp3",
+      "bytes": 4784004,
+      "duration_sec": 298.97,
+      "sha256_12": "fa08258dd362"
+    },
+    {
+      "path": "parts/part_S.mid",
+      "bytes": 4891,
+      "duration_sec": null,
+      "sha256_12": "54de1326ca21"
+    },
+    {
+      "path": "parts/part_S.mp3",
+      "bytes": 4765614,
+      "duration_sec": 297.82,
+      "sha256_12": "e2517b1d0f73"
+    },
+    {
+      "path": "parts/part_T.mid",
+      "bytes": 3733,
+      "duration_sec": null,
+      "sha256_12": "845c737710db"
+    },
+    {
+      "path": "parts/part_T.mp3",
+      "bytes": 4780243,
+      "duration_sec": 298.74,
+      "sha256_12": "0b2a46685656"
+    },
+    {
+      "path": "piano/piano_seg0.mid",
+      "bytes": 442,
+      "duration_sec": null,
+      "sha256_12": "305cd6da2aaf"
+    },
+    {
+      "path": "piano/piano_seg0.mp3",
+      "bytes": 342352,
+      "duration_sec": 21.37,
+      "sha256_12": "a1526a09d2ab"
+    },
+    {
+      "path": "piano/piano_seg1.mid",
+      "bytes": 420,
+      "duration_sec": null,
+      "sha256_12": "bbf18211a687"
+    },
+    {
+      "path": "piano/piano_seg1.mp3",
+      "bytes": 374117,
+      "duration_sec": 23.35,
+      "sha256_12": "87d8a23429dc"
+    },
+    {
+      "path": "piano/piano_seg2.mid",
+      "bytes": 224,
+      "duration_sec": null,
+      "sha256_12": "4c7cac52a13b"
+    },
+    {
+      "path": "piano/piano_seg2.mp3",
+      "bytes": 226159,
+      "duration_sec": 14.11,
+      "sha256_12": "ac620b05d45b"
+    },
+    {
+      "path": "stems/accompaniment_piano.flac",
+      "bytes": 15371817,
+      "duration_sec": 294.78,
+      "sha256_12": "dd1193a6727e"
+    },
+    {
+      "path": "stems/vocals.flac",
+      "bytes": 17028019,
+      "duration_sec": 294.78,
+      "sha256_12": "fd35e0ea7834"
+    }
+  ]
+}

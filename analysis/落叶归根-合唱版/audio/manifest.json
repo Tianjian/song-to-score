@@ -1,0 +1,28 @@
+{
+  "source": "/home/toby/Desktop/LinuxMusic/demo/work/choir/score/choir_score.musicxml",
+  "outputs": {
+    "full": {
+      "file": "full.wav",
+      "duration_sec": 291.81
+    },
+    "choir": {
+      "file": "choir.wav",
+      "duration_sec": 291.81
+    },
+    "piano": {
+      "file": "piano.wav",
+      "duration_sec": 291.81
+    }
+  },
+  "mix": {
+    "file": "choir_piano.wav",
+    "duration_sec": 291.81,
+    "mp3": "choir_piano.mp3",
+    "lufs": -13.47,
+    "true_peak": -1.49
+  },
+  "instruments": {
+    "SATB": "Choir Aahs (GM 53)",
+    "Piano": "Acoustic Grand (GM 1)"
+  }
+}

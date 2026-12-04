@@ -1,0 +1,84 @@
+{
+  "root": "analysis/落叶归根",
+  "count": 13,
+  "files": [
+    {
+      "path": "arrangement.png",
+      "bytes": 50788,
+      "duration_sec": null,
+      "sha256_12": "50d8b407f1d0"
+    },
+    {
+      "path": "lyrics.json",
+      "bytes": 19250,
+      "duration_sec": null,
+      "sha256_12": "a00a741139da"
+    },
+    {
+      "path": "lyrics.lrc",
+      "bytes": 1663,
+      "duration_sec": null,
+      "sha256_12": "b6002bcbe9ed"
+    },
+    {
+      "path": "report.md",
+      "bytes": 7501,
+      "duration_sec": null,
+      "sha256_12": "04bef5024f09"
+    },
+    {
+      "path": "sections.json",
+      "bytes": 7404,
+      "duration_sec": null,
+      "sha256_12": "8a238752dc12"
+    },
+    {
+      "path": "spectrogram.png",
+      "bytes": 391187,
+      "duration_sec": null,
+      "sha256_12": "3c44a925d60b"
+    },
+    {
+      "path": "preview/stems_demo.mp3",
+      "bytes": 769297,
+      "duration_sec": 32.03,
+      "sha256_12": "424ac9f2c9f0"
+    },
+    {
+      "path": "stems/bass.flac",
+      "bytes": 9567335,
+      "duration_sec": 314.01,
+      "sha256_12": "29e438774c1a"
+    },
+    {
+      "path": "stems/drums.flac",
+      "bytes": 12151399,
+      "duration_sec": 314.01,
+      "sha256_12": "26b1db5d1880"
+    },
+    {
+      "path": "stems/other.flac",
+      "bytes": 25087284,
+      "duration_sec": 314.01,
+      "sha256_12": "a91cbb414f63"
+    },
+    {
+      "path": "stems/vocals.flac",
+      "bytes": 21991553,
+      "duration_sec": 314.01,
+      "sha256_12": "fee78ca7e518"
+    },
+    {
+      "path": "stems6/guitar.flac",
+      "bytes": 7562236,
+      "duration_sec": 314.01,
+      "sha256_12": "90e5da9b5750"
+    },
+    {
+      "path": "stems6/piano.flac",
+      "bytes": 17077451,
+      "duration_sec": 314.01,
+      "sha256_12": "6537e32132d8"
+    }
+  ]
+}

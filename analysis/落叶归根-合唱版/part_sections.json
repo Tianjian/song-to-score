@@ -1,0 +1,178 @@
+[
+  {
+    "name": "Verse 1",
+    "start": 21.64,
+    "end": 54.06,
+    "dur": 32.4,
+    "S": {
+      "notes": 58,
+      "cover": 0.6
+    },
+    "A": {
+      "notes": 42,
+      "cover": 0.76
+    },
+    "T": {
+      "notes": 47,
+      "cover": 0.58
+    },
+    "B": {
+      "notes": 84,
+      "cover": 0.86
+    }
+  },
+  {
+    "name": "Pre-Chorus",
+    "start": 54.06,
+    "end": 68.73,
+    "dur": 14.7,
+    "S": {
+      "notes": 28,
+      "cover": 0.77
+    },
+    "A": {
+      "notes": 23,
+      "cover": 0.65
+    },
+    "T": {
+      "notes": 20,
+      "cover": 0.97
+    },
+    "B": {
+      "notes": 20,
+      "cover": 0.62
+    }
+  },
+  {
+    "name": "Chorus",
+    "start": 68.73,
+    "end": 128.17,
+    "dur": 59.4,
+    "S": {
+      "notes": 138,
+      "cover": 1.1
+    },
+    "A": {
+      "notes": 84,
+      "cover": 0.54
+    },
+    "T": {
+      "notes": 96,
+      "cover": 0.78
+    },
+    "B": {
+      "notes": 82,
+      "cover": 0.5
+    }
+  },
+  {
+    "name": "Verse 2",
+    "start": 128.17,
+    "end": 156.04,
+    "dur": 27.9,
+    "S": {
+      "notes": 48,
+      "cover": 0.66
+    },
+    "A": {
+      "notes": 42,
+      "cover": 0.77
+    },
+    "T": {
+      "notes": 36,
+      "cover": 0.57
+    },
+    "B": {
+      "notes": 64,
+      "cover": 0.93
+    }
+  },
+  {
+    "name": "Pre-Chorus",
+    "start": 156.04,
+    "end": 173.5,
+    "dur": 17.5,
+    "S": {
+      "notes": 37,
+      "cover": 0.82
+    },
+    "A": {
+      "notes": 29,
+      "cover": 0.65
+    },
+    "T": {
+      "notes": 30,
+      "cover": 0.95
+    },
+    "B": {
+      "notes": 30,
+      "cover": 0.6
+    }
+  },
+  {
+    "name": "Chorus",
+    "start": 173.5,
+    "end": 205.17,
+    "dur": 31.7,
+    "S": {
+      "notes": 94,
+      "cover": 1.35
+    },
+    "A": {
+      "notes": 51,
+      "cover": 0.66
+    },
+    "T": {
+      "notes": 56,
+      "cover": 0.69
+    },
+    "B": {
+      "notes": 34,
+      "cover": 0.3
+    }
+  },
+  {
+    "name": "Bridge",
+    "start": 205.17,
+    "end": 234.89,
+    "dur": 29.7,
+    "S": {
+      "notes": 61,
+      "cover": 1.0
+    },
+    "A": {
+      "notes": 43,
+      "cover": 0.81
+    },
+    "T": {
+      "notes": 35,
+      "cover": 0.58
+    },
+    "B": {
+      "notes": 45,
+      "cover": 0.43
+    }
+  },
+  {
+    "name": "Final Chorus",
+    "start": 234.89,
+    "end": 290.25,
+    "dur": 55.4,
+    "S": {
+      "notes": 95,
+      "cover": 0.66
+    },
+    "A": {
+      "notes": 67,
+      "cover": 0.71
+    },
+    "T": {
+      "notes": 79,
+      "cover": 0.79
+    },
+    "B": {
+      "notes": 79,
+      "cover": 0.58
+    }
+  }
+]
