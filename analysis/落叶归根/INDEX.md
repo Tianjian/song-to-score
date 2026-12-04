@@ -71,3 +71,9 @@ python analyze_song.py --work work/roots --stems work/roots/sep/htdemucs/song
 - 源为窄带现场录音（8 kHz 以上能量 0.09%），**drums/bass 两轨不可用**，仅作编配密度指示。
 - 和弦为 chroma 模板匹配，只看走向；精确和弦需 chord-extractor / madmom。
 - 速度按半速记谱 64 BPM（原始检测 129.2），小节 3.75 s。
+
+
+---
+
+> **关于音频文件**：`stems/*.flac` 与部分音频未纳入 git（体积原因），
+> 可用 `demo/remix_pipeline.sh` 或 `make separate` 重新生成；表格与 JSON 结果均已入库。

@@ -74,3 +74,9 @@ python piano_melody.py work/choir/piano_gaps/seg0.wav --out work/choir/piano_gap
 - **声部不是真分离**：无开源四部合唱分离模型，转录按音域先验归属，重叠区有歧义。
 - **钢琴旋律只在前奏/间奏/尾奏**：副歌段是伴奏织体，取最高声部≠歌曲主旋律。
 - **歌词时间轴来自 DTW**：两版编曲差异大的段落可能偏移 0.5 s 以上。
+
+
+---
+
+> **关于音频文件**：除两个交付用的 160k mp3（`audio/vocal/`）外，其余 wav/flac 中间产物未入库；
+> 可用 `docs/PIPELINE.md` 的命令重新生成。

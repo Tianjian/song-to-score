@@ -25,7 +25,7 @@
 | **可编辑谱面** | [`choir_score.musicxml`](analysis/落叶归根-合唱版/score/choir_score.musicxml) | MuseScore/Sibelius/Dorico 可直接打开 |
 | **AI 人声版** | [`audio/vocal/choir_piano_diffsinger.mp3`](analysis/落叶归根-合唱版/audio/vocal/choir_piano_diffsinger.mp3) | DiffSinger 唱出歌词 + 钢琴，4:52 |
 | **柱式和声版** | [`audio/vocal/chorale_version.mp3`](analysis/落叶归根-合唱版/audio/vocal/chorale_version.mp3) | 按拍和弦化，吐字最清楚 |
-| **分轨** | [`analysis/落叶归根/stems/`](analysis/落叶归根/stems/) | 人声/伴奏/鼓/贝斯（FLAC） |
+| **分轨** | ——（未入库） | 人声/伴奏/鼓/贝斯 FLAC，约 68 MB，用 `make separate` 重新生成 |
 | **歌词时间轴** | [`lyrics.lrc`](analysis/落叶归根-合唱版/lyrics.lrc) | 48 行，行级 ±0.1 s |
 | **分析报告** | [合唱版](analysis/落叶归根-合唱版/report.md) · [单人版](analysis/落叶归根/report.md) · [曲谱对照](analysis/落叶归根-合唱版/score-comparison.md) | 结构/配器/转录/对照 |
 
