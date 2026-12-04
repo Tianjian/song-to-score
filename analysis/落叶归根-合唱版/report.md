@@ -50,8 +50,8 @@
 
 | 轨 | 内容 | 可用性 |
 |---|---|---|
-| [`stems/vocals.flac`](stems/vocals.flac) | 合唱人声（SATB 混合） | ✅ 可用 |
-| [`stems/accompaniment_piano.flac`](stems/accompaniment_piano.flac) | 钢琴伴奏 + 厅堂混响 | ✅ 可用 |
+| `stems/vocals.flac`（未入库） | 合唱人声（SATB 混合） | ✅ 可用 |
+| `stems/accompaniment_piano.flac`（未入库） | 钢琴伴奏 + 厅堂混响 | ✅ 可用 |
 | drums / bass | 残渣 | ❌ 忽略 |
 
 ---
@@ -67,7 +67,7 @@
 | 男高 T | A2–A5 | **A3 (57)** | 440 | `parts/part_T.mp3`（未入库） |
 | 男低 B | D2–D4 | **C3 (48)** | 473 | `parts/part_B.mp3`（未入库） |
 
-- 每声部 MIDI 在 [`parts/`](parts/)，四部合成试听 [`parts/choir_parts_mix.mp3`](parts/choir_parts_mix.mp3)
+- 每声部 MIDI 在 `parts/`，四部合成试听 `parts/choir_parts_mix.mp3`（音频未入库）
 - **可信度自检**：四部重新合成的合唱与原人声轨的 chroma 相关 **0.513**（中高）；和弦级走向大致对得上，细节（装饰音、混响尾巴）不精确
 - **重要限制**：这不是声源分离。SATB 音域在交界处重叠（女低/男高共享 F3–C5），同一时刻 4 个音只能靠“显著性 + 音域先验”猜；低音区常有八度歧义。要真正的四部人声分离，需要专门的合唱分离模型（目前没有可直接用的开源权重）。
 
