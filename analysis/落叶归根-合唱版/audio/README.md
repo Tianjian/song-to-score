@@ -4,10 +4,10 @@
 
 | 文件 | 内容 | 时长 | 说明 |
 |---|---|---|---|
-| [`choir_piano.mp3`](choir_piano.mp3) | **合唱 + 钢琴混音** | 5:32 | −14 LUFS 母带，256 kbps |
-| [`choir_piano.wav`](choir_piano.wav) | 同上（无损） | 5:32 | 48 kHz / 24-bit，−13.5 LUFS / TP −1.5 dB |
-| [`choir.mp3`](choir.mp3) | 合唱分轨 | 5:32 | SATB 四声部 → Choir Aahs |
-| [`piano.mp3`](piano.mp3) | 钢琴分轨 | 5:32 | 缩编伴奏 |
+| `choir_piano.mp3`（未入库） | **合唱 + 钢琴混音** | 5:32 | −14 LUFS 母带，256 kbps |
+| `choir_piano.wav`（未入库） | 同上（无损） | 5:32 | 48 kHz / 24-bit，−13.5 LUFS / TP −1.5 dB |
+| `choir.mp3`（未入库） | 合唱分轨 | 5:32 | SATB 四声部 → Choir Aahs |
+| `piano.mp3`（未入库） | 钢琴分轨 | 5:32 | 缩编伴奏 |
 | [`wave.png`](wave.png) | 波形图 | — | 前 16 s 只有钢琴（声部休止） |
 
 ## 怎么出的声

@@ -62,10 +62,10 @@
 
 | 声部 | 音域（MIDI） | 中位音高 | 转录音符数 | 试听 |
 |---|---|---|---|---|
-| 女高 S | C4–C6 | **D5 (74)** | 614 | [part_S.mp3](parts/part_S.mp3) |
-| 女低 A | F3–F5 | **F4 (65)** | 409 | [part_A.mp3](parts/part_A.mp3) |
-| 男高 T | A2–A5 | **A3 (57)** | 440 | [part_T.mp3](parts/part_T.mp3) |
-| 男低 B | D2–D4 | **C3 (48)** | 473 | [part_B.mp3](parts/part_B.mp3) |
+| 女高 S | C4–C6 | **D5 (74)** | 614 | `parts/part_S.mp3`（未入库） |
+| 女低 A | F3–F5 | **F4 (65)** | 409 | `parts/part_A.mp3`（未入库） |
+| 男高 T | A2–A5 | **A3 (57)** | 440 | `parts/part_T.mp3`（未入库） |
+| 男低 B | D2–D4 | **C3 (48)** | 473 | `parts/part_B.mp3`（未入库） |
 
 - 每声部 MIDI 在 [`parts/`](parts/)，四部合成试听 [`parts/choir_parts_mix.mp3`](parts/choir_parts_mix.mp3)
 - **可信度自检**：四部重新合成的合唱与原人声轨的 chroma 相关 **0.513**（中高）；和弦级走向大致对得上，细节（装饰音、混响尾巴）不精确
@@ -99,9 +99,9 @@
 
 | 段落 | 时间 | 音符数 | 音域 | 文件 |
 |---|---|---|---|---|
-| 前奏 | 3.0–21.8 s | 46 | MIDI 55–89 | [piano_seg0.mp3](piano/piano_seg0.mp3) |
-| 间奏 | 104.6–125.2 s | 43 | MIDI 55–84 | [piano_seg1.mp3](piano/piano_seg1.mp3) |
-| 尾奏 | 281.7–294.8 s | 21 | MIDI 53–84 | [piano_seg2.mp3](piano/piano_seg2.mp3) |
+| 前奏 | 3.0–21.8 s | 46 | MIDI 55–89 | `piano/piano_seg0.mp3`（未入库） |
+| 间奏 | 104.6–125.2 s | 43 | MIDI 55–84 | `piano/piano_seg1.mp3`（未入库） |
+| 尾奏 | 281.7–294.8 s | 21 | MIDI 53–84 | `piano/piano_seg2.mp3`（未入库） |
 
 - 前奏与间奏的音级集合相似度 **0.875**（移调后），判断是**同一主题的再现**
 - 钢琴前奏与主歌人声的音级分布相关 **0.52**，说明前奏预示了主歌调性/音材料，但不是逐音跟随

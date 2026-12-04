@@ -7,7 +7,7 @@
 
 ## 阶段 0｜先搞清楚"什么工具能被 agent 驱动"
 
-产出：[`docs/tool-research.md`](tool-research.md)、[`docs/research/`](research/)
+产出：[`docs/tool-research.md`](tool-research.md)、[`research/`](../research/)
 
 - 并行调研三条线：Linux 原生 DAW / 可编程合成引擎 / 网页 SaaS 与云 API
 - 结论：**"agent 友好"和"功能强"是两套排序**。评分 5 分的全是命令行工具（ffmpeg/sox/fluidsynth/Csound/LilyPond/pedalboard）；功能强的 DAW（Bitwig/Renoise/Qtractor）导出锁死在 GUI
