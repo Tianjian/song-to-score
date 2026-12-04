@@ -1,6 +1,8 @@
 # 落叶归根分析流水线（命令速查 + 环境自检）
 # 全部假设在仓库根目录执行；音频素材不在仓库里，需自备。
 PY      := .venv-audio/bin/python
+# check 目标用可用的解释器（新克隆没有 venv 时退回系统 python3）
+PY_CHECK := $(shell [ -x .venv-audio/bin/python ] && echo .venv-audio/bin/python || echo python3)
 PYMIX   := .venv/bin/python
 MS      := demo/tools/squashfs-root/AppRun
 WORK    ?= demo/work/roots
@@ -23,7 +25,7 @@ help:
 	@echo "make mix        # 人声 + 钢琴混音"
 
 check:
-	@for f in demo/*.py; do $(PY) -m py_compile "$$f" || exit 1; done
+	@for f in demo/*.py; do $(PY_CHECK) -m py_compile "$$f" || exit 1; done
 	@for f in demo/*.sh; do bash -n "$$f" || exit 1; done
 	@echo "✓ python/sh 语法检查通过"
 
