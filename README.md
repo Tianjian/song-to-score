@@ -66,7 +66,7 @@ mp4 ──ffmpeg──> wav ──demucs──> {vocals, piano, other}
 ├── docs/
 │   ├── ANALYSIS-LOG.md     # 完整分析日志（决策、数字、版本演进）
 │   ├── PIPELINE.md         # 流水线命令与输出契约
-│   ├── tool-research.md    # Linux 音乐工具的 agent 友好度调研
+│   └── tool-research.md    # Linux 音乐工具的 agent 友好度调研
 ├── research/               # 四份深度调研（分离/结构/转谱/云 API）
 ├── demo/                   # 全部脚本（.py/.sh）
 ├── analysis/
