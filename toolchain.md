@@ -177,7 +177,7 @@ python align_lyrics.py lyrics.txt whisper.json --out lyrics.json --lrc lyrics.lr
 - 对齐代价（DP 总代价）可作质量指标：约等于字数的 30–40% 属正常（有错字/漏字）。
 - 无词段落（间奏、尾奏「喔～」）whisper 不出来，属于正常。
 
-实测（《落叶归根》5:14）：48 行全部对齐，行级误差约 ±0.1 s，处理约 27 s（CPU）。
+实测（案例 02，5:14 的合唱现场）：48 行全部对齐，行级误差约 ±0.1 s，处理约 27 s（CPU）。
 
 ### 4.6 多版本对齐（复音素材的救命方法）
 
@@ -446,10 +446,10 @@ ElevenLabs 生成 → 同厂 2-stem → 只留 vocals → 本机测 BPM/调性
 | [`demo/make_chorale.py`](demo/make_chorale.py) | 把细碎旋律按拍和弦化（柱式和声，吐字最清楚） |
 | [`demo/mix_parts.py`](demo/mix_parts.py) | 四声部独立渲染后的分轨混音（声像/电平/EQ） |
 | [`demo/mix_vocal_piano.py`](demo/mix_vocal_piano.py) | AI 人声 + 钢琴混音（人声链 + loudnorm） |
-| [`analysis/落叶归根-合唱版/audio/`](analysis/落叶归根-合唱版/audio/) | 合成结果：合唱+钢琴、合唱分轨、钢琴分轨 |
-| [`analysis/落叶归根-合唱版/`](analysis/落叶归根-合唱版/) | 合唱案例：DTW 歌词、SATB 转录、钢琴旋律 |
-| [`analysis/落叶归根-合唱版/score/`](analysis/落叶归根-合唱版/score/) | **完整转录谱**：17 页 PDF + MusicXML + MIDI |
-| [`analysis/落叶归根/`](analysis/落叶归根/) | 完整案例：分轨 flac、LRC、段落表、配器地图、报告 |
+| [`cases/02-choir-performance/audio/`](cases/02-choir-performance/audio/) | 验证案例 02 的合成结果：合唱+钢琴、分轨 |
+| [`cases/02-choir-performance/`](cases/02-choir-performance/) | 验证案例 02（合唱）：DTW 歌词、SATB 转录、钢琴旋律 |
+| [`cases/02-choir-performance/score/`](cases/02-choir-performance/score/) | 验证案例 02 的**完整转录谱**：17 页 PDF + MusicXML + MIDI |
+| [`cases/01-solo-recording/`](cases/01-solo-recording/) | 验证案例 01（单人演唱）：分轨、LRC、段落表、配器地图、报告 |
 | [`hybrid-plan.md`](hybrid-plan.md) | AI API × 传统合成器的组合方案 |
 | [`demo/setup_audio_env.sh`](demo/setup_audio_env.sh) | 重建两个 Python 环境（`.venv` 编排 / `.venv-audio` 分离+分析） |
 | `demo/samples/persephone*.mp3` | 测试素材（ccMixter, CC-BY 3.0, snowflake；含官方 acapella 用于质检） |

@@ -1,78 +1,73 @@
-# 落叶归根 · 从现场录音到合唱谱与 AI 人声
+# 从录音到谱面与 AI 人声 · 音频逆向工程工具链
 
-> 一个**全本地、全命令行**的音频逆向工程案例：把一段现场演出录像，拆成人声/伴奏/声部，
-> 对齐歌词，还原成可编辑的 **MusicXML 合唱谱**，再用 **DiffSinger** 唱出来。
-> 零云 API、零 GUI、零 root。
+> 一套**全本地、全命令行、零 GUI**的音频逆向工程流水线：
+> 把一段演出录音拆成人声/伴奏/声部，对齐歌词，还原成可编辑的 **MusicXML 谱**，再用 **DiffSinger** 唱出来。
+> 工具链与曲目无关；仓库里的两个案例只是验证。
 
-![配器地图](analysis/落叶归根-合唱版/arrangement.png)
+![配器地图](cases/02-choir-performance/arrangement.png)
 
 ---
 
 ## 这个仓库是什么
 
-两条线合在一起：
+1. **工具链**：分轨 → 结构/段落 → 歌词对齐 → 声部转录 → 谱面 → 钢琴/人声合成 → 混音。
+   20 个脚本，全部可用命令行驱动，不依赖 GUI、不需要 root、不调用云 API。
+2. **验证案例**：两个真实录音（单人演唱 / 合唱现场）跑通全流程，保留分析产物、谱面与音频，
+   并记录每一步的实测数字与翻车点。
 
-1. **案例**：对王力宏《落叶归根》的两个版本（单人演唱录像 / 国家大剧院合唱）做完整分析——
-   分轨、结构、歌词、声部、谱面、音频合成。
-2. **工具链**：把上面每一步做成可复用的脚本，并记录每个工具的「agent 友好度」评测
-   （见 [`docs/tool-research.md`](docs/tool-research.md) 与 [`toolchain.md`](toolchain.md)）。
+> 曲目信息只出现在 `cases/` 内；工具链与文档保持通用。
 
-## 成果
+## 验证案例
 
-| 产物 | 链接 | 说明 |
-|---|---|---|
-| **合唱转录谱** | [`analysis/落叶归根-合唱版/score/choir_score.pdf`](analysis/落叶归根-合唱版/score/choir_score.pdf) | 17 页 A4，SATB + 钢琴缩编 + 歌词 + 段落记号 |
-| **可编辑谱面** | [`choir_score.musicxml`](analysis/落叶归根-合唱版/score/choir_score.musicxml) | MuseScore/Sibelius/Dorico 可直接打开 |
-| **AI 人声版** | [`audio/vocal/choir_piano_diffsinger.mp3`](analysis/落叶归根-合唱版/audio/vocal/choir_piano_diffsinger.mp3) | DiffSinger 唱出歌词 + 钢琴，4:52 |
-| **柱式和声版** | [`audio/vocal/chorale_version.mp3`](analysis/落叶归根-合唱版/audio/vocal/chorale_version.mp3) | 按拍和弦化，吐字最清楚 |
-| **分轨** | ——（未入库） | 人声/伴奏/鼓/贝斯 FLAC，约 68 MB，用 `make separate` 重新生成 |
-| **歌词时间轴** | [`lyrics.lrc`](analysis/落叶归根-合唱版/lyrics.lrc) | 48 行，行级 ±0.1 s |
-| **分析报告** | [合唱版](analysis/落叶归根-合唱版/report.md) · [单人版](analysis/落叶归根/report.md) · [曲谱对照](analysis/落叶归根-合唱版/score-comparison.md) | 结构/配器/转录/对照 |
+| 案例 | 素材 | 关键结论 | 产物 |
+|---|---|---|---|
+| [`cases/01-solo-recording`](cases/01-solo-recording/) | 现场/手机录制，3:58，窄带 | 人声/伴奏可分离；鼓/贝斯因素材带宽只剩残渣 | 分轨、48 行 LRC、段落表、配器地图、报告 |
+| [`cases/02-choir-performance`](cases/02-choir-performance/) | 国家大剧院现场，4:55，窄带 | 复音素材 ASR 失效 → 用两版 DTW 迁移歌词；SATB 近似转录 | 17 页转录谱（PDF/MusicXML）、AI 人声（DiffSinger）、曲谱对照 |
+
+两案共有的一条结论：**素材带宽决定分轨上限**——8 kHz 以上能量 <0.1% 的录音，鼓/贝斯的信息本来就不存在。
 
 ## 流水线
 
 ```
-mp4 ──ffmpeg──> wav ──demucs──> {vocals, piano, other}
-                                  │
-       ┌──────────────────────────┼──────────────────────────┐
-       ▼                          ▼                          ▼
-  结构/段落/和弦             歌词对齐（ASR 或 DTW 版本迁移）      声部转录（SATB）
-  analyze_structure.py        align_lyrics / align_versions     choir_parts.py
-       └──────────────────────────┼──────────────────────────┘
-                                  ▼
-                        MusicXML（make_score.py）
-                                  │
-                    ┌─────────────┴─────────────┐
-                    ▼                           ▼
-              MuseScore 排版 PDF           音频合成
-              (17 页 A4)              ┌───────┴────────┐
-                                      ▼                ▼
-                                传统音源          DiffSinger
-                                (aah + 钢琴)      (唱出歌词)
-                                      └───────┬────────┘
-                                              ▼
-                                    混音 / 母带（loudnorm）
+任意录音 (mp4/mp3/wav)
+   │ ffmpeg
+   ▼
+ wav ──demucs──> {vocals, piano/other, drums, bass}
+   │
+   ├─ 结构/段落/和弦 ── analyze_structure.py / analyze_song.py
+   ├─ 歌词对齐 ─────── transcribe_vocals + align_lyrics（单版本）
+   │                   或 align_versions（复音素材，DTW 版本迁移）
+   ├─ 声部转录 ─────── choir_parts.py（SATB 近似）/ voice_parts.py
+   ▼
+MusicXML（make_score.py：量化、单声部化、谱面约束、钢琴缩编）
+   │
+   ├─ MuseScore 无头排版 ──> PDF
+   ├─ MuseScore/FluidSynth ─> 合唱 aah + 钢琴音频（score_to_audio.py）
+   └─ OpenUtau + DiffSinger ─> 唱出歌词的人声（score_to_vocal.py）
+                                   │
+                                   ▼
+                       混音/母带（mix_vocal_piano.py / mix_parts.py）
 ```
 
-每一步的命令与产物契约见 [`docs/PIPELINE.md`](docs/PIPELINE.md)。
+命令与产物契约：[`docs/PIPELINE.md`](docs/PIPELINE.md)。
 
 ## 仓库结构
 
 ```
 .
 ├── README.md               # 本文件：项目总览
-├── toolchain.md            # 工具链手册（含 20+ 个实测坑）
+├── toolchain.md            # 工具链手册（评分模型 + 20+ 实测坑）
 ├── hybrid-plan.md          # 传统合成器 × AI API 的组合方案
 ├── docs/
-│   ├── ANALYSIS-LOG.md     # 完整分析日志（决策、数字、版本演进）
+│   ├── ANALYSIS-LOG.md     # 分析过程：阶段、数字、v3→v5 迭代
 │   ├── PIPELINE.md         # 流水线命令与输出契约
 │   └── tool-research.md    # Linux 音乐工具的 agent 友好度调研
 ├── research/               # 四份深度调研（分离/结构/转谱/云 API）
 ├── demo/                   # 全部脚本（.py/.sh）
-├── analysis/
-│   ├── 落叶归根/            # 单人版：分轨、LRC、段落、配器地图
-│   └── 落叶归根-合唱版/      # 合唱版：谱面、音频、声部、对照
-└── output/                 # 提取出的 mp3
+└── cases/
+    ├── README.md           # 案例说明与曲目信息
+    ├── 01-solo-recording/  # 单声部案例
+    └── 02-choir-performance/  # 复音/合唱案例
 ```
 
 ## 快速开始
@@ -82,44 +77,56 @@ mp4 ──ffmpeg──> wav ──demucs──> {vocals, piano, other}
 bash demo/setup_audio_env.sh
 bash demo/setup_localroot.sh
 
-# 2) 已有素材：分离 → 结构 → 歌词 → 谱面 → AI 人声
+# 2) 以任意一首歌为例：分离 → 结构 → 歌词 → 谱面
 cd demo
-python -m demucs -n htdemucs -j 4 -o work/roots/sep work/roots/song.wav
-python analyze_structure.py work/roots/instrumental.wav --json work/roots/structure.json --bpm-div 2
-python transcribe_vocals.py work/roots/sep/htdemucs/song/vocals.wav --out work/roots/whisper.json
-python align_lyrics.py work/roots/lyrics.txt work/roots/whisper.json --out work/roots/lyrics.json
-python make_score.py --work work/roots --out work/roots/score --bpm 64 --bars 84
+python -m demucs -n htdemucs -j 4 -o work/mycase/sep work/mycase/song.wav
+python analyze_structure.py work/mycase/instrumental.wav --json work/mycase/structure.json --bpm-div 2
+python transcribe_vocals.py work/mycase/sep/htdemucs/song/vocals.wav --out work/mycase/whisper.json
+python align_lyrics.py work/mycase/lyrics.txt work/mycase/whisper.json --out work/mycase/lyrics.json
+python make_score.py --work work/mycase --out work/mycase/score --bpm 64 --bars 84
 ```
 
-详细的 7 个阶段见 [`docs/PIPELINE.md`](docs/PIPELINE.md)。
+分阶段命令见 [`docs/PIPELINE.md`](docs/PIPELINE.md)；`make check` 可做语法自检。
+
+## 工具链能力
+
+| 输入 | 处理 | 输出 |
+|---|---|---|
+| 任意 mp4/mp3/wav | 分离（demucs）、结构、和弦、歌词 | `stems/`、`structure.json`、`lyrics.json/lrc` |
+| 单声部人声 | ASR + 字级对齐 | 逐行时间轴，误差 ~0.1 s |
+| 复音/合唱 | DTW 版本迁移（无需 ASR） | 同上，跨版本对齐 |
+| 和弦录音 | 多音高显著性 → 音域归属 | SATB 每声部 MIDI |
+| 音符+歌词 | MusicXML 生成 + MuseScore 排版 | PDF / MusicXML / MIDI |
+| 谱面 | MuseScore 音源 / DiffSinger | 合唱 aah + 钢琴，或唱出歌词的 AI 人声 |
+| AI 人声 + 伴奏 | 分轨 EQ/声像/电平 + loudnorm | 成品 mp3/wav |
 
 ## 关键发现（都来自实测）
 
-1. **素材决定上限**：两个版本的录像都是窄带现场采集（8 kHz 以上能量 <0.1%），鼓/贝斯的分轨只能到"残渣级"——不是算法问题。
-2. **DAW 不等于可自动化**：能一条命令渲染整张工程的只有 REAPER / LMMS；Ardour 要靠 `ardour8-export`，且**没有 `--no-gui`**。
-3. **复音素材做不了 ASR**：合唱版 Whisper 只出 9 段、一段横跨 90 秒；改用**两版之间 DTW 对齐**迁移歌词，首句误差 0.06 s。
+1. **素材决定上限**：窄带现场录音（8 kHz 以上 <0.1%）的鼓/贝斯分轨只能到"残渣级"，不是算法问题。
+2. **DAW 不等于可自动化**：能一条命令渲染整张工程的只有 REAPER / LMMS；Ardour 要靠 `ardour8-export`，且没有 `--no-gui`。
+3. **复音素材做不了 ASR**：合唱版 Whisper 只出 9 段、一段横跨 90 秒；两版 DTW 对齐迁移歌词，首句误差 0.06 s。
 4. **"重新编配"最便宜的实现是改 program_change**：同一份 MIDI 换 GM 音色，结构零变化、0.2 s 渲完。
-5. **AI 人声的门槛不是模型而是依赖**：DiffSinger 声库必须有 `dsdur/`、声码器要单独装、音素器要指定 `DIFFS ZH`、**引擎按 120 BPM 播放**（tick 要换算）。
-6. **对齐要分两层看**：音频时间轴对齐良好（中位残差 0.02 s），但谱面节拍网格只是近似（小节相位 RMS ~1 s）。
+5. **AI 人声的门槛不是模型而是依赖**：DiffSinger 声库必须有 `dsdur/`、声码器要单独装、音素器要指定、引擎按 120 BPM 播放（tick 要换算）。
+6. **对齐要分两层看**：音频时间轴对齐良好（中位残差 0.02 s），谱面节拍网格只是近似（小节相位 RMS ~1 s）。
 
 ## 已知限制
 
-- **音高来自转录**：SATB 谐波误判 → 唱错音；根治需要「符号引导转录」（用真实谱约束候选音）
-- **音色单一**：免费渠道只找到 Chiaki 一个完整声库；另两个中文声库是 2023 老格式（缺 `dsdur`）
-- **钢琴是生成的和声织体**，不是原谱钢琴声部；原谱的小提琴未包含
-- 谱面小节相位与恒定速度假设仍可改进（tempo map）
+- **音高来自转录**：复音和声有谐波误判 → 可能唱错音；根治需要「符号引导转录」（用真实谱约束候选音）
+- **音色有限**：完整可用的免费 DiffSinger 声库很少；多声部目前靠 formant 偏移 + 声像区分
+- **钢琴是生成的和声织体**，不是原谱钢琴声部
+- 谱面小节相位与恒定速度假设可继续改进（tempo map）
 
 ## 文档
 
 | 文件 | 内容 |
 |---|---|
-| [`docs/ANALYSIS-LOG.md`](docs/ANALYSIS-LOG.md) | 完整分析日志：阶段、数字、翻车点、版本 v1–v5 |
-| [`docs/PIPELINE.md`](docs/PIPELINE.md) | 7 个阶段的命令与输出契约 |
+| [`docs/ANALYSIS-LOG.md`](docs/ANALYSIS-LOG.md) | 分析过程：7 个阶段、实测数字、v3→v5 迭代 |
+| [`docs/PIPELINE.md`](docs/PIPELINE.md) | 各阶段命令与输出契约 |
 | [`toolchain.md`](toolchain.md) | 工具链手册：评分模型、实测坑、AI 歌声链路 |
-| [`docs/tool-research.md`](docs/tool-research.md) | 27 行工具清单 + 云 API 对照 |
+| [`docs/tool-research.md`](docs/tool-research.md) | 工具清单与云 API 对照 |
 | [`hybrid-plan.md`](hybrid-plan.md) | 传统合成器 × AI API 的组合方案 |
 
 ## 许可
 
-代码 MIT（见 `LICENSE`）。分析结果与谱面是音频的衍生转录，**仅供研究**；
-原曲词曲版权归王力宏及权利人，声库/音源版权归各自作者。
+代码 MIT（见 `LICENSE`）。`cases/` 下的谱面与音频是录音的衍生转录，**仅供研究**；
+原曲词曲版权归各自权利人，声库/音源版权归各自作者。

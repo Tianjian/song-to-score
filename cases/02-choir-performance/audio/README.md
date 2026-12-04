@@ -25,8 +25,8 @@ MusicXML（+ 同名 MIDI）
 
 ```bash
 cd demo
-./score_to_audio.sh ../analysis/落叶归根-合唱版/score/choir_score.musicxml \
-  ../analysis/落叶归根-合唱版/audio
+./score_to_audio.sh cases/02-choir-performance/score/choir_score.musicxml \
+  cases/02-choir-performance/audio
 ```
 
 ## 想要"唱出歌词"怎么办

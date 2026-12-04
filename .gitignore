@@ -16,18 +16,18 @@ demo/samples/
 *.wav
 *.flac
 *.ogg
-analysis/**/stems/**
-analysis/**/stems6/**
-analysis/**/*.mp3
-analysis/**/*.wav
+cases/**/stems/**
+cases/**/stems6/**
+cases/**/*.mp3
+cases/**/*.wav
 output/
 library/
 
 # 保留交付用的两个小体积成品（160k mp3）
-!analysis/落叶归根-合唱版/audio/vocal/choir_piano_diffsinger.mp3
-!analysis/落叶归根-合唱版/audio/vocal/chorale_version.mp3
-!analysis/落叶归根-合唱版/audio/vocal/vocal_only.mp3
-!analysis/落叶归根-合唱版/audio/vocal/abc_compare.mp3
+!cases/02-choir-performance/audio/vocal/choir_piano_diffsinger.mp3
+!cases/02-choir-performance/audio/vocal/chorale_version.mp3
+!cases/02-choir-performance/audio/vocal/vocal_only.mp3
+!cases/02-choir-performance/audio/vocal/abc_compare.mp3
 
 # ---- 杂项 ----
 *.AppImage
