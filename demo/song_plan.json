@@ -1,0 +1,26 @@
+{
+  "title": "Hybrid Demo - AI plan x SoundFont synth",
+  "bpm": 100,
+  "bars": 32,
+  "meter": "4/4",
+  "key": "Am",
+  "section_plan": [
+    {"name": "intro", "bars": 8},
+    {"name": "verse", "bars": 8},
+    {"name": "chorus", "bars": 8},
+    {"name": "outro", "bars": 8}
+  ],
+  "progression": [
+    ["Am", "F", "C", "G"],
+    ["Am", "F", "C", "G"],
+    ["F", "C", "G", "Am"],
+    ["Am", "F", "C", "G"]
+  ],
+  "tracks": [
+    {"name": "bass",  "channel": 1, "program": 33, "pattern": "root_half",      "octave": 1, "gain_db": -2.0, "pan": 0.0},
+    {"name": "pad",   "channel": 2, "program": 89, "pattern": "chord_sustain",  "octave": 4, "gain_db": -7.0, "pan": -0.15},
+    {"name": "keys",  "channel": 3, "program": 4,  "pattern": "chord_stabs",    "octave": 3, "gain_db": -10.0, "pan": 0.2},
+    {"name": "lead",  "channel": 4, "program": 81, "pattern": "arp16",          "octave": 5, "gain_db": -9.0, "pan": 0.3},
+    {"name": "drums", "channel": 10, "program": 0, "pattern": "pop_basic",      "octave": 0, "gain_db": -4.0, "pan": 0.0}
+  ]
+}
