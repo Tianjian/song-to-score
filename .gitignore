@@ -1,0 +1,38 @@
+# ---- Python 环境 ----
+.venv/
+.venv-audio/
+__pycache__/
+*.pyc
+
+# ---- 无 root 安装的音频工具 / 引擎（体积大，用 setup 脚本重建）----
+demo/localroot/
+demo/tools/
+demo/pkgs/
+demo/cs/
+demo/work/
+demo/samples/
+
+# ---- 大体积音频与中间产物 ----
+*.wav
+*.flac
+*.ogg
+analysis/**/stems/**
+analysis/**/stems6/**
+analysis/**/*.mp3
+analysis/**/*.wav
+output/
+library/
+
+# 保留交付用的两个小体积成品（160k mp3）
+!analysis/落叶归根-合唱版/audio/vocal/choir_piano_diffsinger.mp3
+!analysis/落叶归根-合唱版/audio/vocal/chorale_version.mp3
+
+# ---- 杂项 ----
+*.AppImage
+*.deb
+*.zip
+*.tar.gz
+.DS_Store
+
+# demo 生成物
+demo/out/
