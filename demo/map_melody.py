@@ -59,7 +59,7 @@ def main():
             dropped_tgt += 1; continue
         out.append({"start": round(ts, 3), "end": round(te, 3),
                     "midi": int(n["midi"]) + semis,
-                    "src_start": n["start"]})
+                    "src_start": n["start"], "char": n.get("char")})
 
     out.sort(key=lambda n: n["start"])
     json.dump({"source": args.melody, "map": args.vmap, "transpose": semis,

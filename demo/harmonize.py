@@ -138,9 +138,10 @@ def main():
             new.sort(key=lambda x: x[0])
             states = new[:args.beam]
             best = states[0][1]
+            ch = n.get("char")
             for part, p in zip("SATB", best):
                 notes.append({"part": part, "start": round(t, 3), "dur": round(dur, 3),
-                              "pitch": int(p), "bar": bar["index"]})
+                              "pitch": int(p), "bar": bar["index"], "char": ch})
         else:
             # TB：旋律在 T，B 配根音
             t_ = min(RNG["T"][1], max(RNG["T"][0], base))
@@ -154,10 +155,10 @@ def main():
                     new.append((c, (None, None, t_, b_)))
             new.sort(key=lambda x: x[0]); states = new[:args.beam]
             best = states[0][1]
-            notes.append({"part": "T", "start": round(t, 3), "dur": round(dur, 3),
-                          "pitch": int(best[2]), "bar": bar["index"]})
-            notes.append({"part": "B", "start": round(t, 3), "dur": round(dur, 3),
-                          "pitch": int(best[3]), "bar": bar["index"]})
+            ch = n.get("char")
+            for part, p in (("T", best[2]), ("B", best[3])):
+                notes.append({"part": part, "start": round(t, 3), "dur": round(dur, 3),
+                              "pitch": int(p), "bar": bar["index"], "char": ch})
 
     os.makedirs(args.midi_dir, exist_ok=True)
     for part in "SATB":
