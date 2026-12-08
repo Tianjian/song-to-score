@@ -39,3 +39,8 @@ library/
 
 # demo 生成物
 demo/out/
+
+# MFA 环境（conda/pip，体积大，用文档命令重建）
+.venv-mfa/
+demo/tools/mfa-env/
+demo/tools/mfa-root/

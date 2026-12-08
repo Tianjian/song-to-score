@@ -268,6 +268,31 @@ python choir_parts.py vocals.wav --out parts --bpm 58.5 --max-peaks 4
 > 再连同音符一起经 `version_map.py` 搬到目标版——这样字与音的对应关系不会在版本映射时被拆散。
 > 谱面写入用 `satb_score.py`：32 分量化、同一拍点只留一个音、四个声部同一拍同一个字。
 
+#### MFA 强制对齐（2026-12 实测）
+
+```bash
+# 1) conda 环境（无 root；注意关掉 CUDA，否则会拖 3GB cuda 包）
+micromamba create -y -p tools/mfa-env -c conda-forge python=3.10 montreal-forced-aligner
+tools/mfa-env/bin/pip install spacy-pkuseg dragonmapper hanziconv   # 中文分词
+
+# 2) 模型（中文）
+export MFA_ROOT_DIR=$PWD/tools/mfa-root
+mfa model download acoustic mandarin_mfa
+mfa model download dictionary mandarin_mfa
+
+# 3) 按歌词行切段 → 对齐 → 解析
+python make_mfa_corpus.py vocals.flac lyrics.json --out work/mfa/corpus
+PATH=tools/mfa-env/bin:$PATH mfa align work/mfa/corpus \
+  tools/mfa-root/pretrained_models/dictionary/mandarin_mfa.dict \
+  tools/mfa-root/pretrained_models/acoustic/mandarin_mfa.zip \
+  work/mfa/out --clean --single_speaker
+python mfa_to_syllables.py work/mfa/out work/mfa/corpus lyrics.json --out mfa_syllables.json
+```
+
+- 48 段、195 s 语音，CPU 对齐 **47 秒**
+- 329 个音节里 **341 个区间**（MFA 会把个别字切分/合并），样例：举 39.71 / 头 40.02 / 望 40.32 —— 与旋律完全对得上
+- 三个坑：`fstcompile` 要 PATH；中文要 `spacy-pkuseg`；`CONDA_OVERRIDE_CUDA=""` 避免 CUDA 依赖
+
 ### 5.2 转谱工具与可用性
 
 | 乐器 | 可用性 | 工具 |

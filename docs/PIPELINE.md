@@ -59,6 +59,21 @@ python align_versions.py work/roots/song.wav work/choir/song.wav work/roots/lyri
 python choir_parts.py work/choir/sep/htdemucs/song/vocals.wav --out work/choir/parts --bpm 58.5 --max-peaks 4
 ```
 
+## 5a. 强制对齐（MFA，拿逐字时间）
+
+```bash
+python make_mfa_corpus.py ../cases/01-solo-recording/stems/vocals.flac \
+  ../cases/01-solo-recording/lyrics.json --out work/mfa/corpus
+export MFA_ROOT_DIR=$PWD/tools/mfa-root
+PATH=$PWD/tools/mfa-env/bin:$PATH mfa align work/mfa/corpus \
+  $MFA_ROOT_DIR/pretrained_models/dictionary/mandarin_mfa.dict \
+  $MFA_ROOT_DIR/pretrained_models/acoustic/mandarin_mfa.zip \
+  work/mfa/out --clean --single_speaker
+python mfa_to_syllables.py work/mfa/out work/mfa/corpus ../cases/01-solo-recording/lyrics.json \
+  --out work/mfa/syllables.json
+python attach_syllables.py work/melody_solo.json work/mfa/syllables.json --out work/melody_solo_lyrics.json
+```
+
 ## 5b. 乐理推断（复音素材推荐）
 
 复音/合唱直接做多音高转录不可靠（声部重叠 + 谐波泄漏）。改用「单声部参考 + 声部存在性 + 乐理生成」：
