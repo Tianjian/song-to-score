@@ -22,7 +22,7 @@
 | 案例 | 素材 | 关键结论 | 产物 |
 |---|---|---|---|
 | [`cases/01-solo-recording`](cases/01-solo-recording/) | 现场/手机录制，3:58，窄带 | 人声/伴奏可分离；鼓/贝斯因素材带宽只剩残渣 | 分轨、48 行 LRC、段落表、配器地图、报告 |
-| [`cases/02-choir-performance`](cases/02-choir-performance/) | 国家大剧院现场，4:55，窄带 | 复音素材 ASR 失效 → 用两版 DTW 迁移歌词；SATB 近似转录 | 17 页转录谱（PDF/MusicXML）、AI 人声（DiffSinger）、曲谱对照 |
+| [`cases/02-choir-performance`](cases/02-choir-performance/) | 国家大剧院现场，4:55，窄带 | 复音素材 ASR 失效 → 用两版 DTW 迁移歌词；声部用**乐理推断**（频率切分解决不了混叠） | 转录谱 + 乐理推断谱（PDF/MusicXML）、AI 人声、A/B 对比 |
 
 两案共有的一条结论：**素材带宽决定分轨上限**——8 kHz 以上能量 <0.1% 的录音，鼓/贝斯的信息本来就不存在。
 
@@ -99,6 +99,15 @@ python make_score.py --work work/mycase --out work/mycase/score --bpm 64 --bars 
 | 音符+歌词 | MusicXML 生成 + MuseScore 排版 | PDF / MusicXML / MIDI |
 | 谱面 | MuseScore 音源 / DiffSinger | 合唱 aah + 钢琴，或唱出歌词的 AI 人声 |
 | AI 人声 + 伴奏 | 分轨 EQ/声像/电平 + loudnorm | 成品 mp3/wav |
+
+## 两条制谱路线
+
+| 路线 | 做法 | 适用 |
+|---|---|---|
+| **音高转录** | 多音高显著性 → 逐音归属声部 | 单声部/声部不重叠；快，但重叠处不可靠 |
+| **乐理推断** | 单声部参考旋律 + DTW 对齐 + 声部存在性 + 和弦/声部进行规则生成 | 复音/合唱；误差从「音高检测」降为「和弦判断」 |
+
+复音素材**不要**用频率切分"分离声部"——音域重叠时切出来的每一段都是混合信号。见 [`toolchain.md`](toolchain.md) §5.1.6。
 
 ## 关键发现（都来自实测）
 

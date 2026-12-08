@@ -220,6 +220,48 @@ python choir_parts.py vocals.wav --out parts --bpm 58.5 --max-peaks 4
 - 产出每声部 MIDI + 渲染试听；可信度用「四部重合成 vs 原人声」的 chroma 相关衡量（实测 0.51）
 - **这不是声源分离**：SATB 音域交界（F3–C5）重叠，八度常有歧义。要真分离需训练专用模型。
 
+### 5.1.6 多声部推断：频率切分解决不了混叠
+
+**先说结论**：按频段切声部（把 80–300 Hz 当男低、300–700 当女低……）只是**听觉上的分轨**，
+声部一旦重叠（SATB 在 F3–C5 大量重叠），切出来的每一段都是几个声部的混合，不能当"分离"用；
+基于显著峰的逐帧音高转录同样会因谐波泄漏把 T 的八度分到 A/S。
+
+**可用的路子是"谱面推断"，不是"音频分离"**：
+
+```
+单声部参考版本（独唱/旋律谱）      目标版本音频
+        │ 旋律提取                     │ 声部存在性分析
+        │ extract_melody.py            │ voice_activity.py
+        ▼                              ▼
+   可靠旋律 + 歌词  ──DTW 时间映射──>  目标时间轴
+        │                              │
+        └──────────┬───────────────────┘
+                   ▼
+        和弦分析（每小节）+ 乐理约束
+                   ▼
+        harmonize.py：和弦音候选 + 音域 + 避免平行五八度 + 级进 + 不交叉
+                   ▼
+        SATB 谱（可排 PDF、可出声、可喂 DiffSinger）
+```
+
+- **旋律**来自单声部参考版本：比在复音里做多音高检测可靠一个数量级
+- **声部存在性**（`voice_activity.py`）：只回答"哪个音域在这几小节发声、大约几个声部"，
+  用来决定该段用 SATB 还是 TB，**不做音符分配**
+- **内声部**由乐理生成：`harmonize.py` 用束搜索（beam=48）在每小节和弦音里选 A/T/B，
+  代价函数惩罚平行五/八度、交叉、大跳，奖励级进与反向进行
+
+实测（案例 02）：
+
+| 指标 | 音高转录（旧） | 乐理推断（新） |
+|---|---|---|
+| 和弦音覆盖率 | 0.674 | **0.861** |
+| 声部交叉 | 0 | 0 |
+| 平行五度 | 0 | 0 |
+| 平行八度 | 0 | 6（采样窗内的漏网，可加大惩罚） |
+
+> 注意：和弦来自音频和声分析（本身有误差），旋律来自独唱版（移调 -3 半音后映射）。
+> 这条链路的误差是"和弦判断"级别，不是"音高检测"级别——比逐帧多音高检测可控得多。
+
 ### 5.2 转谱工具与可用性
 
 | 乐器 | 可用性 | 工具 |
@@ -437,6 +479,12 @@ ElevenLabs 生成 → 同厂 2-stem → 只留 vocals → 本机测 BPM/调性
 | [`demo/analyze_song.py`](demo/analyze_song.py) | 段落 × 音轨 电平分析 + 配器地图 |
 | [`demo/align_versions.py`](demo/align_versions.py) | 多版本对齐：CENS-chroma + DTW，自动估移调，迁移歌词时间轴 |
 | [`demo/choir_parts.py`](demo/choir_parts.py) | 合唱 SATB 近似转录：多音高显著性 → 音域归属 → 每部 MIDI |
+| [`demo/extract_melody.py`](demo/extract_melody.py) | 单声部旋律提取（pyin + 音符切分） |
+| [`demo/version_map.py`](demo/version_map.py) | 两版音频的 DTW 时间映射表（可复用） |
+| [`demo/map_melody.py`](demo/map_melody.py) | 把参考版旋律搬到目标版时间轴（含移调与歌词窗过滤） |
+| [`demo/voice_activity.py`](demo/voice_activity.py) | 声部存在性：每小节各音域活跃度（不做分离） |
+| [`demo/harmonize.py`](demo/harmonize.py) | 乐理推断 SATB：和弦音 + 声部进行规则 + 束搜索 |
+| [`demo/score_quality.py`](demo/score_quality.py) | 谱面质量指标：平行五八度/交叉/和弦音率 |
 | [`demo/piano_melody.py`](demo/piano_melody.py) | 伴奏最高声部旋律提取 → MIDI |
 | [`demo/make_score.py`](demo/make_score.py) | 量化/单声部化/歌词分配/钢琴缩编 → MusicXML（接 MuseScore 排版） |
 | [`demo/score_to_audio.py`](demo/score_to_audio.py) | MusicXML/MIDI → 合唱 + 钢琴分轨音频（含混音/母带） |

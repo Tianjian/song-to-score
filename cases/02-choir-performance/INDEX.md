@@ -10,6 +10,8 @@
 | [`report.md`](report.md) | **主报告**：与单人版对照、素材诊断、声部转录、歌词对齐、钢琴旋律、工具建设 |
 | [`score-comparison.md`](score-comparison.md) | **曲谱对照**：找到的 SATB 谱（F/4-4/60bpm/70 小节）vs 音频测量，逐项核对与差异解释 |
 | `score/` | **完整转录谱**：PDF 17 页 + MusicXML + MIDI；另附公开谱第 1 页截图用于对照 |
+| `score-harmonized/` | **乐理推断版**：用独唱旋律 + 声部存在性 + 和弦/声部进行规则生成的 SATB（PDF/MusicXML/MIDI） |
+| `audio/ab_theory_vs_transcription.mp3` | A/B：先旧转录（30 s），再乐理推断版（30 s） |
 | `audio/` | **合成音频**：合唱+钢琴混音（mp3/wav）、合唱分轨、钢琴分轨、波形图 |
 | `audio/vocal/` | **AI 歌声版**：DiffSinger/OpenUtau 唱出歌词 + 钢琴混音 |
 | [`arrangement.png`](arrangement.png) | 配器地图（人声/伴奏电平随小节变化，鼓贝斯标「无」） |

@@ -59,6 +59,34 @@ python align_versions.py work/roots/song.wav work/choir/song.wav work/roots/lyri
 python choir_parts.py work/choir/sep/htdemucs/song/vocals.wav --out work/choir/parts --bpm 58.5 --max-peaks 4
 ```
 
+## 5b. 乐理推断（复音素材推荐）
+
+复音/合唱直接做多音高转录不可靠（声部重叠 + 谐波泄漏）。改用「单声部参考 + 声部存在性 + 乐理生成」：
+
+```bash
+# 1) 单声部参考版本提取旋律（独唱版最可靠）
+python extract_melody.py ../cases/01-solo-recording/stems/vocals.flac --out work/melody_solo.json
+
+# 2) 两版音频 DTW 映射（输出可复用的时间映射表，含移调估计）
+python version_map.py work/mix_solo.wav work/mix_choir.wav --out work/version_map.json
+
+# 3) 旋律搬到目标版时间轴（自动按 DTW 移调；只保留歌词窗内的音）
+python map_melody.py work/melody_solo.json work/version_map.json   --ref-lyrics ../cases/01-solo-recording/lyrics.json   --target-lyrics ../cases/02-choir-performance/lyrics.json   --out work/melody_choir.json
+
+# 4) 声部存在性（每小节各音域活跃度，不做分离）
+python voice_activity.py ../cases/02-choir-performance/stems/vocals.flac   --out work/activity.json --bpm 58.483 --bars 71
+
+# 5) 乐理推断 SATB（和弦音 + 避免平行五八度 + 级进 + 不交叉）
+python harmonize.py work/melody_choir.json work/choir/structure.json work/activity.json   --out work/satb_notes.json --midi-dir work/harmonized/parts --bpm 58.5
+
+# 6) 之后接第 6 步（谱面）即可
+cp ../cases/02-choir-performance/lyrics.json work/harmonized/lyrics.json
+python make_score.py --work work/harmonized --out work/harmonized/score --bpm 58.5 --bars 71
+
+# 7) 质量对比（平行五八度/交叉/和弦音率）
+python score_quality.py --parts work/harmonized/parts --structure work/choir/structure.json --label 乐理推断
+```
+
 ## 6. 谱面
 
 ```bash
@@ -108,7 +136,7 @@ python mix_parts.py work/score_synth/piano_new.wav \
 | 分离 | demucs（外部） |
 | 结构 | `analyze_structure.py`、`analyze_song.py` |
 | 歌词 | `transcribe_vocals.py`、`align_lyrics.py`、`align_versions.py` |
-| 声部 | `choir_parts.py`、`voice_parts.py` |
+| 声部 | `choir_parts.py`、`voice_parts.py`（近似转录）；`voice_activity.py` + `harmonize.py`（乐理推断） |
 | 谱面 | `make_score.py` |
 | 钢琴 | `make_piano.py` |
 | 和弦化 | `make_chorale.py` |

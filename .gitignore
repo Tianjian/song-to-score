@@ -28,6 +28,7 @@ library/
 !cases/02-choir-performance/audio/vocal/chorale_version.mp3
 !cases/02-choir-performance/audio/vocal/vocal_only.mp3
 !cases/02-choir-performance/audio/vocal/abc_compare.mp3
+!cases/02-choir-performance/audio/ab_theory_vs_transcription.mp3
 
 # ---- 杂项 ----
 *.AppImage

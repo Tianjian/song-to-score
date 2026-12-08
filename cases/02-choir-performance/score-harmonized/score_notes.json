@@ -1,0 +1,10023 @@
+{
+ "bpm": 58.5,
+ "bars": 71,
+ "notes": [
+  {
+   "part": "S",
+   "start_q": 30.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "路"
+  },
+  {
+   "part": "S",
+   "start_q": 30.75,
+   "dur_q": 0.75,
+   "pitch": 74,
+   "lyric": "就"
+  },
+  {
+   "part": "S",
+   "start_q": 31.5,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "这"
+  },
+  {
+   "part": "S",
+   "start_q": 31.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "样"
+  },
+  {
+   "part": "S",
+   "start_q": 32.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "开"
+  },
+  {
+   "part": "S",
+   "start_q": 32.25,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "始"
+  },
+  {
+   "part": "S",
+   "start_q": 32.5,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "走"
+  },
+  {
+   "part": "S",
+   "start_q": 32.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 32.75,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 33.25,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 35.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "日"
+  },
+  {
+   "part": "S",
+   "start_q": 35.25,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "不"
+  },
+  {
+   "part": "S",
+   "start_q": 35.5,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "见"
+  },
+  {
+   "part": "S",
+   "start_q": 35.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "太"
+  },
+  {
+   "part": "S",
+   "start_q": 35.75,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "阳"
+  },
+  {
+   "part": "S",
+   "start_q": 36.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "的"
+  },
+  {
+   "part": "S",
+   "start_q": 36.0,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "暖"
+  },
+  {
+   "part": "S",
+   "start_q": 36.75,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 37.25,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 38.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "夜"
+  },
+  {
+   "part": "S",
+   "start_q": 39.25,
+   "dur_q": 0.75,
+   "pitch": 65,
+   "lyric": "不"
+  },
+  {
+   "part": "S",
+   "start_q": 40.5,
+   "dur_q": 0.75,
+   "pitch": 65,
+   "lyric": "见"
+  },
+  {
+   "part": "S",
+   "start_q": 41.5,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "月"
+  },
+  {
+   "part": "S",
+   "start_q": 42.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "光"
+  },
+  {
+   "part": "S",
+   "start_q": 42.25,
+   "dur_q": 1.25,
+   "pitch": 69,
+   "lyric": "的蓝"
+  },
+  {
+   "part": "S",
+   "start_q": 43.75,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "不"
+  },
+  {
+   "part": "S",
+   "start_q": 44.0,
+   "dur_q": 1.25,
+   "pitch": 67,
+   "lyric": "得"
+  },
+  {
+   "part": "S",
+   "start_q": 45.25,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "不"
+  },
+  {
+   "part": "S",
+   "start_q": 45.75,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "选"
+  },
+  {
+   "part": "S",
+   "start_q": 46.25,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "择"
+  },
+  {
+   "part": "S",
+   "start_q": 46.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "寒冷的开始"
+  },
+  {
+   "part": "S",
+   "start_q": 47.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 47.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "留"
+  },
+  {
+   "part": "S",
+   "start_q": 47.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "下"
+  },
+  {
+   "part": "S",
+   "start_q": 48.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "只"
+  },
+  {
+   "part": "S",
+   "start_q": 48.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "拥"
+  },
+  {
+   "part": "S",
+   "start_q": 49.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "有"
+  },
+  {
+   "part": "S",
+   "start_q": 49.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "遗憾"
+  },
+  {
+   "part": "S",
+   "start_q": 49.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "命"
+  },
+  {
+   "part": "S",
+   "start_q": 50.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "运"
+  },
+  {
+   "part": "S",
+   "start_q": 50.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "的"
+  },
+  {
+   "part": "S",
+   "start_q": 50.5,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "安"
+  },
+  {
+   "part": "S",
+   "start_q": 51.5,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "排"
+  },
+  {
+   "part": "S",
+   "start_q": 52.75,
+   "dur_q": 0.5,
+   "pitch": 70,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 53.25,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 53.5,
+   "dur_q": 0.5,
+   "pitch": 70,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 54.0,
+   "dur_q": 1.0,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 55.25,
+   "dur_q": 0.25,
+   "pitch": 70,
+   "lyric": "遵"
+  },
+  {
+   "part": "S",
+   "start_q": 55.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "守"
+  },
+  {
+   "part": "S",
+   "start_q": 55.75,
+   "dur_q": 0.25,
+   "pitch": 70,
+   "lyric": "自"
+  },
+  {
+   "part": "S",
+   "start_q": 56.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "然"
+  },
+  {
+   "part": "S",
+   "start_q": 56.25,
+   "dur_q": 0.75,
+   "pitch": 70,
+   "lyric": "的"
+  },
+  {
+   "part": "S",
+   "start_q": 57.0,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "逻"
+  },
+  {
+   "part": "S",
+   "start_q": 57.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "辑"
+  },
+  {
+   "part": "S",
+   "start_q": 57.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 58.25,
+   "dur_q": 1.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 59.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "谁"
+  },
+  {
+   "part": "S",
+   "start_q": 59.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "都"
+  },
+  {
+   "part": "S",
+   "start_q": 59.75,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "无"
+  },
+  {
+   "part": "S",
+   "start_q": 60.5,
+   "dur_q": 0.25,
+   "pitch": 70,
+   "lyric": "法"
+  },
+  {
+   "part": "S",
+   "start_q": 60.5,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "揭谜底"
+  },
+  {
+   "part": "S",
+   "start_q": 65.25,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "远"
+  },
+  {
+   "part": "S",
+   "start_q": 65.75,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": "离"
+  },
+  {
+   "part": "S",
+   "start_q": 66.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "家"
+  },
+  {
+   "part": "S",
+   "start_q": 67.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "乡"
+  },
+  {
+   "part": "S",
+   "start_q": 67.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "不"
+  },
+  {
+   "part": "S",
+   "start_q": 67.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "胜"
+  },
+  {
+   "part": "S",
+   "start_q": 68.0,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "唏"
+  },
+  {
+   "part": "S",
+   "start_q": 68.75,
+   "dur_q": 0.5,
+   "pitch": 69,
+   "lyric": "嘘"
+  },
+  {
+   "part": "S",
+   "start_q": 69.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 69.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 70.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 70.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 70.5,
+   "dur_q": 0.5,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 71.0,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 71.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "幻"
+  },
+  {
+   "part": "S",
+   "start_q": 71.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "化"
+  },
+  {
+   "part": "S",
+   "start_q": 72.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "成"
+  },
+  {
+   "part": "S",
+   "start_q": 72.25,
+   "dur_q": 0.75,
+   "pitch": 69,
+   "lyric": "秋"
+  },
+  {
+   "part": "S",
+   "start_q": 73.0,
+   "dur_q": 1.25,
+   "pitch": 60,
+   "lyric": "叶"
+  },
+  {
+   "part": "S",
+   "start_q": 74.5,
+   "dur_q": 0.75,
+   "pitch": 72,
+   "lyric": "而"
+  },
+  {
+   "part": "S",
+   "start_q": 75.25,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "我"
+  },
+  {
+   "part": "S",
+   "start_q": 75.5,
+   "dur_q": 0.5,
+   "pitch": 77,
+   "lyric": "却"
+  },
+  {
+   "part": "S",
+   "start_q": 76.5,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "像"
+  },
+  {
+   "part": "S",
+   "start_q": 76.75,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "落"
+  },
+  {
+   "part": "S",
+   "start_q": 77.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "叶"
+  },
+  {
+   "part": "S",
+   "start_q": 77.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "归"
+  },
+  {
+   "part": "S",
+   "start_q": 78.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "根"
+  },
+  {
+   "part": "S",
+   "start_q": 78.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 78.5,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "在"
+  },
+  {
+   "part": "S",
+   "start_q": 78.75,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "你"
+  },
+  {
+   "part": "S",
+   "start_q": 79.0,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "心"
+  },
+  {
+   "part": "S",
+   "start_q": 79.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "间"
+  },
+  {
+   "part": "S",
+   "start_q": 80.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 80.25,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 81.0,
+   "dur_q": 1.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 82.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "几"
+  },
+  {
+   "part": "S",
+   "start_q": 82.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "分"
+  },
+  {
+   "part": "S",
+   "start_q": 82.75,
+   "dur_q": 0.75,
+   "pitch": 72,
+   "lyric": "忧"
+  },
+  {
+   "part": "S",
+   "start_q": 83.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "郁"
+  },
+  {
+   "part": "S",
+   "start_q": 84.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "几"
+  },
+  {
+   "part": "S",
+   "start_q": 84.25,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "分"
+  },
+  {
+   "part": "S",
+   "start_q": 84.5,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "孤"
+  },
+  {
+   "part": "S",
+   "start_q": 85.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "单"
+  },
+  {
+   "part": "S",
+   "start_q": 85.25,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 85.5,
+   "dur_q": 0.5,
+   "pitch": 76,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 86.0,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 86.0,
+   "dur_q": 0.25,
+   "pitch": 76,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 86.25,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": "都"
+  },
+  {
+   "part": "S",
+   "start_q": 86.5,
+   "dur_q": 0.25,
+   "pitch": 76,
+   "lyric": "心"
+  },
+  {
+   "part": "S",
+   "start_q": 87.0,
+   "dur_q": 0.25,
+   "pitch": 76,
+   "lyric": "甘"
+  },
+  {
+   "part": "S",
+   "start_q": 87.5,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "情"
+  },
+  {
+   "part": "S",
+   "start_q": 87.5,
+   "dur_q": 0.5,
+   "pitch": 74,
+   "lyric": "愿"
+  },
+  {
+   "part": "S",
+   "start_q": 88.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 88.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 88.5,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "我"
+  },
+  {
+   "part": "S",
+   "start_q": 89.0,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "的"
+  },
+  {
+   "part": "S",
+   "start_q": 89.5,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "爱"
+  },
+  {
+   "part": "S",
+   "start_q": 89.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "像"
+  },
+  {
+   "part": "S",
+   "start_q": 89.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "落"
+  },
+  {
+   "part": "S",
+   "start_q": 90.0,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "叶"
+  },
+  {
+   "part": "S",
+   "start_q": 90.25,
+   "dur_q": 0.75,
+   "pitch": 72,
+   "lyric": "归"
+  },
+  {
+   "part": "S",
+   "start_q": 91.0,
+   "dur_q": 0.5,
+   "pitch": 70,
+   "lyric": "根"
+  },
+  {
+   "part": "S",
+   "start_q": 91.5,
+   "dur_q": 0.5,
+   "pitch": 70,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 92.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 92.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 92.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 92.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 93.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 93.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "家"
+  },
+  {
+   "part": "S",
+   "start_q": 94.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "唯"
+  },
+  {
+   "part": "S",
+   "start_q": 94.25,
+   "dur_q": 1.0,
+   "pitch": 67,
+   "lyric": "独"
+  },
+  {
+   "part": "S",
+   "start_q": 95.5,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "在"
+  },
+  {
+   "part": "S",
+   "start_q": 95.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "你"
+  },
+  {
+   "part": "S",
+   "start_q": 96.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "身"
+  },
+  {
+   "part": "S",
+   "start_q": 96.25,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": "边"
+  },
+  {
+   "part": "S",
+   "start_q": 125.25,
+   "dur_q": 0.75,
+   "pitch": 72,
+   "lyric": "背"
+  },
+  {
+   "part": "S",
+   "start_q": 127.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "包"
+  },
+  {
+   "part": "S",
+   "start_q": 127.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "塞"
+  },
+  {
+   "part": "S",
+   "start_q": 127.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "满"
+  },
+  {
+   "part": "S",
+   "start_q": 128.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "了"
+  },
+  {
+   "part": "S",
+   "start_q": 128.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "家"
+  },
+  {
+   "part": "S",
+   "start_q": 128.75,
+   "dur_q": 1.75,
+   "pitch": 65,
+   "lyric": "用"
+  },
+  {
+   "part": "S",
+   "start_q": 133.5,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "路就这样开始走"
+  },
+  {
+   "part": "S",
+   "start_q": 134.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "不"
+  },
+  {
+   "part": "S",
+   "start_q": 135.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "见"
+  },
+  {
+   "part": "S",
+   "start_q": 135.25,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "太"
+  },
+  {
+   "part": "S",
+   "start_q": 135.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "阳"
+  },
+  {
+   "part": "S",
+   "start_q": 135.75,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "的"
+  },
+  {
+   "part": "S",
+   "start_q": 136.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "暖"
+  },
+  {
+   "part": "S",
+   "start_q": 136.5,
+   "dur_q": 0.75,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 139.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "夜"
+  },
+  {
+   "part": "S",
+   "start_q": 139.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "不"
+  },
+  {
+   "part": "S",
+   "start_q": 139.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "见"
+  },
+  {
+   "part": "S",
+   "start_q": 140.75,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": "月"
+  },
+  {
+   "part": "S",
+   "start_q": 141.5,
+   "dur_q": 1.0,
+   "pitch": 69,
+   "lyric": "光的蓝"
+  },
+  {
+   "part": "S",
+   "start_q": 142.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "不"
+  },
+  {
+   "part": "S",
+   "start_q": 143.25,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": "得"
+  },
+  {
+   "part": "S",
+   "start_q": 144.5,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "不"
+  },
+  {
+   "part": "S",
+   "start_q": 145.0,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "选"
+  },
+  {
+   "part": "S",
+   "start_q": 145.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "择"
+  },
+  {
+   "part": "S",
+   "start_q": 145.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "寒"
+  },
+  {
+   "part": "S",
+   "start_q": 145.75,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "冷的开始"
+  },
+  {
+   "part": "S",
+   "start_q": 146.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 147.0,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "留"
+  },
+  {
+   "part": "S",
+   "start_q": 147.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "下"
+  },
+  {
+   "part": "S",
+   "start_q": 147.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "只"
+  },
+  {
+   "part": "S",
+   "start_q": 148.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "拥"
+  },
+  {
+   "part": "S",
+   "start_q": 148.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "有"
+  },
+  {
+   "part": "S",
+   "start_q": 148.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "遗"
+  },
+  {
+   "part": "S",
+   "start_q": 148.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "憾"
+  },
+  {
+   "part": "S",
+   "start_q": 149.25,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "命"
+  },
+  {
+   "part": "S",
+   "start_q": 149.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "运"
+  },
+  {
+   "part": "S",
+   "start_q": 150.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "的"
+  },
+  {
+   "part": "S",
+   "start_q": 150.25,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "安"
+  },
+  {
+   "part": "S",
+   "start_q": 151.0,
+   "dur_q": 1.0,
+   "pitch": 72,
+   "lyric": "排"
+  },
+  {
+   "part": "S",
+   "start_q": 154.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "遵"
+  },
+  {
+   "part": "S",
+   "start_q": 154.75,
+   "dur_q": 0.25,
+   "pitch": 70,
+   "lyric": "守"
+  },
+  {
+   "part": "S",
+   "start_q": 155.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "自"
+  },
+  {
+   "part": "S",
+   "start_q": 155.25,
+   "dur_q": 0.25,
+   "pitch": 70,
+   "lyric": "然"
+  },
+  {
+   "part": "S",
+   "start_q": 155.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "的"
+  },
+  {
+   "part": "S",
+   "start_q": 155.75,
+   "dur_q": 0.25,
+   "pitch": 70,
+   "lyric": "逻"
+  },
+  {
+   "part": "S",
+   "start_q": 156.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "辑"
+  },
+  {
+   "part": "S",
+   "start_q": 156.25,
+   "dur_q": 0.75,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 157.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 166.75,
+   "dur_q": 0.5,
+   "pitch": 69,
+   "lyric": "远"
+  },
+  {
+   "part": "S",
+   "start_q": 167.25,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "离"
+  },
+  {
+   "part": "S",
+   "start_q": 167.5,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "家"
+  },
+  {
+   "part": "S",
+   "start_q": 168.25,
+   "dur_q": 0.5,
+   "pitch": 69,
+   "lyric": "乡"
+  },
+  {
+   "part": "S",
+   "start_q": 168.75,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "不"
+  },
+  {
+   "part": "S",
+   "start_q": 169.25,
+   "dur_q": 0.75,
+   "pitch": 72,
+   "lyric": "胜"
+  },
+  {
+   "part": "S",
+   "start_q": 170.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "唏"
+  },
+  {
+   "part": "S",
+   "start_q": 170.25,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "嘘"
+  },
+  {
+   "part": "S",
+   "start_q": 170.75,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "化"
+  },
+  {
+   "part": "S",
+   "start_q": 170.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "成"
+  },
+  {
+   "part": "S",
+   "start_q": 171.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "秋"
+  },
+  {
+   "part": "S",
+   "start_q": 171.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "叶"
+  },
+  {
+   "part": "S",
+   "start_q": 171.25,
+   "dur_q": 0.75,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 172.0,
+   "dur_q": 1.75,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 173.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "而"
+  },
+  {
+   "part": "S",
+   "start_q": 174.0,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "我"
+  },
+  {
+   "part": "S",
+   "start_q": 174.5,
+   "dur_q": 0.5,
+   "pitch": 77,
+   "lyric": "却"
+  },
+  {
+   "part": "S",
+   "start_q": 175.5,
+   "dur_q": 0.5,
+   "pitch": 74,
+   "lyric": "像"
+  },
+  {
+   "part": "S",
+   "start_q": 176.0,
+   "dur_q": 0.75,
+   "pitch": 72,
+   "lyric": "落"
+  },
+  {
+   "part": "S",
+   "start_q": 176.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "叶"
+  },
+  {
+   "part": "S",
+   "start_q": 177.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "归"
+  },
+  {
+   "part": "S",
+   "start_q": 177.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "根"
+  },
+  {
+   "part": "S",
+   "start_q": 178.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "坠"
+  },
+  {
+   "part": "S",
+   "start_q": 178.25,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "在"
+  },
+  {
+   "part": "S",
+   "start_q": 178.5,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "你"
+  },
+  {
+   "part": "S",
+   "start_q": 179.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "心"
+  },
+  {
+   "part": "S",
+   "start_q": 179.25,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "间"
+  },
+  {
+   "part": "S",
+   "start_q": 179.5,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 180.25,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 181.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "几"
+  },
+  {
+   "part": "S",
+   "start_q": 181.75,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "分"
+  },
+  {
+   "part": "S",
+   "start_q": 182.0,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "忧"
+  },
+  {
+   "part": "S",
+   "start_q": 182.5,
+   "dur_q": 0.75,
+   "pitch": 69,
+   "lyric": "郁"
+  },
+  {
+   "part": "S",
+   "start_q": 183.25,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "几"
+  },
+  {
+   "part": "S",
+   "start_q": 183.5,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "分"
+  },
+  {
+   "part": "S",
+   "start_q": 184.25,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "孤"
+  },
+  {
+   "part": "S",
+   "start_q": 184.25,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "单"
+  },
+  {
+   "part": "S",
+   "start_q": 184.5,
+   "dur_q": 0.5,
+   "pitch": 76,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 185.0,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": "都"
+  },
+  {
+   "part": "S",
+   "start_q": 185.0,
+   "dur_q": 0.25,
+   "pitch": 76,
+   "lyric": "心"
+  },
+  {
+   "part": "S",
+   "start_q": 185.25,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": "甘"
+  },
+  {
+   "part": "S",
+   "start_q": 185.5,
+   "dur_q": 0.25,
+   "pitch": 76,
+   "lyric": "情"
+  },
+  {
+   "part": "S",
+   "start_q": 186.0,
+   "dur_q": 0.25,
+   "pitch": 76,
+   "lyric": "愿"
+  },
+  {
+   "part": "S",
+   "start_q": 186.5,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 186.5,
+   "dur_q": 0.5,
+   "pitch": 74,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 187.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 187.25,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 188.25,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 188.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "我"
+  },
+  {
+   "part": "S",
+   "start_q": 188.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "的"
+  },
+  {
+   "part": "S",
+   "start_q": 189.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "爱"
+  },
+  {
+   "part": "S",
+   "start_q": 189.25,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "像"
+  },
+  {
+   "part": "S",
+   "start_q": 189.25,
+   "dur_q": 0.75,
+   "pitch": 72,
+   "lyric": "落"
+  },
+  {
+   "part": "S",
+   "start_q": 190.0,
+   "dur_q": 0.25,
+   "pitch": 70,
+   "lyric": "叶"
+  },
+  {
+   "part": "S",
+   "start_q": 190.5,
+   "dur_q": 0.25,
+   "pitch": 70,
+   "lyric": "归"
+  },
+  {
+   "part": "S",
+   "start_q": 190.75,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "根"
+  },
+  {
+   "part": "S",
+   "start_q": 191.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 191.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 191.5,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 192.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 192.5,
+   "dur_q": 0.75,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 193.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "家"
+  },
+  {
+   "part": "S",
+   "start_q": 193.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "唯"
+  },
+  {
+   "part": "S",
+   "start_q": 194.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "独"
+  },
+  {
+   "part": "S",
+   "start_q": 194.25,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "在"
+  },
+  {
+   "part": "S",
+   "start_q": 194.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "你"
+  },
+  {
+   "part": "S",
+   "start_q": 194.75,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "身"
+  },
+  {
+   "part": "S",
+   "start_q": 195.25,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "边"
+  },
+  {
+   "part": "S",
+   "start_q": 195.5,
+   "dur_q": 0.5,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 196.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 196.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 196.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 196.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 197.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "但"
+  },
+  {
+   "part": "S",
+   "start_q": 197.75,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "愿"
+  },
+  {
+   "part": "S",
+   "start_q": 198.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "陪"
+  },
+  {
+   "part": "S",
+   "start_q": 198.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "你"
+  },
+  {
+   "part": "S",
+   "start_q": 198.75,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": "找"
+  },
+  {
+   "part": "S",
+   "start_q": 199.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "回"
+  },
+  {
+   "part": "S",
+   "start_q": 199.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 200.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "所"
+  },
+  {
+   "part": "S",
+   "start_q": 200.5,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "遗"
+  },
+  {
+   "part": "S",
+   "start_q": 200.75,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "失"
+  },
+  {
+   "part": "S",
+   "start_q": 201.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "的"
+  },
+  {
+   "part": "S",
+   "start_q": 201.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "永"
+  },
+  {
+   "part": "S",
+   "start_q": 201.5,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "恒"
+  },
+  {
+   "part": "S",
+   "start_q": 202.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 202.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 202.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "当"
+  },
+  {
+   "part": "S",
+   "start_q": 202.75,
+   "dur_q": 0.75,
+   "pitch": 74,
+   "lyric": "我"
+  },
+  {
+   "part": "S",
+   "start_q": 203.5,
+   "dur_q": 0.5,
+   "pitch": 84,
+   "lyric": "开"
+  },
+  {
+   "part": "S",
+   "start_q": 204.0,
+   "dur_q": 0.25,
+   "pitch": 84,
+   "lyric": "口"
+  },
+  {
+   "part": "S",
+   "start_q": 204.75,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "你"
+  },
+  {
+   "part": "S",
+   "start_q": 205.0,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": "却"
+  },
+  {
+   "part": "S",
+   "start_q": 205.25,
+   "dur_q": 0.5,
+   "pitch": 77,
+   "lyric": "沉"
+  },
+  {
+   "part": "S",
+   "start_q": 205.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "默"
+  },
+  {
+   "part": "S",
+   "start_q": 206.25,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 206.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 207.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 207.25,
+   "dur_q": 0.75,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 208.0,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "只"
+  },
+  {
+   "part": "S",
+   "start_q": 208.25,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": "剩"
+  },
+  {
+   "part": "S",
+   "start_q": 208.5,
+   "dur_q": 0.5,
+   "pitch": 76,
+   "lyric": "一"
+  },
+  {
+   "part": "S",
+   "start_q": 209.0,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": "场"
+  },
+  {
+   "part": "S",
+   "start_q": 209.25,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": "梦"
+  },
+  {
+   "part": "S",
+   "start_q": 209.5,
+   "dur_q": 0.25,
+   "pitch": 79,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 209.75,
+   "dur_q": 0.25,
+   "pitch": 79,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 210.0,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 210.25,
+   "dur_q": 1.75,
+   "pitch": 79,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 215.25,
+   "dur_q": 0.75,
+   "pitch": 79,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 216.5,
+   "dur_q": 0.25,
+   "pitch": 81,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 216.75,
+   "dur_q": 0.25,
+   "pitch": 79,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 217.0,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 217.75,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 218.25,
+   "dur_q": 1.5,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 219.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 220.5,
+   "dur_q": 1.0,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 221.75,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 221.75,
+   "dur_q": 0.75,
+   "pitch": 74,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 222.5,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 222.75,
+   "dur_q": 0.25,
+   "pitch": 76,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 223.0,
+   "dur_q": 0.25,
+   "pitch": 79,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 223.25,
+   "dur_q": 0.75,
+   "pitch": 77,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 225.0,
+   "dur_q": 0.25,
+   "pitch": 76,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 225.25,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 225.5,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 225.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 226.0,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "我"
+  },
+  {
+   "part": "S",
+   "start_q": 226.25,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "却"
+  },
+  {
+   "part": "S",
+   "start_q": 226.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "像"
+  },
+  {
+   "part": "S",
+   "start_q": 227.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "落叶归根"
+  },
+  {
+   "part": "S",
+   "start_q": 227.5,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 228.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "坠"
+  },
+  {
+   "part": "S",
+   "start_q": 228.0,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": "在"
+  },
+  {
+   "part": "S",
+   "start_q": 228.25,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "你"
+  },
+  {
+   "part": "S",
+   "start_q": 228.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "心"
+  },
+  {
+   "part": "S",
+   "start_q": 229.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "间"
+  },
+  {
+   "part": "S",
+   "start_q": 229.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 229.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 229.75,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 230.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 231.25,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": "几"
+  },
+  {
+   "part": "S",
+   "start_q": 231.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "分"
+  },
+  {
+   "part": "S",
+   "start_q": 232.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "忧"
+  },
+  {
+   "part": "S",
+   "start_q": 232.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "郁"
+  },
+  {
+   "part": "S",
+   "start_q": 232.75,
+   "dur_q": 0.5,
+   "pitch": 69,
+   "lyric": "几"
+  },
+  {
+   "part": "S",
+   "start_q": 233.75,
+   "dur_q": 0.25,
+   "pitch": 70,
+   "lyric": "分"
+  },
+  {
+   "part": "S",
+   "start_q": 233.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "孤"
+  },
+  {
+   "part": "S",
+   "start_q": 234.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "单"
+  },
+  {
+   "part": "S",
+   "start_q": 234.5,
+   "dur_q": 0.5,
+   "pitch": 74,
+   "lyric": "都"
+  },
+  {
+   "part": "S",
+   "start_q": 235.0,
+   "dur_q": 0.5,
+   "pitch": 76,
+   "lyric": "心"
+  },
+  {
+   "part": "S",
+   "start_q": 235.5,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": "甘"
+  },
+  {
+   "part": "S",
+   "start_q": 235.75,
+   "dur_q": 0.25,
+   "pitch": 79,
+   "lyric": "情"
+  },
+  {
+   "part": "S",
+   "start_q": 236.0,
+   "dur_q": 0.25,
+   "pitch": 77,
+   "lyric": "愿"
+  },
+  {
+   "part": "S",
+   "start_q": 236.25,
+   "dur_q": 0.75,
+   "pitch": 77,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 237.0,
+   "dur_q": 0.25,
+   "pitch": 76,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 237.5,
+   "dur_q": 0.25,
+   "pitch": 79,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 237.75,
+   "dur_q": 2.25,
+   "pitch": 77,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 269.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "我"
+  },
+  {
+   "part": "S",
+   "start_q": 269.5,
+   "dur_q": 2.5,
+   "pitch": 67,
+   "lyric": "的"
+  },
+  {
+   "part": "S",
+   "start_q": 275.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "爱像落叶归根"
+  },
+  {
+   "part": "S",
+   "start_q": 275.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "S",
+   "start_q": 276.75,
+   "dur_q": 1.0,
+   "pitch": 65,
+   "lyric": "家"
+  },
+  {
+   "part": "S",
+   "start_q": 277.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "唯"
+  },
+  {
+   "part": "S",
+   "start_q": 278.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "独"
+  },
+  {
+   "part": "S",
+   "start_q": 278.25,
+   "dur_q": 1.5,
+   "pitch": 67,
+   "lyric": "在"
+  },
+  {
+   "part": "S",
+   "start_q": 279.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "你身边"
+  },
+  {
+   "part": "S",
+   "start_q": 280.0,
+   "dur_q": 0.25,
+   "pitch": 74,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 30.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "路"
+  },
+  {
+   "part": "A",
+   "start_q": 30.75,
+   "dur_q": 0.75,
+   "pitch": 65,
+   "lyric": "就"
+  },
+  {
+   "part": "A",
+   "start_q": 31.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "这"
+  },
+  {
+   "part": "A",
+   "start_q": 31.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "样"
+  },
+  {
+   "part": "A",
+   "start_q": 32.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "开"
+  },
+  {
+   "part": "A",
+   "start_q": 32.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "始"
+  },
+  {
+   "part": "A",
+   "start_q": 32.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "走"
+  },
+  {
+   "part": "A",
+   "start_q": 32.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 33.25,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 35.0,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "日"
+  },
+  {
+   "part": "A",
+   "start_q": 35.25,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "不"
+  },
+  {
+   "part": "A",
+   "start_q": 35.75,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "见"
+  },
+  {
+   "part": "A",
+   "start_q": 36.0,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "太"
+  },
+  {
+   "part": "A",
+   "start_q": 36.75,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": "阳的暖"
+  },
+  {
+   "part": "A",
+   "start_q": 37.25,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 38.75,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "夜"
+  },
+  {
+   "part": "A",
+   "start_q": 39.25,
+   "dur_q": 0.75,
+   "pitch": 64,
+   "lyric": "不"
+  },
+  {
+   "part": "A",
+   "start_q": 40.5,
+   "dur_q": 0.75,
+   "pitch": 64,
+   "lyric": "见"
+  },
+  {
+   "part": "A",
+   "start_q": 41.5,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "月"
+  },
+  {
+   "part": "A",
+   "start_q": 42.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "光"
+  },
+  {
+   "part": "A",
+   "start_q": 42.25,
+   "dur_q": 1.25,
+   "pitch": 65,
+   "lyric": "的蓝"
+  },
+  {
+   "part": "A",
+   "start_q": 43.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "不"
+  },
+  {
+   "part": "A",
+   "start_q": 44.0,
+   "dur_q": 1.25,
+   "pitch": 62,
+   "lyric": "得"
+  },
+  {
+   "part": "A",
+   "start_q": 45.25,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "不"
+  },
+  {
+   "part": "A",
+   "start_q": 45.75,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "选"
+  },
+  {
+   "part": "A",
+   "start_q": 46.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "择"
+  },
+  {
+   "part": "A",
+   "start_q": 46.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "寒冷的开始"
+  },
+  {
+   "part": "A",
+   "start_q": 47.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 47.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "留"
+  },
+  {
+   "part": "A",
+   "start_q": 47.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "下"
+  },
+  {
+   "part": "A",
+   "start_q": 48.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "只"
+  },
+  {
+   "part": "A",
+   "start_q": 48.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "拥"
+  },
+  {
+   "part": "A",
+   "start_q": 49.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "有"
+  },
+  {
+   "part": "A",
+   "start_q": 49.0,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "遗"
+  },
+  {
+   "part": "A",
+   "start_q": 49.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "憾"
+  },
+  {
+   "part": "A",
+   "start_q": 49.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "命"
+  },
+  {
+   "part": "A",
+   "start_q": 50.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "运"
+  },
+  {
+   "part": "A",
+   "start_q": 50.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "的"
+  },
+  {
+   "part": "A",
+   "start_q": 50.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "安"
+  },
+  {
+   "part": "A",
+   "start_q": 51.5,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "排"
+  },
+  {
+   "part": "A",
+   "start_q": 52.75,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 53.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 53.5,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 54.0,
+   "dur_q": 1.0,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 55.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "遵"
+  },
+  {
+   "part": "A",
+   "start_q": 55.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "守"
+  },
+  {
+   "part": "A",
+   "start_q": 56.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "自"
+  },
+  {
+   "part": "A",
+   "start_q": 56.25,
+   "dur_q": 0.75,
+   "pitch": 65,
+   "lyric": "然"
+  },
+  {
+   "part": "A",
+   "start_q": 57.0,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": "的"
+  },
+  {
+   "part": "A",
+   "start_q": 57.5,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "逻"
+  },
+  {
+   "part": "A",
+   "start_q": 57.75,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "辑"
+  },
+  {
+   "part": "A",
+   "start_q": 58.25,
+   "dur_q": 1.25,
+   "pitch": 64,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 59.5,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "谁"
+  },
+  {
+   "part": "A",
+   "start_q": 59.75,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "都"
+  },
+  {
+   "part": "A",
+   "start_q": 60.5,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": "无法揭谜底"
+  },
+  {
+   "part": "A",
+   "start_q": 65.25,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": "远"
+  },
+  {
+   "part": "A",
+   "start_q": 65.75,
+   "dur_q": 0.75,
+   "pitch": 64,
+   "lyric": "离"
+  },
+  {
+   "part": "A",
+   "start_q": 66.75,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "家"
+  },
+  {
+   "part": "A",
+   "start_q": 67.25,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "乡"
+  },
+  {
+   "part": "A",
+   "start_q": 67.75,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "不"
+  },
+  {
+   "part": "A",
+   "start_q": 68.0,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": "胜"
+  },
+  {
+   "part": "A",
+   "start_q": 68.75,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": "唏"
+  },
+  {
+   "part": "A",
+   "start_q": 69.75,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "嘘"
+  },
+  {
+   "part": "A",
+   "start_q": 70.0,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 70.5,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 71.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 71.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "幻"
+  },
+  {
+   "part": "A",
+   "start_q": 71.5,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "化"
+  },
+  {
+   "part": "A",
+   "start_q": 72.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "成"
+  },
+  {
+   "part": "A",
+   "start_q": 72.25,
+   "dur_q": 0.75,
+   "pitch": 60,
+   "lyric": "秋"
+  },
+  {
+   "part": "A",
+   "start_q": 73.0,
+   "dur_q": 1.25,
+   "pitch": 60,
+   "lyric": "叶"
+  },
+  {
+   "part": "A",
+   "start_q": 74.5,
+   "dur_q": 0.75,
+   "pitch": 60,
+   "lyric": "而"
+  },
+  {
+   "part": "A",
+   "start_q": 75.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "我"
+  },
+  {
+   "part": "A",
+   "start_q": 75.5,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "却"
+  },
+  {
+   "part": "A",
+   "start_q": 76.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "像"
+  },
+  {
+   "part": "A",
+   "start_q": 76.75,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "落"
+  },
+  {
+   "part": "A",
+   "start_q": 77.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "叶"
+  },
+  {
+   "part": "A",
+   "start_q": 77.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "归"
+  },
+  {
+   "part": "A",
+   "start_q": 78.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "根"
+  },
+  {
+   "part": "A",
+   "start_q": 78.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 78.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "在"
+  },
+  {
+   "part": "A",
+   "start_q": 79.0,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "你"
+  },
+  {
+   "part": "A",
+   "start_q": 79.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "心"
+  },
+  {
+   "part": "A",
+   "start_q": 80.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "间"
+  },
+  {
+   "part": "A",
+   "start_q": 80.25,
+   "dur_q": 0.75,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 81.0,
+   "dur_q": 1.25,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 82.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "几"
+  },
+  {
+   "part": "A",
+   "start_q": 82.5,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "分"
+  },
+  {
+   "part": "A",
+   "start_q": 82.75,
+   "dur_q": 0.75,
+   "pitch": 60,
+   "lyric": "忧"
+  },
+  {
+   "part": "A",
+   "start_q": 83.5,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "郁"
+  },
+  {
+   "part": "A",
+   "start_q": 84.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "几"
+  },
+  {
+   "part": "A",
+   "start_q": 84.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "分"
+  },
+  {
+   "part": "A",
+   "start_q": 84.5,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": "孤"
+  },
+  {
+   "part": "A",
+   "start_q": 85.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "单"
+  },
+  {
+   "part": "A",
+   "start_q": 85.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 85.5,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 86.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 86.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "都"
+  },
+  {
+   "part": "A",
+   "start_q": 86.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "心"
+  },
+  {
+   "part": "A",
+   "start_q": 87.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "甘"
+  },
+  {
+   "part": "A",
+   "start_q": 87.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "情"
+  },
+  {
+   "part": "A",
+   "start_q": 88.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "愿"
+  },
+  {
+   "part": "A",
+   "start_q": 88.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 88.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "我"
+  },
+  {
+   "part": "A",
+   "start_q": 89.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "的"
+  },
+  {
+   "part": "A",
+   "start_q": 89.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "爱"
+  },
+  {
+   "part": "A",
+   "start_q": 89.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "像"
+  },
+  {
+   "part": "A",
+   "start_q": 90.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "落"
+  },
+  {
+   "part": "A",
+   "start_q": 90.25,
+   "dur_q": 0.75,
+   "pitch": 62,
+   "lyric": "叶"
+  },
+  {
+   "part": "A",
+   "start_q": 91.0,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "归"
+  },
+  {
+   "part": "A",
+   "start_q": 91.5,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "根"
+  },
+  {
+   "part": "A",
+   "start_q": 92.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 92.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 92.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 92.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 93.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 93.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "家"
+  },
+  {
+   "part": "A",
+   "start_q": 94.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "唯"
+  },
+  {
+   "part": "A",
+   "start_q": 94.25,
+   "dur_q": 1.0,
+   "pitch": 62,
+   "lyric": "独"
+  },
+  {
+   "part": "A",
+   "start_q": 95.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "在"
+  },
+  {
+   "part": "A",
+   "start_q": 96.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "你"
+  },
+  {
+   "part": "A",
+   "start_q": 96.25,
+   "dur_q": 0.75,
+   "pitch": 62,
+   "lyric": "身边"
+  },
+  {
+   "part": "A",
+   "start_q": 125.25,
+   "dur_q": 0.75,
+   "pitch": 69,
+   "lyric": "背"
+  },
+  {
+   "part": "A",
+   "start_q": 127.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "包"
+  },
+  {
+   "part": "A",
+   "start_q": 127.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "塞"
+  },
+  {
+   "part": "A",
+   "start_q": 128.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "满"
+  },
+  {
+   "part": "A",
+   "start_q": 128.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "了家用"
+  },
+  {
+   "part": "A",
+   "start_q": 133.5,
+   "dur_q": 0.25,
+   "pitch": 70,
+   "lyric": "路就这样开始走"
+  },
+  {
+   "part": "A",
+   "start_q": 134.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "不"
+  },
+  {
+   "part": "A",
+   "start_q": 135.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "见"
+  },
+  {
+   "part": "A",
+   "start_q": 135.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "太"
+  },
+  {
+   "part": "A",
+   "start_q": 135.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "阳"
+  },
+  {
+   "part": "A",
+   "start_q": 135.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "的"
+  },
+  {
+   "part": "A",
+   "start_q": 136.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "暖"
+  },
+  {
+   "part": "A",
+   "start_q": 136.5,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 139.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "夜"
+  },
+  {
+   "part": "A",
+   "start_q": 139.5,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "不"
+  },
+  {
+   "part": "A",
+   "start_q": 140.75,
+   "dur_q": 0.75,
+   "pitch": 64,
+   "lyric": "见"
+  },
+  {
+   "part": "A",
+   "start_q": 141.5,
+   "dur_q": 1.0,
+   "pitch": 65,
+   "lyric": "月光的蓝"
+  },
+  {
+   "part": "A",
+   "start_q": 142.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "不"
+  },
+  {
+   "part": "A",
+   "start_q": 143.25,
+   "dur_q": 0.75,
+   "pitch": 65,
+   "lyric": "得"
+  },
+  {
+   "part": "A",
+   "start_q": 144.5,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "不"
+  },
+  {
+   "part": "A",
+   "start_q": 145.0,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "选"
+  },
+  {
+   "part": "A",
+   "start_q": 145.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "择"
+  },
+  {
+   "part": "A",
+   "start_q": 145.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "寒冷的开始"
+  },
+  {
+   "part": "A",
+   "start_q": 146.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 147.0,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "留"
+  },
+  {
+   "part": "A",
+   "start_q": 147.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "下"
+  },
+  {
+   "part": "A",
+   "start_q": 148.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "只"
+  },
+  {
+   "part": "A",
+   "start_q": 148.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "拥"
+  },
+  {
+   "part": "A",
+   "start_q": 148.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "有遗憾"
+  },
+  {
+   "part": "A",
+   "start_q": 149.25,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "命"
+  },
+  {
+   "part": "A",
+   "start_q": 149.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "运"
+  },
+  {
+   "part": "A",
+   "start_q": 150.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "的"
+  },
+  {
+   "part": "A",
+   "start_q": 150.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "安"
+  },
+  {
+   "part": "A",
+   "start_q": 151.0,
+   "dur_q": 1.0,
+   "pitch": 62,
+   "lyric": "排"
+  },
+  {
+   "part": "A",
+   "start_q": 154.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "遵"
+  },
+  {
+   "part": "A",
+   "start_q": 154.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "守"
+  },
+  {
+   "part": "A",
+   "start_q": 155.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "自"
+  },
+  {
+   "part": "A",
+   "start_q": 155.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "然"
+  },
+  {
+   "part": "A",
+   "start_q": 155.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "的"
+  },
+  {
+   "part": "A",
+   "start_q": 155.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "逻"
+  },
+  {
+   "part": "A",
+   "start_q": 156.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "辑"
+  },
+  {
+   "part": "A",
+   "start_q": 157.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 166.75,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "远"
+  },
+  {
+   "part": "A",
+   "start_q": 167.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "离"
+  },
+  {
+   "part": "A",
+   "start_q": 167.5,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "家"
+  },
+  {
+   "part": "A",
+   "start_q": 168.25,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "乡"
+  },
+  {
+   "part": "A",
+   "start_q": 168.75,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": "不"
+  },
+  {
+   "part": "A",
+   "start_q": 169.25,
+   "dur_q": 0.75,
+   "pitch": 64,
+   "lyric": "胜"
+  },
+  {
+   "part": "A",
+   "start_q": 170.0,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "唏"
+  },
+  {
+   "part": "A",
+   "start_q": 170.25,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "嘘"
+  },
+  {
+   "part": "A",
+   "start_q": 170.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "化"
+  },
+  {
+   "part": "A",
+   "start_q": 171.25,
+   "dur_q": 0.75,
+   "pitch": 60,
+   "lyric": "成"
+  },
+  {
+   "part": "A",
+   "start_q": 172.0,
+   "dur_q": 1.75,
+   "pitch": 60,
+   "lyric": "秋叶"
+  },
+  {
+   "part": "A",
+   "start_q": 173.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "而"
+  },
+  {
+   "part": "A",
+   "start_q": 174.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "我"
+  },
+  {
+   "part": "A",
+   "start_q": 174.5,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "却"
+  },
+  {
+   "part": "A",
+   "start_q": 175.5,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "像"
+  },
+  {
+   "part": "A",
+   "start_q": 176.0,
+   "dur_q": 0.75,
+   "pitch": 65,
+   "lyric": "落"
+  },
+  {
+   "part": "A",
+   "start_q": 176.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "叶"
+  },
+  {
+   "part": "A",
+   "start_q": 177.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "归"
+  },
+  {
+   "part": "A",
+   "start_q": 177.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "根"
+  },
+  {
+   "part": "A",
+   "start_q": 178.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "坠"
+  },
+  {
+   "part": "A",
+   "start_q": 178.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "在"
+  },
+  {
+   "part": "A",
+   "start_q": 178.5,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "你"
+  },
+  {
+   "part": "A",
+   "start_q": 179.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "心"
+  },
+  {
+   "part": "A",
+   "start_q": 179.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "间"
+  },
+  {
+   "part": "A",
+   "start_q": 179.5,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 180.25,
+   "dur_q": 0.75,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 181.5,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "几"
+  },
+  {
+   "part": "A",
+   "start_q": 181.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "分"
+  },
+  {
+   "part": "A",
+   "start_q": 182.0,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "忧"
+  },
+  {
+   "part": "A",
+   "start_q": 182.5,
+   "dur_q": 0.75,
+   "pitch": 60,
+   "lyric": "郁"
+  },
+  {
+   "part": "A",
+   "start_q": 183.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "几"
+  },
+  {
+   "part": "A",
+   "start_q": 183.5,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": "分"
+  },
+  {
+   "part": "A",
+   "start_q": 184.25,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "孤"
+  },
+  {
+   "part": "A",
+   "start_q": 184.5,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": "单"
+  },
+  {
+   "part": "A",
+   "start_q": 185.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "都"
+  },
+  {
+   "part": "A",
+   "start_q": 185.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "心"
+  },
+  {
+   "part": "A",
+   "start_q": 185.25,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "甘"
+  },
+  {
+   "part": "A",
+   "start_q": 185.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "情"
+  },
+  {
+   "part": "A",
+   "start_q": 186.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "愿"
+  },
+  {
+   "part": "A",
+   "start_q": 186.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 187.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 187.25,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 188.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 188.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "我"
+  },
+  {
+   "part": "A",
+   "start_q": 188.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "的"
+  },
+  {
+   "part": "A",
+   "start_q": 189.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "爱"
+  },
+  {
+   "part": "A",
+   "start_q": 189.25,
+   "dur_q": 0.75,
+   "pitch": 62,
+   "lyric": "像"
+  },
+  {
+   "part": "A",
+   "start_q": 190.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "落"
+  },
+  {
+   "part": "A",
+   "start_q": 190.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "叶"
+  },
+  {
+   "part": "A",
+   "start_q": 191.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "归"
+  },
+  {
+   "part": "A",
+   "start_q": 191.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "根"
+  },
+  {
+   "part": "A",
+   "start_q": 192.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 192.5,
+   "dur_q": 0.75,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 193.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "家"
+  },
+  {
+   "part": "A",
+   "start_q": 193.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "唯"
+  },
+  {
+   "part": "A",
+   "start_q": 194.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "独"
+  },
+  {
+   "part": "A",
+   "start_q": 194.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "在"
+  },
+  {
+   "part": "A",
+   "start_q": 194.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "你"
+  },
+  {
+   "part": "A",
+   "start_q": 195.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "身"
+  },
+  {
+   "part": "A",
+   "start_q": 195.5,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "边"
+  },
+  {
+   "part": "A",
+   "start_q": 196.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 196.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 196.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 197.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "但"
+  },
+  {
+   "part": "A",
+   "start_q": 197.75,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "愿"
+  },
+  {
+   "part": "A",
+   "start_q": 198.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "陪"
+  },
+  {
+   "part": "A",
+   "start_q": 198.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "你"
+  },
+  {
+   "part": "A",
+   "start_q": 198.75,
+   "dur_q": 0.75,
+   "pitch": 62,
+   "lyric": "找"
+  },
+  {
+   "part": "A",
+   "start_q": 199.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "回"
+  },
+  {
+   "part": "A",
+   "start_q": 199.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 200.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "所"
+  },
+  {
+   "part": "A",
+   "start_q": 200.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "遗"
+  },
+  {
+   "part": "A",
+   "start_q": 200.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "失"
+  },
+  {
+   "part": "A",
+   "start_q": 201.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "的"
+  },
+  {
+   "part": "A",
+   "start_q": 201.5,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "永"
+  },
+  {
+   "part": "A",
+   "start_q": 202.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "恒"
+  },
+  {
+   "part": "A",
+   "start_q": 202.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 202.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "当"
+  },
+  {
+   "part": "A",
+   "start_q": 203.5,
+   "dur_q": 0.5,
+   "pitch": 72,
+   "lyric": "我"
+  },
+  {
+   "part": "A",
+   "start_q": 204.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "开"
+  },
+  {
+   "part": "A",
+   "start_q": 204.75,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "口"
+  },
+  {
+   "part": "A",
+   "start_q": 205.0,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": "你"
+  },
+  {
+   "part": "A",
+   "start_q": 205.25,
+   "dur_q": 0.5,
+   "pitch": 70,
+   "lyric": "却"
+  },
+  {
+   "part": "A",
+   "start_q": 205.75,
+   "dur_q": 0.25,
+   "pitch": 70,
+   "lyric": "沉"
+  },
+  {
+   "part": "A",
+   "start_q": 206.25,
+   "dur_q": 0.5,
+   "pitch": 70,
+   "lyric": "默"
+  },
+  {
+   "part": "A",
+   "start_q": 206.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 207.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 207.25,
+   "dur_q": 0.75,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 208.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "只"
+  },
+  {
+   "part": "A",
+   "start_q": 208.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "剩"
+  },
+  {
+   "part": "A",
+   "start_q": 208.5,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": "一"
+  },
+  {
+   "part": "A",
+   "start_q": 209.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "场"
+  },
+  {
+   "part": "A",
+   "start_q": 209.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": "梦"
+  },
+  {
+   "part": "A",
+   "start_q": 209.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 209.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 210.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 210.25,
+   "dur_q": 1.75,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 215.25,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 216.5,
+   "dur_q": 0.25,
+   "pitch": 72,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 217.0,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 217.75,
+   "dur_q": 0.5,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 218.25,
+   "dur_q": 1.5,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 219.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 220.5,
+   "dur_q": 1.0,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 221.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 222.5,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 222.75,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 223.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 223.25,
+   "dur_q": 0.75,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 225.0,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 225.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 225.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 225.75,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 226.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "我"
+  },
+  {
+   "part": "A",
+   "start_q": 226.25,
+   "dur_q": 0.5,
+   "pitch": 69,
+   "lyric": "却"
+  },
+  {
+   "part": "A",
+   "start_q": 226.75,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "像"
+  },
+  {
+   "part": "A",
+   "start_q": 227.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "落叶归根"
+  },
+  {
+   "part": "A",
+   "start_q": 227.5,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 228.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "坠"
+  },
+  {
+   "part": "A",
+   "start_q": 228.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "在"
+  },
+  {
+   "part": "A",
+   "start_q": 228.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "你"
+  },
+  {
+   "part": "A",
+   "start_q": 229.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "心"
+  },
+  {
+   "part": "A",
+   "start_q": 229.25,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": "间"
+  },
+  {
+   "part": "A",
+   "start_q": 229.75,
+   "dur_q": 0.5,
+   "pitch": 64,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 230.25,
+   "dur_q": 0.25,
+   "pitch": 64,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 231.25,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "几"
+  },
+  {
+   "part": "A",
+   "start_q": 231.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "分"
+  },
+  {
+   "part": "A",
+   "start_q": 232.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "忧"
+  },
+  {
+   "part": "A",
+   "start_q": 232.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "郁"
+  },
+  {
+   "part": "A",
+   "start_q": 233.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "几"
+  },
+  {
+   "part": "A",
+   "start_q": 233.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "分"
+  },
+  {
+   "part": "A",
+   "start_q": 234.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "孤单"
+  },
+  {
+   "part": "A",
+   "start_q": 234.5,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "都"
+  },
+  {
+   "part": "A",
+   "start_q": 235.0,
+   "dur_q": 0.5,
+   "pitch": 65,
+   "lyric": "心"
+  },
+  {
+   "part": "A",
+   "start_q": 235.5,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "甘"
+  },
+  {
+   "part": "A",
+   "start_q": 235.75,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "情"
+  },
+  {
+   "part": "A",
+   "start_q": 236.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": "愿"
+  },
+  {
+   "part": "A",
+   "start_q": 236.25,
+   "dur_q": 0.75,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 237.0,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 237.5,
+   "dur_q": 0.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 237.75,
+   "dur_q": 2.25,
+   "pitch": 69,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 269.25,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": "我"
+  },
+  {
+   "part": "A",
+   "start_q": 269.5,
+   "dur_q": 2.5,
+   "pitch": 65,
+   "lyric": "的"
+  },
+  {
+   "part": "A",
+   "start_q": 275.5,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "爱像落叶归根"
+  },
+  {
+   "part": "A",
+   "start_q": 275.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "A",
+   "start_q": 276.75,
+   "dur_q": 1.0,
+   "pitch": 60,
+   "lyric": "家"
+  },
+  {
+   "part": "A",
+   "start_q": 277.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "唯"
+  },
+  {
+   "part": "A",
+   "start_q": 278.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "独"
+  },
+  {
+   "part": "A",
+   "start_q": 278.25,
+   "dur_q": 1.5,
+   "pitch": 58,
+   "lyric": "在"
+  },
+  {
+   "part": "A",
+   "start_q": 279.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "你身边"
+  },
+  {
+   "part": "A",
+   "start_q": 280.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 18.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "举"
+  },
+  {
+   "part": "T",
+   "start_q": 18.25,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "头"
+  },
+  {
+   "part": "T",
+   "start_q": 18.5,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "望"
+  },
+  {
+   "part": "T",
+   "start_q": 18.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "无"
+  },
+  {
+   "part": "T",
+   "start_q": 19.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "尽"
+  },
+  {
+   "part": "T",
+   "start_q": 19.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "灰"
+  },
+  {
+   "part": "T",
+   "start_q": 19.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "云"
+  },
+  {
+   "part": "T",
+   "start_q": 20.0,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 20.5,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 21.0,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 22.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 22.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "那"
+  },
+  {
+   "part": "T",
+   "start_q": 22.5,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "季"
+  },
+  {
+   "part": "T",
+   "start_q": 23.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "节"
+  },
+  {
+   "part": "T",
+   "start_q": 23.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "叫"
+  },
+  {
+   "part": "T",
+   "start_q": 23.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "做"
+  },
+  {
+   "part": "T",
+   "start_q": 23.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "寂"
+  },
+  {
+   "part": "T",
+   "start_q": 23.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "寞"
+  },
+  {
+   "part": "T",
+   "start_q": 24.0,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 24.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 24.5,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 25.5,
+   "dur_q": 0.5,
+   "pitch": 48,
+   "lyric": "背"
+  },
+  {
+   "part": "T",
+   "start_q": 26.75,
+   "dur_q": 0.5,
+   "pitch": 53,
+   "lyric": "包"
+  },
+  {
+   "part": "T",
+   "start_q": 27.25,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "塞"
+  },
+  {
+   "part": "T",
+   "start_q": 27.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "满"
+  },
+  {
+   "part": "T",
+   "start_q": 28.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "了"
+  },
+  {
+   "part": "T",
+   "start_q": 28.25,
+   "dur_q": 1.75,
+   "pitch": 53,
+   "lyric": "家用"
+  },
+  {
+   "part": "T",
+   "start_q": 30.5,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "路"
+  },
+  {
+   "part": "T",
+   "start_q": 30.75,
+   "dur_q": 0.75,
+   "pitch": 53,
+   "lyric": "就"
+  },
+  {
+   "part": "T",
+   "start_q": 31.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "这"
+  },
+  {
+   "part": "T",
+   "start_q": 31.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "样"
+  },
+  {
+   "part": "T",
+   "start_q": 32.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "开"
+  },
+  {
+   "part": "T",
+   "start_q": 32.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "始"
+  },
+  {
+   "part": "T",
+   "start_q": 32.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "走"
+  },
+  {
+   "part": "T",
+   "start_q": 32.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 33.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 35.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "日"
+  },
+  {
+   "part": "T",
+   "start_q": 35.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "不"
+  },
+  {
+   "part": "T",
+   "start_q": 35.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "见"
+  },
+  {
+   "part": "T",
+   "start_q": 36.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "太"
+  },
+  {
+   "part": "T",
+   "start_q": 36.75,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "阳的暖"
+  },
+  {
+   "part": "T",
+   "start_q": 37.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 38.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "夜"
+  },
+  {
+   "part": "T",
+   "start_q": 39.5,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "不"
+  },
+  {
+   "part": "T",
+   "start_q": 40.5,
+   "dur_q": 0.75,
+   "pitch": 60,
+   "lyric": "见"
+  },
+  {
+   "part": "T",
+   "start_q": 41.5,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "月"
+  },
+  {
+   "part": "T",
+   "start_q": 42.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "光"
+  },
+  {
+   "part": "T",
+   "start_q": 42.25,
+   "dur_q": 1.5,
+   "pitch": 60,
+   "lyric": "的蓝"
+  },
+  {
+   "part": "T",
+   "start_q": 43.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "不"
+  },
+  {
+   "part": "T",
+   "start_q": 44.0,
+   "dur_q": 1.25,
+   "pitch": 60,
+   "lyric": "得"
+  },
+  {
+   "part": "T",
+   "start_q": 45.25,
+   "dur_q": 0.5,
+   "pitch": 58,
+   "lyric": "不"
+  },
+  {
+   "part": "T",
+   "start_q": 45.75,
+   "dur_q": 0.5,
+   "pitch": 58,
+   "lyric": "选"
+  },
+  {
+   "part": "T",
+   "start_q": 46.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "择"
+  },
+  {
+   "part": "T",
+   "start_q": 46.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "寒冷的开始"
+  },
+  {
+   "part": "T",
+   "start_q": 47.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 47.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "留"
+  },
+  {
+   "part": "T",
+   "start_q": 47.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "下"
+  },
+  {
+   "part": "T",
+   "start_q": 48.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "只"
+  },
+  {
+   "part": "T",
+   "start_q": 48.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "拥"
+  },
+  {
+   "part": "T",
+   "start_q": 49.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "有"
+  },
+  {
+   "part": "T",
+   "start_q": 49.0,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "遗"
+  },
+  {
+   "part": "T",
+   "start_q": 49.5,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "憾"
+  },
+  {
+   "part": "T",
+   "start_q": 49.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "命"
+  },
+  {
+   "part": "T",
+   "start_q": 50.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "运"
+  },
+  {
+   "part": "T",
+   "start_q": 50.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "的"
+  },
+  {
+   "part": "T",
+   "start_q": 50.5,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "安"
+  },
+  {
+   "part": "T",
+   "start_q": 51.5,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "排"
+  },
+  {
+   "part": "T",
+   "start_q": 52.75,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 53.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 53.5,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 54.0,
+   "dur_q": 1.0,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 55.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "遵"
+  },
+  {
+   "part": "T",
+   "start_q": 55.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "守"
+  },
+  {
+   "part": "T",
+   "start_q": 56.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "自"
+  },
+  {
+   "part": "T",
+   "start_q": 57.0,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": "然"
+  },
+  {
+   "part": "T",
+   "start_q": 57.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "的"
+  },
+  {
+   "part": "T",
+   "start_q": 57.75,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": "逻"
+  },
+  {
+   "part": "T",
+   "start_q": 58.25,
+   "dur_q": 1.25,
+   "pitch": 55,
+   "lyric": "辑"
+  },
+  {
+   "part": "T",
+   "start_q": 59.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "谁"
+  },
+  {
+   "part": "T",
+   "start_q": 59.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "都"
+  },
+  {
+   "part": "T",
+   "start_q": 60.5,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": "无"
+  },
+  {
+   "part": "T",
+   "start_q": 61.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "法"
+  },
+  {
+   "part": "T",
+   "start_q": 61.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "揭"
+  },
+  {
+   "part": "T",
+   "start_q": 61.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "谜"
+  },
+  {
+   "part": "T",
+   "start_q": 61.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "底"
+  },
+  {
+   "part": "T",
+   "start_q": 62.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 62.25,
+   "dur_q": 0.75,
+   "pitch": 53,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 63.0,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 63.25,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 63.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 63.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 64.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "远"
+  },
+  {
+   "part": "T",
+   "start_q": 64.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "离"
+  },
+  {
+   "part": "T",
+   "start_q": 64.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "家"
+  },
+  {
+   "part": "T",
+   "start_q": 65.25,
+   "dur_q": 0.5,
+   "pitch": 52,
+   "lyric": "乡"
+  },
+  {
+   "part": "T",
+   "start_q": 65.75,
+   "dur_q": 0.75,
+   "pitch": 52,
+   "lyric": "不"
+  },
+  {
+   "part": "T",
+   "start_q": 66.75,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "胜"
+  },
+  {
+   "part": "T",
+   "start_q": 67.25,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "唏"
+  },
+  {
+   "part": "T",
+   "start_q": 67.75,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "嘘"
+  },
+  {
+   "part": "T",
+   "start_q": 68.0,
+   "dur_q": 0.5,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 68.75,
+   "dur_q": 0.5,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 69.75,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 70.0,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 70.5,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 71.0,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 71.25,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "幻"
+  },
+  {
+   "part": "T",
+   "start_q": 71.5,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "化"
+  },
+  {
+   "part": "T",
+   "start_q": 72.0,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "成"
+  },
+  {
+   "part": "T",
+   "start_q": 72.25,
+   "dur_q": 0.75,
+   "pitch": 48,
+   "lyric": "秋"
+  },
+  {
+   "part": "T",
+   "start_q": 73.0,
+   "dur_q": 1.25,
+   "pitch": 48,
+   "lyric": "叶"
+  },
+  {
+   "part": "T",
+   "start_q": 74.5,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": "而"
+  },
+  {
+   "part": "T",
+   "start_q": 75.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "我"
+  },
+  {
+   "part": "T",
+   "start_q": 75.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "却"
+  },
+  {
+   "part": "T",
+   "start_q": 76.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "像"
+  },
+  {
+   "part": "T",
+   "start_q": 77.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "落"
+  },
+  {
+   "part": "T",
+   "start_q": 77.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "叶"
+  },
+  {
+   "part": "T",
+   "start_q": 77.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "归"
+  },
+  {
+   "part": "T",
+   "start_q": 78.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "根"
+  },
+  {
+   "part": "T",
+   "start_q": 78.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 78.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "在"
+  },
+  {
+   "part": "T",
+   "start_q": 79.0,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "你"
+  },
+  {
+   "part": "T",
+   "start_q": 79.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "心"
+  },
+  {
+   "part": "T",
+   "start_q": 80.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "间"
+  },
+  {
+   "part": "T",
+   "start_q": 80.25,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 81.0,
+   "dur_q": 1.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 82.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "几"
+  },
+  {
+   "part": "T",
+   "start_q": 82.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "分"
+  },
+  {
+   "part": "T",
+   "start_q": 82.75,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": "忧"
+  },
+  {
+   "part": "T",
+   "start_q": 83.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "郁"
+  },
+  {
+   "part": "T",
+   "start_q": 84.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "几"
+  },
+  {
+   "part": "T",
+   "start_q": 84.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "分"
+  },
+  {
+   "part": "T",
+   "start_q": 84.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "孤"
+  },
+  {
+   "part": "T",
+   "start_q": 85.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "单"
+  },
+  {
+   "part": "T",
+   "start_q": 85.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 85.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 86.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 86.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "都"
+  },
+  {
+   "part": "T",
+   "start_q": 86.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "心"
+  },
+  {
+   "part": "T",
+   "start_q": 87.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "甘"
+  },
+  {
+   "part": "T",
+   "start_q": 87.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "情"
+  },
+  {
+   "part": "T",
+   "start_q": 88.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "愿"
+  },
+  {
+   "part": "T",
+   "start_q": 88.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 88.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "我"
+  },
+  {
+   "part": "T",
+   "start_q": 89.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "的"
+  },
+  {
+   "part": "T",
+   "start_q": 89.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "爱"
+  },
+  {
+   "part": "T",
+   "start_q": 89.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "像"
+  },
+  {
+   "part": "T",
+   "start_q": 90.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "落"
+  },
+  {
+   "part": "T",
+   "start_q": 90.25,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": "叶"
+  },
+  {
+   "part": "T",
+   "start_q": 91.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "归"
+  },
+  {
+   "part": "T",
+   "start_q": 91.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "根"
+  },
+  {
+   "part": "T",
+   "start_q": 92.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 92.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 92.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 92.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 93.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 93.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "家"
+  },
+  {
+   "part": "T",
+   "start_q": 94.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "唯"
+  },
+  {
+   "part": "T",
+   "start_q": 94.25,
+   "dur_q": 1.0,
+   "pitch": 58,
+   "lyric": "独"
+  },
+  {
+   "part": "T",
+   "start_q": 95.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "在"
+  },
+  {
+   "part": "T",
+   "start_q": 96.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "你"
+  },
+  {
+   "part": "T",
+   "start_q": 96.25,
+   "dur_q": 0.75,
+   "pitch": 58,
+   "lyric": "身"
+  },
+  {
+   "part": "T",
+   "start_q": 97.0,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "边"
+  },
+  {
+   "part": "T",
+   "start_q": 97.75,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 98.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 98.25,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 98.25,
+   "dur_q": 0.5,
+   "pitch": 53,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 122.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "举头望无尽灰云"
+  },
+  {
+   "part": "T",
+   "start_q": 123.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "那"
+  },
+  {
+   "part": "T",
+   "start_q": 123.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "季"
+  },
+  {
+   "part": "T",
+   "start_q": 123.5,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "节"
+  },
+  {
+   "part": "T",
+   "start_q": 123.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "叫"
+  },
+  {
+   "part": "T",
+   "start_q": 123.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "做"
+  },
+  {
+   "part": "T",
+   "start_q": 124.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "寂"
+  },
+  {
+   "part": "T",
+   "start_q": 124.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "寞"
+  },
+  {
+   "part": "T",
+   "start_q": 124.25,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 124.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 124.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 125.25,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": "背"
+  },
+  {
+   "part": "T",
+   "start_q": 127.0,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "包"
+  },
+  {
+   "part": "T",
+   "start_q": 127.25,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "塞"
+  },
+  {
+   "part": "T",
+   "start_q": 128.0,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "满"
+  },
+  {
+   "part": "T",
+   "start_q": 128.5,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "了家用"
+  },
+  {
+   "part": "T",
+   "start_q": 131.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "路"
+  },
+  {
+   "part": "T",
+   "start_q": 131.25,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "就"
+  },
+  {
+   "part": "T",
+   "start_q": 131.75,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "这"
+  },
+  {
+   "part": "T",
+   "start_q": 132.25,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "样"
+  },
+  {
+   "part": "T",
+   "start_q": 132.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "开"
+  },
+  {
+   "part": "T",
+   "start_q": 132.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "始"
+  },
+  {
+   "part": "T",
+   "start_q": 133.0,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "走"
+  },
+  {
+   "part": "T",
+   "start_q": 133.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 134.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "不"
+  },
+  {
+   "part": "T",
+   "start_q": 135.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "见"
+  },
+  {
+   "part": "T",
+   "start_q": 135.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "太"
+  },
+  {
+   "part": "T",
+   "start_q": 135.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "阳"
+  },
+  {
+   "part": "T",
+   "start_q": 136.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "的"
+  },
+  {
+   "part": "T",
+   "start_q": 136.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "暖"
+  },
+  {
+   "part": "T",
+   "start_q": 136.5,
+   "dur_q": 0.75,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 139.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "夜"
+  },
+  {
+   "part": "T",
+   "start_q": 139.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "不"
+  },
+  {
+   "part": "T",
+   "start_q": 140.75,
+   "dur_q": 0.75,
+   "pitch": 55,
+   "lyric": "见"
+  },
+  {
+   "part": "T",
+   "start_q": 141.5,
+   "dur_q": 1.0,
+   "pitch": 60,
+   "lyric": "月光的蓝"
+  },
+  {
+   "part": "T",
+   "start_q": 142.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "不"
+  },
+  {
+   "part": "T",
+   "start_q": 143.25,
+   "dur_q": 0.75,
+   "pitch": 60,
+   "lyric": "得"
+  },
+  {
+   "part": "T",
+   "start_q": 145.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "不"
+  },
+  {
+   "part": "T",
+   "start_q": 145.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "选"
+  },
+  {
+   "part": "T",
+   "start_q": 145.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "择寒冷的开始"
+  },
+  {
+   "part": "T",
+   "start_q": 146.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 147.0,
+   "dur_q": 0.5,
+   "pitch": 58,
+   "lyric": "留"
+  },
+  {
+   "part": "T",
+   "start_q": 147.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "下"
+  },
+  {
+   "part": "T",
+   "start_q": 148.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "只"
+  },
+  {
+   "part": "T",
+   "start_q": 148.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "拥"
+  },
+  {
+   "part": "T",
+   "start_q": 148.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "有"
+  },
+  {
+   "part": "T",
+   "start_q": 148.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "遗憾"
+  },
+  {
+   "part": "T",
+   "start_q": 149.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "命"
+  },
+  {
+   "part": "T",
+   "start_q": 149.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "运"
+  },
+  {
+   "part": "T",
+   "start_q": 150.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "的"
+  },
+  {
+   "part": "T",
+   "start_q": 150.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "安"
+  },
+  {
+   "part": "T",
+   "start_q": 151.0,
+   "dur_q": 1.0,
+   "pitch": 58,
+   "lyric": "排"
+  },
+  {
+   "part": "T",
+   "start_q": 154.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "遵"
+  },
+  {
+   "part": "T",
+   "start_q": 154.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "守"
+  },
+  {
+   "part": "T",
+   "start_q": 155.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "自"
+  },
+  {
+   "part": "T",
+   "start_q": 155.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "然"
+  },
+  {
+   "part": "T",
+   "start_q": 155.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "的"
+  },
+  {
+   "part": "T",
+   "start_q": 155.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "逻"
+  },
+  {
+   "part": "T",
+   "start_q": 156.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "辑"
+  },
+  {
+   "part": "T",
+   "start_q": 157.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 157.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 157.5,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 157.75,
+   "dur_q": 1.0,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 159.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "谁"
+  },
+  {
+   "part": "T",
+   "start_q": 159.25,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": "都"
+  },
+  {
+   "part": "T",
+   "start_q": 160.25,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "无"
+  },
+  {
+   "part": "T",
+   "start_q": 160.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "法"
+  },
+  {
+   "part": "T",
+   "start_q": 161.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "揭"
+  },
+  {
+   "part": "T",
+   "start_q": 161.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "谜"
+  },
+  {
+   "part": "T",
+   "start_q": 161.75,
+   "dur_q": 1.25,
+   "pitch": 53,
+   "lyric": "底"
+  },
+  {
+   "part": "T",
+   "start_q": 163.0,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 163.5,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 166.75,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": "远"
+  },
+  {
+   "part": "T",
+   "start_q": 167.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "离"
+  },
+  {
+   "part": "T",
+   "start_q": 167.5,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": "家"
+  },
+  {
+   "part": "T",
+   "start_q": 168.25,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": "乡"
+  },
+  {
+   "part": "T",
+   "start_q": 168.75,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": "不"
+  },
+  {
+   "part": "T",
+   "start_q": 169.25,
+   "dur_q": 0.75,
+   "pitch": 55,
+   "lyric": "胜"
+  },
+  {
+   "part": "T",
+   "start_q": 170.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "唏嘘"
+  },
+  {
+   "part": "T",
+   "start_q": 170.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "化"
+  },
+  {
+   "part": "T",
+   "start_q": 171.5,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": "成"
+  },
+  {
+   "part": "T",
+   "start_q": 172.25,
+   "dur_q": 1.5,
+   "pitch": 55,
+   "lyric": "秋叶"
+  },
+  {
+   "part": "T",
+   "start_q": 173.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "而"
+  },
+  {
+   "part": "T",
+   "start_q": 174.0,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "我"
+  },
+  {
+   "part": "T",
+   "start_q": 174.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "却"
+  },
+  {
+   "part": "T",
+   "start_q": 175.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "像"
+  },
+  {
+   "part": "T",
+   "start_q": 176.0,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": "落"
+  },
+  {
+   "part": "T",
+   "start_q": 176.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "叶"
+  },
+  {
+   "part": "T",
+   "start_q": 177.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "归"
+  },
+  {
+   "part": "T",
+   "start_q": 177.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "根"
+  },
+  {
+   "part": "T",
+   "start_q": 178.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "坠"
+  },
+  {
+   "part": "T",
+   "start_q": 178.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "在"
+  },
+  {
+   "part": "T",
+   "start_q": 178.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "你"
+  },
+  {
+   "part": "T",
+   "start_q": 179.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "心"
+  },
+  {
+   "part": "T",
+   "start_q": 179.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "间"
+  },
+  {
+   "part": "T",
+   "start_q": 179.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 180.25,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 181.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "几"
+  },
+  {
+   "part": "T",
+   "start_q": 181.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "分"
+  },
+  {
+   "part": "T",
+   "start_q": 182.0,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "忧"
+  },
+  {
+   "part": "T",
+   "start_q": 182.5,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": "郁"
+  },
+  {
+   "part": "T",
+   "start_q": 183.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "几"
+  },
+  {
+   "part": "T",
+   "start_q": 183.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "分"
+  },
+  {
+   "part": "T",
+   "start_q": 184.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "孤"
+  },
+  {
+   "part": "T",
+   "start_q": 184.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "单"
+  },
+  {
+   "part": "T",
+   "start_q": 185.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "都"
+  },
+  {
+   "part": "T",
+   "start_q": 185.25,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "心"
+  },
+  {
+   "part": "T",
+   "start_q": 185.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "甘"
+  },
+  {
+   "part": "T",
+   "start_q": 186.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "情"
+  },
+  {
+   "part": "T",
+   "start_q": 186.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "愿"
+  },
+  {
+   "part": "T",
+   "start_q": 187.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 187.25,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 188.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 188.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "我"
+  },
+  {
+   "part": "T",
+   "start_q": 188.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "的"
+  },
+  {
+   "part": "T",
+   "start_q": 189.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "爱"
+  },
+  {
+   "part": "T",
+   "start_q": 189.25,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": "像"
+  },
+  {
+   "part": "T",
+   "start_q": 190.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "落"
+  },
+  {
+   "part": "T",
+   "start_q": 190.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "叶"
+  },
+  {
+   "part": "T",
+   "start_q": 191.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "归"
+  },
+  {
+   "part": "T",
+   "start_q": 191.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "根"
+  },
+  {
+   "part": "T",
+   "start_q": 192.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 192.5,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 193.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "家"
+  },
+  {
+   "part": "T",
+   "start_q": 193.5,
+   "dur_q": 0.5,
+   "pitch": 58,
+   "lyric": "唯"
+  },
+  {
+   "part": "T",
+   "start_q": 194.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "独"
+  },
+  {
+   "part": "T",
+   "start_q": 194.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "在"
+  },
+  {
+   "part": "T",
+   "start_q": 194.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "你"
+  },
+  {
+   "part": "T",
+   "start_q": 195.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "身"
+  },
+  {
+   "part": "T",
+   "start_q": 195.5,
+   "dur_q": 0.5,
+   "pitch": 58,
+   "lyric": "边"
+  },
+  {
+   "part": "T",
+   "start_q": 196.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 196.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 196.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 197.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "但"
+  },
+  {
+   "part": "T",
+   "start_q": 197.75,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "愿"
+  },
+  {
+   "part": "T",
+   "start_q": 198.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "陪"
+  },
+  {
+   "part": "T",
+   "start_q": 198.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "你"
+  },
+  {
+   "part": "T",
+   "start_q": 199.0,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "找"
+  },
+  {
+   "part": "T",
+   "start_q": 199.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "回"
+  },
+  {
+   "part": "T",
+   "start_q": 199.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 200.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "所"
+  },
+  {
+   "part": "T",
+   "start_q": 200.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "遗"
+  },
+  {
+   "part": "T",
+   "start_q": 201.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "失"
+  },
+  {
+   "part": "T",
+   "start_q": 201.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "的"
+  },
+  {
+   "part": "T",
+   "start_q": 202.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "永"
+  },
+  {
+   "part": "T",
+   "start_q": 202.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "恒"
+  },
+  {
+   "part": "T",
+   "start_q": 202.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "当"
+  },
+  {
+   "part": "T",
+   "start_q": 203.5,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "我"
+  },
+  {
+   "part": "T",
+   "start_q": 204.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "开"
+  },
+  {
+   "part": "T",
+   "start_q": 204.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "口"
+  },
+  {
+   "part": "T",
+   "start_q": 205.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": "你"
+  },
+  {
+   "part": "T",
+   "start_q": 205.25,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "却"
+  },
+  {
+   "part": "T",
+   "start_q": 205.75,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": "沉"
+  },
+  {
+   "part": "T",
+   "start_q": 206.25,
+   "dur_q": 0.5,
+   "pitch": 62,
+   "lyric": "默"
+  },
+  {
+   "part": "T",
+   "start_q": 207.0,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 207.25,
+   "dur_q": 0.75,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 208.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "只"
+  },
+  {
+   "part": "T",
+   "start_q": 208.5,
+   "dur_q": 0.75,
+   "pitch": 58,
+   "lyric": "剩"
+  },
+  {
+   "part": "T",
+   "start_q": 209.25,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "一"
+  },
+  {
+   "part": "T",
+   "start_q": 209.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "场"
+  },
+  {
+   "part": "T",
+   "start_q": 209.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": "梦"
+  },
+  {
+   "part": "T",
+   "start_q": 210.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 210.25,
+   "dur_q": 1.75,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 215.25,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 216.75,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 217.0,
+   "dur_q": 0.75,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 217.75,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 218.25,
+   "dur_q": 1.5,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 220.0,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 220.5,
+   "dur_q": 1.0,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 221.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 222.0,
+   "dur_q": 0.5,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 222.5,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 222.75,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 223.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 223.25,
+   "dur_q": 0.75,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 225.0,
+   "dur_q": 0.25,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 225.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 226.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "我"
+  },
+  {
+   "part": "T",
+   "start_q": 226.25,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "却"
+  },
+  {
+   "part": "T",
+   "start_q": 227.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "像"
+  },
+  {
+   "part": "T",
+   "start_q": 227.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "落叶归根"
+  },
+  {
+   "part": "T",
+   "start_q": 227.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 228.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "坠"
+  },
+  {
+   "part": "T",
+   "start_q": 228.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "在"
+  },
+  {
+   "part": "T",
+   "start_q": 228.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "你"
+  },
+  {
+   "part": "T",
+   "start_q": 229.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "心"
+  },
+  {
+   "part": "T",
+   "start_q": 229.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "间"
+  },
+  {
+   "part": "T",
+   "start_q": 229.75,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 230.25,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 231.25,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "几"
+  },
+  {
+   "part": "T",
+   "start_q": 231.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "分"
+  },
+  {
+   "part": "T",
+   "start_q": 232.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "忧"
+  },
+  {
+   "part": "T",
+   "start_q": 232.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "郁"
+  },
+  {
+   "part": "T",
+   "start_q": 233.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "几"
+  },
+  {
+   "part": "T",
+   "start_q": 234.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "分孤单"
+  },
+  {
+   "part": "T",
+   "start_q": 234.5,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "都"
+  },
+  {
+   "part": "T",
+   "start_q": 235.0,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": "心"
+  },
+  {
+   "part": "T",
+   "start_q": 235.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "甘"
+  },
+  {
+   "part": "T",
+   "start_q": 235.75,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "情"
+  },
+  {
+   "part": "T",
+   "start_q": 236.0,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": "愿"
+  },
+  {
+   "part": "T",
+   "start_q": 236.25,
+   "dur_q": 0.75,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 237.0,
+   "dur_q": 0.5,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 237.5,
+   "dur_q": 0.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 237.75,
+   "dur_q": 2.25,
+   "pitch": 57,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 262.0,
+   "dur_q": 0.25,
+   "pitch": 65,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 262.25,
+   "dur_q": 0.25,
+   "pitch": 67,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 262.5,
+   "dur_q": 0.25,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 262.5,
+   "dur_q": 0.25,
+   "pitch": 62,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 262.75,
+   "dur_q": 0.75,
+   "pitch": 60,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 264.5,
+   "dur_q": 0.75,
+   "pitch": 58,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 265.25,
+   "dur_q": 0.5,
+   "pitch": 60,
+   "lyric": "我"
+  },
+  {
+   "part": "T",
+   "start_q": 266.0,
+   "dur_q": 2.0,
+   "pitch": 55,
+   "lyric": "的"
+  },
+  {
+   "part": "T",
+   "start_q": 269.25,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "爱"
+  },
+  {
+   "part": "T",
+   "start_q": 269.5,
+   "dur_q": 2.5,
+   "pitch": 53,
+   "lyric": "像"
+  },
+  {
+   "part": "T",
+   "start_q": 275.5,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "落叶归根"
+  },
+  {
+   "part": "T",
+   "start_q": 275.75,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": ""
+  },
+  {
+   "part": "T",
+   "start_q": 276.75,
+   "dur_q": 1.0,
+   "pitch": 53,
+   "lyric": "家"
+  },
+  {
+   "part": "T",
+   "start_q": 278.0,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "唯"
+  },
+  {
+   "part": "T",
+   "start_q": 278.25,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "独"
+  },
+  {
+   "part": "T",
+   "start_q": 279.75,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": "在你身边"
+  },
+  {
+   "part": "T",
+   "start_q": 280.25,
+   "dur_q": 0.25,
+   "pitch": 53,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 18.0,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "举"
+  },
+  {
+   "part": "B",
+   "start_q": 18.25,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "头"
+  },
+  {
+   "part": "B",
+   "start_q": 18.75,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "望"
+  },
+  {
+   "part": "B",
+   "start_q": 19.0,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "无"
+  },
+  {
+   "part": "B",
+   "start_q": 19.25,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "尽"
+  },
+  {
+   "part": "B",
+   "start_q": 19.5,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "灰"
+  },
+  {
+   "part": "B",
+   "start_q": 20.0,
+   "dur_q": 0.5,
+   "pitch": 38,
+   "lyric": "云"
+  },
+  {
+   "part": "B",
+   "start_q": 20.5,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 21.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 22.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 22.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "那"
+  },
+  {
+   "part": "B",
+   "start_q": 22.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "季"
+  },
+  {
+   "part": "B",
+   "start_q": 23.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "节"
+  },
+  {
+   "part": "B",
+   "start_q": 23.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "叫"
+  },
+  {
+   "part": "B",
+   "start_q": 23.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "做"
+  },
+  {
+   "part": "B",
+   "start_q": 23.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "寂"
+  },
+  {
+   "part": "B",
+   "start_q": 24.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "寞"
+  },
+  {
+   "part": "B",
+   "start_q": 24.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 24.5,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 25.5,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "背"
+  },
+  {
+   "part": "B",
+   "start_q": 26.75,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "包"
+  },
+  {
+   "part": "B",
+   "start_q": 27.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "塞"
+  },
+  {
+   "part": "B",
+   "start_q": 27.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "满"
+  },
+  {
+   "part": "B",
+   "start_q": 28.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "了"
+  },
+  {
+   "part": "B",
+   "start_q": 28.25,
+   "dur_q": 1.75,
+   "pitch": 45,
+   "lyric": "家用"
+  },
+  {
+   "part": "B",
+   "start_q": 30.5,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "路"
+  },
+  {
+   "part": "B",
+   "start_q": 30.75,
+   "dur_q": 0.75,
+   "pitch": 38,
+   "lyric": "就"
+  },
+  {
+   "part": "B",
+   "start_q": 31.75,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "这"
+  },
+  {
+   "part": "B",
+   "start_q": 32.0,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "样"
+  },
+  {
+   "part": "B",
+   "start_q": 32.25,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "开"
+  },
+  {
+   "part": "B",
+   "start_q": 32.5,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "始"
+  },
+  {
+   "part": "B",
+   "start_q": 32.75,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "走"
+  },
+  {
+   "part": "B",
+   "start_q": 33.25,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 35.0,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "日"
+  },
+  {
+   "part": "B",
+   "start_q": 35.25,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "不"
+  },
+  {
+   "part": "B",
+   "start_q": 35.75,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "见"
+  },
+  {
+   "part": "B",
+   "start_q": 36.0,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "太"
+  },
+  {
+   "part": "B",
+   "start_q": 36.75,
+   "dur_q": 0.5,
+   "pitch": 48,
+   "lyric": "阳的暖"
+  },
+  {
+   "part": "B",
+   "start_q": 37.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 38.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "夜"
+  },
+  {
+   "part": "B",
+   "start_q": 39.5,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "不"
+  },
+  {
+   "part": "B",
+   "start_q": 40.5,
+   "dur_q": 0.75,
+   "pitch": 45,
+   "lyric": "见"
+  },
+  {
+   "part": "B",
+   "start_q": 41.5,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "月"
+  },
+  {
+   "part": "B",
+   "start_q": 42.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "光"
+  },
+  {
+   "part": "B",
+   "start_q": 42.25,
+   "dur_q": 1.5,
+   "pitch": 50,
+   "lyric": "的蓝"
+  },
+  {
+   "part": "B",
+   "start_q": 43.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "不"
+  },
+  {
+   "part": "B",
+   "start_q": 44.0,
+   "dur_q": 1.25,
+   "pitch": 50,
+   "lyric": "得"
+  },
+  {
+   "part": "B",
+   "start_q": 45.25,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "不"
+  },
+  {
+   "part": "B",
+   "start_q": 45.75,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": "选"
+  },
+  {
+   "part": "B",
+   "start_q": 46.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "择"
+  },
+  {
+   "part": "B",
+   "start_q": 46.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "寒冷的开始"
+  },
+  {
+   "part": "B",
+   "start_q": 47.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 47.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "留"
+  },
+  {
+   "part": "B",
+   "start_q": 47.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "下"
+  },
+  {
+   "part": "B",
+   "start_q": 48.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "只"
+  },
+  {
+   "part": "B",
+   "start_q": 48.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "拥"
+  },
+  {
+   "part": "B",
+   "start_q": 49.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "有"
+  },
+  {
+   "part": "B",
+   "start_q": 49.5,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "遗憾"
+  },
+  {
+   "part": "B",
+   "start_q": 49.75,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "命"
+  },
+  {
+   "part": "B",
+   "start_q": 50.0,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "运"
+  },
+  {
+   "part": "B",
+   "start_q": 50.25,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "的"
+  },
+  {
+   "part": "B",
+   "start_q": 50.5,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "安"
+  },
+  {
+   "part": "B",
+   "start_q": 51.5,
+   "dur_q": 0.5,
+   "pitch": 48,
+   "lyric": "排"
+  },
+  {
+   "part": "B",
+   "start_q": 52.75,
+   "dur_q": 0.5,
+   "pitch": 48,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 53.25,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 53.5,
+   "dur_q": 0.5,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 54.0,
+   "dur_q": 1.0,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 55.25,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "遵"
+  },
+  {
+   "part": "B",
+   "start_q": 55.75,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "守"
+  },
+  {
+   "part": "B",
+   "start_q": 56.25,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "自"
+  },
+  {
+   "part": "B",
+   "start_q": 57.0,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "然"
+  },
+  {
+   "part": "B",
+   "start_q": 57.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "的"
+  },
+  {
+   "part": "B",
+   "start_q": 57.75,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "逻"
+  },
+  {
+   "part": "B",
+   "start_q": 58.25,
+   "dur_q": 1.25,
+   "pitch": 45,
+   "lyric": "辑"
+  },
+  {
+   "part": "B",
+   "start_q": 59.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "谁"
+  },
+  {
+   "part": "B",
+   "start_q": 59.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "都"
+  },
+  {
+   "part": "B",
+   "start_q": 60.5,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "无"
+  },
+  {
+   "part": "B",
+   "start_q": 61.0,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "法"
+  },
+  {
+   "part": "B",
+   "start_q": 61.75,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "揭"
+  },
+  {
+   "part": "B",
+   "start_q": 62.0,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "谜"
+  },
+  {
+   "part": "B",
+   "start_q": 62.25,
+   "dur_q": 0.75,
+   "pitch": 43,
+   "lyric": "底"
+  },
+  {
+   "part": "B",
+   "start_q": 63.0,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 63.5,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 63.75,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 64.0,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "远"
+  },
+  {
+   "part": "B",
+   "start_q": 64.25,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "离"
+  },
+  {
+   "part": "B",
+   "start_q": 64.75,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "家"
+  },
+  {
+   "part": "B",
+   "start_q": 65.25,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "乡"
+  },
+  {
+   "part": "B",
+   "start_q": 65.75,
+   "dur_q": 0.75,
+   "pitch": 45,
+   "lyric": "不"
+  },
+  {
+   "part": "B",
+   "start_q": 66.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "胜"
+  },
+  {
+   "part": "B",
+   "start_q": 67.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "唏"
+  },
+  {
+   "part": "B",
+   "start_q": 67.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "嘘"
+  },
+  {
+   "part": "B",
+   "start_q": 68.0,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 68.75,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 69.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 70.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 70.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 71.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 71.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "幻"
+  },
+  {
+   "part": "B",
+   "start_q": 71.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "化"
+  },
+  {
+   "part": "B",
+   "start_q": 72.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "成"
+  },
+  {
+   "part": "B",
+   "start_q": 72.25,
+   "dur_q": 0.75,
+   "pitch": 45,
+   "lyric": "秋"
+  },
+  {
+   "part": "B",
+   "start_q": 73.0,
+   "dur_q": 1.25,
+   "pitch": 45,
+   "lyric": "叶"
+  },
+  {
+   "part": "B",
+   "start_q": 74.5,
+   "dur_q": 0.75,
+   "pitch": 50,
+   "lyric": "而"
+  },
+  {
+   "part": "B",
+   "start_q": 75.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "我"
+  },
+  {
+   "part": "B",
+   "start_q": 75.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "却"
+  },
+  {
+   "part": "B",
+   "start_q": 76.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "像"
+  },
+  {
+   "part": "B",
+   "start_q": 77.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "落"
+  },
+  {
+   "part": "B",
+   "start_q": 77.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "叶"
+  },
+  {
+   "part": "B",
+   "start_q": 77.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "归"
+  },
+  {
+   "part": "B",
+   "start_q": 78.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "根"
+  },
+  {
+   "part": "B",
+   "start_q": 78.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 78.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "在"
+  },
+  {
+   "part": "B",
+   "start_q": 79.0,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "你"
+  },
+  {
+   "part": "B",
+   "start_q": 79.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "心"
+  },
+  {
+   "part": "B",
+   "start_q": 80.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "间"
+  },
+  {
+   "part": "B",
+   "start_q": 80.25,
+   "dur_q": 0.75,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 81.0,
+   "dur_q": 1.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 82.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "几"
+  },
+  {
+   "part": "B",
+   "start_q": 82.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "分"
+  },
+  {
+   "part": "B",
+   "start_q": 82.75,
+   "dur_q": 0.75,
+   "pitch": 45,
+   "lyric": "忧"
+  },
+  {
+   "part": "B",
+   "start_q": 83.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "郁"
+  },
+  {
+   "part": "B",
+   "start_q": 84.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "几"
+  },
+  {
+   "part": "B",
+   "start_q": 84.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "分"
+  },
+  {
+   "part": "B",
+   "start_q": 84.5,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "孤"
+  },
+  {
+   "part": "B",
+   "start_q": 85.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "单"
+  },
+  {
+   "part": "B",
+   "start_q": 85.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 85.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 86.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 86.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "都"
+  },
+  {
+   "part": "B",
+   "start_q": 86.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "心"
+  },
+  {
+   "part": "B",
+   "start_q": 87.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "甘"
+  },
+  {
+   "part": "B",
+   "start_q": 87.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "情"
+  },
+  {
+   "part": "B",
+   "start_q": 88.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "愿"
+  },
+  {
+   "part": "B",
+   "start_q": 88.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 88.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "我"
+  },
+  {
+   "part": "B",
+   "start_q": 89.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "的"
+  },
+  {
+   "part": "B",
+   "start_q": 89.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "爱"
+  },
+  {
+   "part": "B",
+   "start_q": 89.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "像"
+  },
+  {
+   "part": "B",
+   "start_q": 90.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "落"
+  },
+  {
+   "part": "B",
+   "start_q": 90.25,
+   "dur_q": 0.75,
+   "pitch": 50,
+   "lyric": "叶"
+  },
+  {
+   "part": "B",
+   "start_q": 91.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "归"
+  },
+  {
+   "part": "B",
+   "start_q": 91.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "根"
+  },
+  {
+   "part": "B",
+   "start_q": 92.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 92.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 92.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 92.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 93.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 93.25,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 93.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "家"
+  },
+  {
+   "part": "B",
+   "start_q": 94.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "唯"
+  },
+  {
+   "part": "B",
+   "start_q": 94.25,
+   "dur_q": 1.0,
+   "pitch": 55,
+   "lyric": "独"
+  },
+  {
+   "part": "B",
+   "start_q": 95.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "在"
+  },
+  {
+   "part": "B",
+   "start_q": 96.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "你"
+  },
+  {
+   "part": "B",
+   "start_q": 96.25,
+   "dur_q": 0.75,
+   "pitch": 55,
+   "lyric": "身"
+  },
+  {
+   "part": "B",
+   "start_q": 97.0,
+   "dur_q": 0.5,
+   "pitch": 52,
+   "lyric": "边"
+  },
+  {
+   "part": "B",
+   "start_q": 97.75,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 98.0,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 98.25,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 122.5,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "举头望无尽灰云"
+  },
+  {
+   "part": "B",
+   "start_q": 123.0,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "那"
+  },
+  {
+   "part": "B",
+   "start_q": 123.5,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "季"
+  },
+  {
+   "part": "B",
+   "start_q": 123.75,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "节"
+  },
+  {
+   "part": "B",
+   "start_q": 124.0,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "叫"
+  },
+  {
+   "part": "B",
+   "start_q": 124.25,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "做"
+  },
+  {
+   "part": "B",
+   "start_q": 124.5,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "寂"
+  },
+  {
+   "part": "B",
+   "start_q": 124.75,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "寞"
+  },
+  {
+   "part": "B",
+   "start_q": 125.25,
+   "dur_q": 0.75,
+   "pitch": 38,
+   "lyric": "背"
+  },
+  {
+   "part": "B",
+   "start_q": 127.0,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "包"
+  },
+  {
+   "part": "B",
+   "start_q": 127.25,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "塞"
+  },
+  {
+   "part": "B",
+   "start_q": 128.0,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "满"
+  },
+  {
+   "part": "B",
+   "start_q": 128.5,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "了家用"
+  },
+  {
+   "part": "B",
+   "start_q": 131.0,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "路"
+  },
+  {
+   "part": "B",
+   "start_q": 131.25,
+   "dur_q": 0.5,
+   "pitch": 38,
+   "lyric": "就"
+  },
+  {
+   "part": "B",
+   "start_q": 131.75,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "这"
+  },
+  {
+   "part": "B",
+   "start_q": 132.25,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "样"
+  },
+  {
+   "part": "B",
+   "start_q": 132.5,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "开"
+  },
+  {
+   "part": "B",
+   "start_q": 132.75,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "始"
+  },
+  {
+   "part": "B",
+   "start_q": 133.0,
+   "dur_q": 0.5,
+   "pitch": 38,
+   "lyric": "走"
+  },
+  {
+   "part": "B",
+   "start_q": 133.5,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 134.75,
+   "dur_q": 0.25,
+   "pitch": 36,
+   "lyric": "不"
+  },
+  {
+   "part": "B",
+   "start_q": 135.0,
+   "dur_q": 0.25,
+   "pitch": 36,
+   "lyric": "见"
+  },
+  {
+   "part": "B",
+   "start_q": 135.25,
+   "dur_q": 0.25,
+   "pitch": 36,
+   "lyric": "太"
+  },
+  {
+   "part": "B",
+   "start_q": 135.5,
+   "dur_q": 0.25,
+   "pitch": 36,
+   "lyric": "阳"
+  },
+  {
+   "part": "B",
+   "start_q": 136.0,
+   "dur_q": 0.25,
+   "pitch": 36,
+   "lyric": "的"
+  },
+  {
+   "part": "B",
+   "start_q": 136.25,
+   "dur_q": 0.25,
+   "pitch": 36,
+   "lyric": "暖"
+  },
+  {
+   "part": "B",
+   "start_q": 136.5,
+   "dur_q": 0.75,
+   "pitch": 36,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 139.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "夜"
+  },
+  {
+   "part": "B",
+   "start_q": 139.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "不"
+  },
+  {
+   "part": "B",
+   "start_q": 140.75,
+   "dur_q": 0.75,
+   "pitch": 45,
+   "lyric": "见"
+  },
+  {
+   "part": "B",
+   "start_q": 141.5,
+   "dur_q": 1.0,
+   "pitch": 45,
+   "lyric": "月光的蓝"
+  },
+  {
+   "part": "B",
+   "start_q": 142.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "不"
+  },
+  {
+   "part": "B",
+   "start_q": 143.25,
+   "dur_q": 0.75,
+   "pitch": 50,
+   "lyric": "得"
+  },
+  {
+   "part": "B",
+   "start_q": 145.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "不"
+  },
+  {
+   "part": "B",
+   "start_q": 145.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "选"
+  },
+  {
+   "part": "B",
+   "start_q": 145.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "择寒冷的开始"
+  },
+  {
+   "part": "B",
+   "start_q": 146.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 147.0,
+   "dur_q": 0.5,
+   "pitch": 55,
+   "lyric": "留"
+  },
+  {
+   "part": "B",
+   "start_q": 147.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "下"
+  },
+  {
+   "part": "B",
+   "start_q": 148.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "只"
+  },
+  {
+   "part": "B",
+   "start_q": 148.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "拥"
+  },
+  {
+   "part": "B",
+   "start_q": 148.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "有"
+  },
+  {
+   "part": "B",
+   "start_q": 148.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "遗憾"
+  },
+  {
+   "part": "B",
+   "start_q": 149.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "命"
+  },
+  {
+   "part": "B",
+   "start_q": 149.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "运"
+  },
+  {
+   "part": "B",
+   "start_q": 150.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "的"
+  },
+  {
+   "part": "B",
+   "start_q": 150.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "安"
+  },
+  {
+   "part": "B",
+   "start_q": 151.0,
+   "dur_q": 1.0,
+   "pitch": 55,
+   "lyric": "排"
+  },
+  {
+   "part": "B",
+   "start_q": 154.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "遵"
+  },
+  {
+   "part": "B",
+   "start_q": 154.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "守"
+  },
+  {
+   "part": "B",
+   "start_q": 155.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "自"
+  },
+  {
+   "part": "B",
+   "start_q": 155.25,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "然"
+  },
+  {
+   "part": "B",
+   "start_q": 155.5,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "的"
+  },
+  {
+   "part": "B",
+   "start_q": 155.75,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "逻"
+  },
+  {
+   "part": "B",
+   "start_q": 156.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": "辑"
+  },
+  {
+   "part": "B",
+   "start_q": 157.0,
+   "dur_q": 0.25,
+   "pitch": 55,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 157.25,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 157.5,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 157.75,
+   "dur_q": 1.0,
+   "pitch": 52,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 159.0,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "谁"
+  },
+  {
+   "part": "B",
+   "start_q": 159.25,
+   "dur_q": 0.75,
+   "pitch": 52,
+   "lyric": "都"
+  },
+  {
+   "part": "B",
+   "start_q": 160.25,
+   "dur_q": 0.5,
+   "pitch": 52,
+   "lyric": "无"
+  },
+  {
+   "part": "B",
+   "start_q": 160.75,
+   "dur_q": 0.25,
+   "pitch": 52,
+   "lyric": "法"
+  },
+  {
+   "part": "B",
+   "start_q": 161.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "揭"
+  },
+  {
+   "part": "B",
+   "start_q": 161.75,
+   "dur_q": 1.25,
+   "pitch": 50,
+   "lyric": "谜"
+  },
+  {
+   "part": "B",
+   "start_q": 163.0,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "底"
+  },
+  {
+   "part": "B",
+   "start_q": 163.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 166.75,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "远"
+  },
+  {
+   "part": "B",
+   "start_q": 167.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "离"
+  },
+  {
+   "part": "B",
+   "start_q": 167.5,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "家"
+  },
+  {
+   "part": "B",
+   "start_q": 168.25,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "乡"
+  },
+  {
+   "part": "B",
+   "start_q": 168.75,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "不"
+  },
+  {
+   "part": "B",
+   "start_q": 169.25,
+   "dur_q": 0.75,
+   "pitch": 45,
+   "lyric": "胜"
+  },
+  {
+   "part": "B",
+   "start_q": 170.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "唏嘘"
+  },
+  {
+   "part": "B",
+   "start_q": 170.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "化"
+  },
+  {
+   "part": "B",
+   "start_q": 171.5,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "成"
+  },
+  {
+   "part": "B",
+   "start_q": 172.25,
+   "dur_q": 1.5,
+   "pitch": 45,
+   "lyric": "秋叶"
+  },
+  {
+   "part": "B",
+   "start_q": 173.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "而"
+  },
+  {
+   "part": "B",
+   "start_q": 174.0,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "我"
+  },
+  {
+   "part": "B",
+   "start_q": 174.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "却"
+  },
+  {
+   "part": "B",
+   "start_q": 175.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "像"
+  },
+  {
+   "part": "B",
+   "start_q": 176.0,
+   "dur_q": 0.75,
+   "pitch": 50,
+   "lyric": "落"
+  },
+  {
+   "part": "B",
+   "start_q": 176.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "叶"
+  },
+  {
+   "part": "B",
+   "start_q": 177.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "归"
+  },
+  {
+   "part": "B",
+   "start_q": 177.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "根"
+  },
+  {
+   "part": "B",
+   "start_q": 178.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "坠"
+  },
+  {
+   "part": "B",
+   "start_q": 178.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "在"
+  },
+  {
+   "part": "B",
+   "start_q": 178.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "你"
+  },
+  {
+   "part": "B",
+   "start_q": 179.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "心"
+  },
+  {
+   "part": "B",
+   "start_q": 179.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "间"
+  },
+  {
+   "part": "B",
+   "start_q": 179.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 180.25,
+   "dur_q": 0.75,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 181.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "几"
+  },
+  {
+   "part": "B",
+   "start_q": 181.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "分"
+  },
+  {
+   "part": "B",
+   "start_q": 182.0,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "忧"
+  },
+  {
+   "part": "B",
+   "start_q": 182.5,
+   "dur_q": 0.75,
+   "pitch": 45,
+   "lyric": "郁"
+  },
+  {
+   "part": "B",
+   "start_q": 183.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "几"
+  },
+  {
+   "part": "B",
+   "start_q": 183.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "分"
+  },
+  {
+   "part": "B",
+   "start_q": 184.25,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "孤"
+  },
+  {
+   "part": "B",
+   "start_q": 184.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "单"
+  },
+  {
+   "part": "B",
+   "start_q": 185.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "都"
+  },
+  {
+   "part": "B",
+   "start_q": 185.25,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": "心"
+  },
+  {
+   "part": "B",
+   "start_q": 185.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "甘"
+  },
+  {
+   "part": "B",
+   "start_q": 186.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "情"
+  },
+  {
+   "part": "B",
+   "start_q": 186.5,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "愿"
+  },
+  {
+   "part": "B",
+   "start_q": 187.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 187.25,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 188.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 188.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "我"
+  },
+  {
+   "part": "B",
+   "start_q": 188.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "的"
+  },
+  {
+   "part": "B",
+   "start_q": 189.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "爱"
+  },
+  {
+   "part": "B",
+   "start_q": 189.25,
+   "dur_q": 0.75,
+   "pitch": 50,
+   "lyric": "像"
+  },
+  {
+   "part": "B",
+   "start_q": 190.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "落"
+  },
+  {
+   "part": "B",
+   "start_q": 190.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "叶"
+  },
+  {
+   "part": "B",
+   "start_q": 191.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "归"
+  },
+  {
+   "part": "B",
+   "start_q": 191.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "根"
+  },
+  {
+   "part": "B",
+   "start_q": 192.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 192.5,
+   "dur_q": 0.75,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 193.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "家"
+  },
+  {
+   "part": "B",
+   "start_q": 193.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "唯"
+  },
+  {
+   "part": "B",
+   "start_q": 194.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "独"
+  },
+  {
+   "part": "B",
+   "start_q": 194.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "在"
+  },
+  {
+   "part": "B",
+   "start_q": 194.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "你"
+  },
+  {
+   "part": "B",
+   "start_q": 195.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "身"
+  },
+  {
+   "part": "B",
+   "start_q": 195.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "边"
+  },
+  {
+   "part": "B",
+   "start_q": 196.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 196.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 196.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 197.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "但"
+  },
+  {
+   "part": "B",
+   "start_q": 197.75,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "愿"
+  },
+  {
+   "part": "B",
+   "start_q": 198.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "陪"
+  },
+  {
+   "part": "B",
+   "start_q": 198.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "你"
+  },
+  {
+   "part": "B",
+   "start_q": 199.0,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "找"
+  },
+  {
+   "part": "B",
+   "start_q": 199.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "回"
+  },
+  {
+   "part": "B",
+   "start_q": 199.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 200.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "所"
+  },
+  {
+   "part": "B",
+   "start_q": 200.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "遗"
+  },
+  {
+   "part": "B",
+   "start_q": 201.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "失"
+  },
+  {
+   "part": "B",
+   "start_q": 201.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "的"
+  },
+  {
+   "part": "B",
+   "start_q": 202.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "永"
+  },
+  {
+   "part": "B",
+   "start_q": 202.25,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "恒"
+  },
+  {
+   "part": "B",
+   "start_q": 202.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "当"
+  },
+  {
+   "part": "B",
+   "start_q": 203.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "我"
+  },
+  {
+   "part": "B",
+   "start_q": 204.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "开"
+  },
+  {
+   "part": "B",
+   "start_q": 204.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "口"
+  },
+  {
+   "part": "B",
+   "start_q": 205.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "你"
+  },
+  {
+   "part": "B",
+   "start_q": 205.25,
+   "dur_q": 0.5,
+   "pitch": 46,
+   "lyric": "却"
+  },
+  {
+   "part": "B",
+   "start_q": 205.75,
+   "dur_q": 0.25,
+   "pitch": 46,
+   "lyric": "沉"
+  },
+  {
+   "part": "B",
+   "start_q": 206.25,
+   "dur_q": 0.5,
+   "pitch": 46,
+   "lyric": "默"
+  },
+  {
+   "part": "B",
+   "start_q": 207.0,
+   "dur_q": 0.25,
+   "pitch": 46,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 207.25,
+   "dur_q": 0.75,
+   "pitch": 46,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 208.25,
+   "dur_q": 0.25,
+   "pitch": 46,
+   "lyric": "只"
+  },
+  {
+   "part": "B",
+   "start_q": 208.5,
+   "dur_q": 0.75,
+   "pitch": 46,
+   "lyric": "剩"
+  },
+  {
+   "part": "B",
+   "start_q": 209.25,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "一"
+  },
+  {
+   "part": "B",
+   "start_q": 209.5,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "场"
+  },
+  {
+   "part": "B",
+   "start_q": 209.75,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": "梦"
+  },
+  {
+   "part": "B",
+   "start_q": 210.0,
+   "dur_q": 0.25,
+   "pitch": 48,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 210.25,
+   "dur_q": 1.75,
+   "pitch": 48,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 215.25,
+   "dur_q": 0.75,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 216.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 217.0,
+   "dur_q": 0.75,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 217.75,
+   "dur_q": 0.5,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 218.25,
+   "dur_q": 1.5,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 220.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 220.5,
+   "dur_q": 1.0,
+   "pitch": 45,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 221.75,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 222.0,
+   "dur_q": 0.5,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 222.5,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 222.75,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 223.0,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 223.25,
+   "dur_q": 0.75,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 225.0,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 225.25,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 226.0,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "我"
+  },
+  {
+   "part": "B",
+   "start_q": 226.25,
+   "dur_q": 0.5,
+   "pitch": 38,
+   "lyric": "却"
+  },
+  {
+   "part": "B",
+   "start_q": 227.0,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "像"
+  },
+  {
+   "part": "B",
+   "start_q": 227.25,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "落叶归根"
+  },
+  {
+   "part": "B",
+   "start_q": 227.5,
+   "dur_q": 0.5,
+   "pitch": 38,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 228.0,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "坠"
+  },
+  {
+   "part": "B",
+   "start_q": 228.25,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "在"
+  },
+  {
+   "part": "B",
+   "start_q": 228.75,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "你"
+  },
+  {
+   "part": "B",
+   "start_q": 229.0,
+   "dur_q": 0.25,
+   "pitch": 38,
+   "lyric": "心"
+  },
+  {
+   "part": "B",
+   "start_q": 229.25,
+   "dur_q": 0.25,
+   "pitch": 40,
+   "lyric": "间"
+  },
+  {
+   "part": "B",
+   "start_q": 229.75,
+   "dur_q": 0.5,
+   "pitch": 40,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 230.25,
+   "dur_q": 0.25,
+   "pitch": 40,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 231.25,
+   "dur_q": 0.5,
+   "pitch": 40,
+   "lyric": "几"
+  },
+  {
+   "part": "B",
+   "start_q": 231.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "分"
+  },
+  {
+   "part": "B",
+   "start_q": 232.0,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "忧"
+  },
+  {
+   "part": "B",
+   "start_q": 232.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "郁"
+  },
+  {
+   "part": "B",
+   "start_q": 233.75,
+   "dur_q": 0.25,
+   "pitch": 45,
+   "lyric": "几"
+  },
+  {
+   "part": "B",
+   "start_q": 233.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "分"
+  },
+  {
+   "part": "B",
+   "start_q": 234.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "孤单"
+  },
+  {
+   "part": "B",
+   "start_q": 234.5,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "都"
+  },
+  {
+   "part": "B",
+   "start_q": 235.0,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": "心"
+  },
+  {
+   "part": "B",
+   "start_q": 235.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "甘"
+  },
+  {
+   "part": "B",
+   "start_q": 235.75,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "情"
+  },
+  {
+   "part": "B",
+   "start_q": 236.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": "愿"
+  },
+  {
+   "part": "B",
+   "start_q": 236.25,
+   "dur_q": 0.75,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 237.0,
+   "dur_q": 0.5,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 237.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 237.75,
+   "dur_q": 2.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 262.0,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 262.5,
+   "dur_q": 0.25,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 264.5,
+   "dur_q": 0.75,
+   "pitch": 50,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 265.25,
+   "dur_q": 0.5,
+   "pitch": 52,
+   "lyric": "我"
+  },
+  {
+   "part": "B",
+   "start_q": 266.0,
+   "dur_q": 2.0,
+   "pitch": 52,
+   "lyric": "的"
+  },
+  {
+   "part": "B",
+   "start_q": 269.25,
+   "dur_q": 0.25,
+   "pitch": 41,
+   "lyric": "爱"
+  },
+  {
+   "part": "B",
+   "start_q": 269.5,
+   "dur_q": 2.5,
+   "pitch": 41,
+   "lyric": "像"
+  },
+  {
+   "part": "B",
+   "start_q": 275.5,
+   "dur_q": 0.25,
+   "pitch": 41,
+   "lyric": "落叶归根"
+  },
+  {
+   "part": "B",
+   "start_q": 275.75,
+   "dur_q": 0.25,
+   "pitch": 41,
+   "lyric": ""
+  },
+  {
+   "part": "B",
+   "start_q": 276.75,
+   "dur_q": 1.0,
+   "pitch": 41,
+   "lyric": "家"
+  },
+  {
+   "part": "B",
+   "start_q": 278.0,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "唯"
+  },
+  {
+   "part": "B",
+   "start_q": 278.25,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "独"
+  },
+  {
+   "part": "B",
+   "start_q": 279.75,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": "在你身边"
+  },
+  {
+   "part": "B",
+   "start_q": 280.25,
+   "dur_q": 0.25,
+   "pitch": 43,
+   "lyric": ""
+  }
+ ]
+}
