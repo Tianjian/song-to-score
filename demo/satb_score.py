@@ -103,7 +103,7 @@ def main():
         p = stream.Part(id=name)
         p.insert(0, clef_obj)
         p.insert(0, meter.TimeSignature("4/4"))
-        p.insert(0, tempo.MetronomeMark(number=args.bpm))
+
         p.insert(0, key.Key("F"))
         for b in range(args.bars):
             m = stream.Measure(number=b + 1)
@@ -142,16 +142,31 @@ def main():
             if filled < 4:
                 m.insert(filled, note.Rest(quarterLength=4 - filled))
 
-    # 钢琴：每小节柱式和弦 + 根音
+    # 钢琴伴奏：左手根音/五度（二分音符），右手八分琶音，保证每小节都有声音
     pr = make_part("Piano.RH", clef.TrebleClef())
     pl = make_part("Piano.LH", clef.BassClef())
     for b in range(args.bars):
-        root_pc, ivs = chord_ivs(bars[b]["chord"] if b < len(bars) else "F")
-        base = 53
+        name = bars[b]["chord"] if b < len(bars) else "F"
+        root_pc, ivs = chord_ivs(name)
+        base = 48
         while (base % 12) != root_pc:
             base += 1
-        pr.measure(b + 1).insert(0, chord.Chord([base + 12 + x for x in ivs]))
-        pl.measure(b + 1).insert(0, note.Note(base - 12 if base - 12 >= 36 else base))
+        root_low = base - 12 if base - 12 >= 33 else base
+        fifth = base + 7
+        # 左手：1 拍根音、3 拍五度（各两拍）
+        pl.measure(b + 1).insert(0, note.Note(root_low, quarterLength=2))
+        pl.measure(b + 1).insert(2, note.Note(fifth, quarterLength=2))
+        # 右手：8 个八分音符的分解和弦（根-三-五-三 两遍）
+        third = base + (ivs[1] if len(ivs) > 1 else 4)
+        fifth_r = base + 7
+        pattern = [base + 12, third + 12, fifth_r + 12, third + 12,
+                   base + 12, third + 12, fifth_r + 12, third + 12]
+        for i, p in enumerate(pattern):
+            pr.measure(b + 1).insert(i * 0.5, note.Note(p, quarterLength=0.5))
+
+    tm = tempo.MetronomeMark(number=args.bpm)
+    for pp in list(parts.values()) + [pr, pl]:
+        pp.measure(1).insert(0, tm)
 
     sc.insert(0, layout.StaffGroup([parts["S"], parts["A"], parts["T"], parts["B"]],
                                    symbol="bracket", name="Choir", barTogether=False))
@@ -161,6 +176,11 @@ def main():
 
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     sc.write("musicxml", fp=args.out)
+    mid_path = os.path.splitext(args.out)[0] + ".mid"
+    try:
+        sc.write("midi", fp=mid_path)
+    except Exception as e:
+        print("MIDI 导出失败:", e)
     print(f"写出 {args.out}（{len(char_at)} 个音节位置）")
 
 if __name__ == "__main__":

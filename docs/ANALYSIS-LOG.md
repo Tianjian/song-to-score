@@ -140,6 +140,7 @@ ffmpeg 转 wav → demucs 4 轨 → faster-whisper 转写人声 → 字符级歌
   （`align_melody_lyrics.py`：329 音节 → 325 对上），而不是在合唱时间轴上按行窗重分
 - 音节时间：改用 **MFA 强制对齐**（mandarin_mfa，48 段 195 s，CPU 47 s），逐字时间戳不再靠行窗均分
 - 补齐：以歌词原文为准，`complete_lyrics.py` 逐字建事件（缺音高则继承/取和弦音），`harmonize --full` 四声部唱满
+- 钢琴：左手根音/五度二分音符 + 右手八分分解和弦（每小节都发声，含前奏）
 - 谱面：`satb_score.py` 用 32 分量化 + 同一拍点去重 + 四声部同字；
   仍有个别快节奏处掉字/重字（DTW 局部漂移 + 量化碰撞），下一步用强制对齐（MFA）取音节级时间戳
 

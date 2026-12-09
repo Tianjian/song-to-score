@@ -309,6 +309,18 @@ python complete_lyrics.py mfa_syllables.json version_map.json target_lyrics.json
 
 结果：四声部各 **328/329 个字**，序列一致（唯一一处「远/底」顺序互换，来自 MFA 的分段边界）。
 
+#### 钢琴伴奏补全（2026-12 实测）
+
+`satb_score.py` 里的钢琴不再是「每小节一个柱式和弦」，而是两行完整织体：
+
+- 左手：第 1 拍根音、第 3 拍五度（各二分音符）
+- 右手：8 个八分音符的分解和弦（根-三-五-三 两遍）
+- 和弦来自每小节和声分析（`structure.json` 的 `bars[].chord`），全曲 71 小节 + 前奏都不空
+
+实测坑：music21 直接导 MIDI 会坏（ticks_per_beat=10080、长度 4 tick），MIDI 一律走
+`MuseScore -o x.mid x.musicxml`；另外 `MetronomeMark` 必须插进**小节**才会导出
+`<sound tempo>`，否则 MuseScore 按 120 BPM 渲染，291 s 的曲子只会出 145 s。
+
 ### 5.2 转谱工具与可用性
 
 | 乐器 | 可用性 | 工具 |
