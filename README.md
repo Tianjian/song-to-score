@@ -140,6 +140,7 @@ python make_score.py --work work/mycase --out work/mycase/score --bpm 64 --bars 
 | 文件 | 内容 |
 |---|---|
 | [`docs/ANALYSIS-LOG.md`](docs/ANALYSIS-LOG.md) | 分析过程：7 个阶段、实测数字、v3→v5 迭代 |
+| [`CHANGELOG.md`](CHANGELOG.md) | 版本演进与发布说明 |
 | [`docs/LESSONS.md`](docs/LESSONS.md) | **经验清单**：9 类坑 + 可复用规则 |
 | [`docs/PIPELINE.md`](docs/PIPELINE.md) | 各阶段命令与输出契约 |
 | [`toolchain.md`](toolchain.md) | 工具链手册：评分模型、实测坑、AI 歌声链路 |
