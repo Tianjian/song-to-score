@@ -39,7 +39,13 @@
    │                   或 align_versions（复音素材，DTW 版本迁移）
    ├─ 声部转录 ─────── choir_parts.py（SATB 近似）/ voice_parts.py
    ▼
-MusicXML（make_score.py：量化、单声部化、谱面约束、钢琴缩编）
+歌词逐字对齐（MFA 强制对齐）──> 用歌词原文补齐（每声部每句完整）
+   │
+   ▼
+乐理推断 SATB（harmonize.py：和弦音 + 声部进行规则）
+   │
+   ▼
+MusicXML（satb_score.py：32 分量化 + 四声部同字 + 钢琴伴奏）
    │
    ├─ MuseScore 无头排版 ──> PDF
    ├─ MuseScore/FluidSynth ─> 合唱 aah + 钢琴音频（score_to_audio.py）
@@ -60,6 +66,7 @@ MusicXML（make_score.py：量化、单声部化、谱面约束、钢琴缩编�
 ├── hybrid-plan.md          # 传统合成器 × AI API 的组合方案
 ├── docs/
 │   ├── ANALYSIS-LOG.md     # 分析过程：阶段、数字、v3→v5 迭代
+│   ├── LESSONS.md          # 经验清单（坑 + 规则）
 │   ├── PIPELINE.md         # 流水线命令与输出契约
 │   └── tool-research.md    # Linux 音乐工具的 agent 友好度调研
 ├── research/               # 四份深度调研（分离/结构/转谱/云 API）
@@ -97,6 +104,7 @@ python make_score.py --work work/mycase --out work/mycase/score --bpm 64 --bars 
 | 复音/合唱 | DTW 版本迁移（无需 ASR） | 同上，跨版本对齐 |
 | 和弦录音 | 多音高显著性 → 音域归属 | SATB 每声部 MIDI |
 | 音符+歌词 | MusicXML 生成 + MuseScore 排版 | PDF / MusicXML / MIDI |
+| 歌词 | MFA 强制对齐 + 原文补齐 | 逐字时间戳，四声部每句完整 |
 | 谱面 | MuseScore 音源 / DiffSinger | 合唱 aah + 钢琴，或唱出歌词的 AI 人声 |
 | AI 人声 + 伴奏 | 分轨 EQ/声像/电平 + loudnorm | 成品 mp3/wav |
 
@@ -117,6 +125,8 @@ python make_score.py --work work/mycase --out work/mycase/score --bpm 64 --bars 
 4. **"重新编配"最便宜的实现是改 program_change**：同一份 MIDI 换 GM 音色，结构零变化、0.2 s 渲完。
 5. **AI 人声的门槛不是模型而是依赖**：DiffSinger 声库必须有 `dsdur/`、声码器要单独装、音素器要指定、引擎按 120 BPM 播放（tick 要换算）。
 6. **对齐要分两层看**：音频时间轴对齐良好（中位残差 0.02 s），谱面节拍网格只是近似（小节相位 RMS ~1 s）。
+7. **逐字时间要靠强制对齐**：复音 ASR 不可用，MFA 在单声部上 47 s 拿到 341 个音节区间，歌词才不再「串行」。
+8. **渲染链路的坑比模型多**：music21 直出 MIDI 是坏的、速度标记不进小节就按 120 BPM 渲、量化时丢 `char` 就丢字。
 
 ## 已知限制
 
@@ -130,10 +140,19 @@ python make_score.py --work work/mycase --out work/mycase/score --bpm 64 --bars 
 | 文件 | 内容 |
 |---|---|
 | [`docs/ANALYSIS-LOG.md`](docs/ANALYSIS-LOG.md) | 分析过程：7 个阶段、实测数字、v3→v5 迭代 |
+| [`docs/LESSONS.md`](docs/LESSONS.md) | **经验清单**：9 类坑 + 可复用规则 |
 | [`docs/PIPELINE.md`](docs/PIPELINE.md) | 各阶段命令与输出契约 |
 | [`toolchain.md`](toolchain.md) | 工具链手册：评分模型、实测坑、AI 歌声链路 |
 | [`docs/tool-research.md`](docs/tool-research.md) | 工具清单与云 API 对照 |
 | [`hybrid-plan.md`](hybrid-plan.md) | 传统合成器 × AI API 的组合方案 |
+
+## 版本演进
+
+| 版本 | 内容 |
+|---|---|
+| `v0.1.0` | 初版：分轨 → 结构 → 歌词 → 谱面 → 音频（音高转录路线） |
+| `v0.1.1` | 通用化：曲目相关全部收进 `cases/`，工具链与文档去曲目化 |
+| **`v0.2.0`** | 乐理推断 SATB、MFA 强制对齐、歌词原文补齐（四声部完整）、钢琴伴奏补全、经验清单 |
 
 ## 许可
 

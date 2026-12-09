@@ -1,5 +1,7 @@
 # 音频二创工具链：获取 → 分离 → 结构 → 切割 → 重编配
 
+> 踩坑速查见 [`docs/LESSONS.md`](docs/LESSONS.md)（9 类坑 + 可复用规则）。
+
 > 目标：把「一首现成的 mp3」变成「切好的段落 + 可重新配器的素材 + 新编配成品」，**全程可被 agent 无人值守调用**。
 > 证据等级：✅ 本机实测 ｜ 📄 官方文档/源码 ｜ ⚠️ 第三方 ｜ ❓ 未查证
 > 配套：`research/acquire.md`（获取）、`research/separate-structure.md`（分离/结构/切割）、`research/reorchestrate.md`（转谱/重配）、`hybrid-plan.md`（AI × 合成器）

@@ -1,4 +1,4 @@
-# 落叶归根分析流水线（命令速查 + 环境自检）
+# song-to-score 工具链（命令速查 + 环境自检）
 # 全部假设在仓库根目录执行；音频素材不在仓库里，需自备。
 PY      := .venv-audio/bin/python
 # check 目标用可用的解释器（新克隆没有 venv 时退回系统 python3）
@@ -8,7 +8,7 @@ MS      := demo/tools/squashfs-root/AppRun
 WORK    ?= demo/work/roots
 CHOIR   ?= demo/work/choir
 
-.PHONY: help check list clean env separate structure lyrics score score-pdf audio vocal mix
+.PHONY: help check list env separate structure lyrics score score-pdf audio vocal mix mfa complete harmonize satb-score
 
 help:
 	@echo "make check      # 语法自检（python/sh）"
@@ -23,6 +23,11 @@ help:
 	@echo "make audio      # 传统音源出声（合唱 aah + 钢琴）"
 	@echo "make vocal      # DiffSinger 人声"
 	@echo "make mix        # 人声 + 钢琴混音"
+	@echo ""
+	@echo "make mfa        # MFA 强制对齐（逐字时间戳）"
+	@echo "make complete   # 用歌词原文补齐（每声部每句完整）"
+	@echo "make harmonize  # 乐理推断 SATB"
+	@echo "make satb-score # 生成完整谱面（含钢琴伴奏）"
 
 check:
 	@for f in demo/*.py; do $(PY_CHECK) -m py_compile "$$f" || exit 1; done
@@ -62,3 +67,33 @@ vocal:
 
 mix:
 	$(PYMIX) demo/mix_vocal_piano.py $(WORK)/vocal/vocal.wav demo/work/score_synth/piano_new.wav --out demo/out/mix
+
+# ---- 复音/合唱：强制对齐 → 补齐 → 乐理配和声 → 谱面 ----
+MFA_ROOT ?= demo/tools/mfa-root
+CASE     ?= cases/02-choir-performance
+MFA_CORPUS ?= demo/work/mfa/corpus
+MFA_OUT    ?= demo/work/mfa/out
+
+mfa:
+	cd demo && PATH=$(PWD)/tools/mfa-env/bin:$$PATH MFA_ROOT_DIR=$(PWD)/$(MFA_ROOT) \
+	  mfa align $(MFA_CORPUS) $(PWD)/$(MFA_ROOT)/pretrained_models/dictionary/mandarin_mfa.dict \
+	  $(PWD)/$(MFA_ROOT)/pretrained_models/acoustic/mandarin_mfa.zip $(MFA_OUT) --clean --single_speaker
+	cd demo && $(PY) mfa_to_syllables.py $(MFA_OUT) $(MFA_CORPUS) ../$(CASE)/lyrics.json --out work/mfa/syllables.json
+
+$(MFA_CORPUS):
+	cd demo && $(PY) make_mfa_corpus.py ../$(CASE)/stems/vocals.flac ../$(CASE)/lyrics.json --out $(MFA_CORPUS)
+
+complete:
+	cd demo && $(PY) complete_lyrics.py work/mfa/syllables.json work/version_map.json \
+	  ../$(CASE)/lyrics.json work/melody_choir.json --structure work/choir/structure.json \
+	  --out work/melody_complete.json
+
+harmonize:
+	cd demo && $(PY) harmonize.py work/melody_complete.json work/choir/structure.json work/activity.json \
+	  --out work/satb_notes.json --midi-dir work/harmonized/parts --bpm 58.5
+
+satb-score:
+	cd demo && $(PY) satb_score.py work/satb_notes.json work/choir/structure.json \
+	  ../$(CASE)/lyrics.json --out work/harmonized2/score.musicxml --bpm 58.5 --bars 71
+	QT_QPA_PLATFORM=offscreen $(MS) -o demo/work/harmonized2/score.pdf demo/work/harmonized2/score.musicxml
+	QT_QPA_PLATFORM=offscreen $(MS) -o demo/work/harmonized2/score.mid demo/work/harmonized2/score.musicxml
