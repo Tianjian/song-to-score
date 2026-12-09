@@ -76,6 +76,10 @@ def main():
     ap.add_argument("--bpm", type=float, default=58.5)
     ap.add_argument("--beam", type=int, default=48)
     ap.add_argument("--melody-octave", type=int, default=12)
+    ap.add_argument("--full", action="store_true", default=True,
+                    help="四个声部都唱满每句歌词（默认开）")
+    ap.add_argument("--texture", dest="full", action="store_false",
+                    help="按音频活跃度切换 SATB/TB")
     args = ap.parse_args()
 
     mel = json.load(open(args.melody, encoding="utf-8"))["notes"]
@@ -102,10 +106,9 @@ def main():
         bar = chord_at(bars, t)
         pcs, root = parse_chord(bar["chord"])
         a = act_at(act, t)
-        # 高音域(SA) vs 低音域(TB) 谁更活跃 → 旋律放 S 还是 T
-        hi_en = (a["active"]["S"] + a["active"]["A"]) / 2
-        lo_en = (a["active"]["T"] + a["active"]["B"]) / 2
-        mode = "S" if hi_en >= lo_en else "T"
+        # 默认四声部唱满（每句歌词在每个声部都完整）
+        mode = "S" if args.full else ("S" if (a["active"]["S"] + a["active"]["A"]) >=
+                                      (a["active"]["T"] + a["active"]["B"]) else "T")
 
         if mode == "S":
             s = min(RNG["S"][1], max(RNG["S"][0], base + args.melody_octave))

@@ -293,6 +293,22 @@ python mfa_to_syllables.py work/mfa/out work/mfa/corpus lyrics.json --out mfa_sy
 - 329 个音节里 **341 个区间**（MFA 会把个别字切分/合并），样例：举 39.71 / 头 40.02 / 望 40.32 —— 与旋律完全对得上
 - 三个坑：`fstcompile` 要 PATH；中文要 `spacy-pkuseg`；`CONDA_OVERRIDE_CUDA=""` 避免 CUDA 依赖
 
+#### 用歌词原文补齐（2026-12 实测）
+
+MFA 拿到逐字时间后，还要保证**每个声部每句歌词都完整**（不能被旋律漏音吃掉）：
+
+```bash
+python complete_lyrics.py mfa_syllables.json version_map.json target_lyrics.json melody_choir.json \
+  --structure structure.json --out melody_complete.json
+```
+
+- 以**歌词原文为唯一权威**：每行逐字配对 MFA 区间（多切/少切按顺序取，缺的插值）
+- 音节间隔强制 ≥ 0.2 s（否则 32 分量化会把字挤掉）
+- 没有旋律音覆盖的字，音高继承前一个音或取小节和弦音（实测 128/329 个属于此类）
+- `harmonize.py --full`（默认）让四个声部都唱满：每句歌词在 S/A/T/B 各出现一次
+
+结果：四声部各 **328/329 个字**，序列一致（唯一一处「远/底」顺序互换，来自 MFA 的分段边界）。
+
 ### 5.2 转谱工具与可用性
 
 | 乐器 | 可用性 | 工具 |

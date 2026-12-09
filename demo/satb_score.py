@@ -51,7 +51,8 @@ def main():
     for n in data["notes"]:
         q0 = round(q(n["start"]) / GRID) * GRID
         dur = max(GRID, round(q(n["dur"]) / GRID) * GRID)
-        raw.append({"part": n["part"], "q": q0, "dur": dur, "pitch": n["pitch"]})
+        raw.append({"part": n["part"], "q": q0, "dur": dur, "pitch": n["pitch"],
+                    "char": n.get("char")})
     raw.sort(key=lambda x: (x["part"], x["q"]))
     merged = {}
     for n in raw:
@@ -60,7 +61,8 @@ def main():
         arr = sorted(merged[p], key=lambda x: x["q"])
         out = []
         for n in arr:
-            if out and out[-1]["pitch"] == n["pitch"] and n["q"] <= out[-1]["q"] + out[-1]["dur"] + 1e-6:
+            same_char = (not n.get("char")) or (n.get("char") == out[-1].get("char")) if out else False
+            if out and out[-1]["pitch"] == n["pitch"] and same_char and n["q"] <= out[-1]["q"] + out[-1]["dur"] + 1e-6:
                 out[-1]["dur"] = max(out[-1]["dur"], n["q"] + n["dur"] - out[-1]["q"])
             else:
                 out.append(dict(n))
@@ -127,7 +129,7 @@ def main():
             dur = min(n["dur"], 4 - inset)
             nt = note.Note(n["pitch"])
             nt.quarterLength = float(max(0.25, dur))
-            ch = char_at.get(round(n["q"], 3))
+            ch = n.get("char") or char_at.get(round(n["q"], 3))
             if ch:
                 nt.addLyric(ch); last_char = ch
             elif last_char:

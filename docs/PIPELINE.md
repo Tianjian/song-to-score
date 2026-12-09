@@ -74,6 +74,18 @@ python mfa_to_syllables.py work/mfa/out work/mfa/corpus ../cases/01-solo-recordi
 python attach_syllables.py work/melody_solo.json work/mfa/syllables.json --out work/melody_solo_lyrics.json
 ```
 
+## 5c. 用歌词原文补齐（保证每个声部每句完整）
+
+```bash
+python complete_lyrics.py work/mfa/syllables.json work/version_map.json \
+  ../cases/02-choir-performance/lyrics.json work/melody_choir.json \
+  --structure work/choir/structure.json --out work/melody_complete.json
+python harmonize.py work/melody_complete.json work/choir/structure.json work/activity.json \
+  --out work/satb_notes.json --midi-dir work/harmonized/parts --bpm 58.5   # --full 默认开
+python satb_score.py work/satb_notes.json work/choir/structure.json \
+  ../cases/02-choir-performance/lyrics.json --out work/harmonized2/score.musicxml --bpm 58.5 --bars 71
+```
+
 ## 5b. 乐理推断（复音素材推荐）
 
 复音/合唱直接做多音高转录不可靠（声部重叠 + 谐波泄漏）。改用「单声部参考 + 声部存在性 + 乐理生成」：
